@@ -168,3 +168,5 @@
 | Schedule 4 | [schedule-4.md](schedule-4.md) |
 | Schedule 5 | [schedule-5.md](schedule-5.md) |
 | Schedule 6 | [schedule-6.md](schedule-6.md) |
+
+Status of provisions (repealed, spent) from the endnotes: [notes.json](notes.json).
