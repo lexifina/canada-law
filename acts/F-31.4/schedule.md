@@ -440,11 +440,15 @@ George Behn
 
 SCHEDULE “A”
 
+[Image: Band Council Resolution passed by the Council of the Fort Nelson Indian Band on December 17, 1979.]
+
 THAT the Minister of Indian Affairs and Northern Development order a referendum to be held at the earliest date possible to determine if the majority of electors of the Fort Nelson Indian Band are in favor of the surrender to Her Majesty of those rights only necessary to fulfill the terms set out in that form of agreement as negotiated between the Government of Canada, the Government of British Columbia and the Fort Nelson Indian Band Council, a copy of which agreement is attached hereto.
 
 AND FURTHER BE IT RESOLVED THAT the Council of the Fort Nelson Indian Band approves the said agreement for execution by the Minister of Indian Affairs and Northern Development on the condition that the said agreement is effective and binding upon the Fort Nelson Indian Band only if the majority of the electors of the Fort Nelson Indian Band are in favor of the said agreement and surrender.
 
-SCHEDULE “B”Instrument of Surrender
+[Image: Band Council Resolution dated December 17, 1979 was consented to by a quorum of the Council including George Behn (Chief), Harry Dickie (Councillor) and Adolphus Capot-Blanc (Councillor).]
+
+SCHEDULE “B” Instrument of Surrender
 
 WHEREAS His Honour the Lieutenant-Governor in Council of the Province of British Columbia did by Order in Council No. 2995 approved 28 November, 1961 convey the lands therein mentioned, when surveyed, to Her Majesty the Queen in Right of Canada in trust for the use and benefit of the Fort Nelson Indian Band (herein referred to as the “Band”) subject, inter alia to the provisions and reservations set forth in Form No. 12 of the Schedule to the Land Act, R.S.B.C. 1960, Chapter 206;
 
@@ -502,7 +506,7 @@ Witness as to all signatures
 
 Karen M. Copp
 
-SCHEDULE “D”Joint Instrument of Direction
+SCHEDULE “D” Joint Instrument of Direction
 
 (Name of Institution where monies held)
 
