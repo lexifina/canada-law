@@ -166,7 +166,7 @@ In Witness Whereof the Right Honourable Louis S. St. Laurent, Prime Minister, an
 
 - GEO. H. CHALLIES
 
-ANNEX TO THE CANADA-ONTARIO AGREEMENT(See Article II)
+ANNEX TO THE CANADA-ONTARIO AGREEMENT (See Article II)
 
 The main features of the Controlled Single Stage Project (238-242) subject to modification pursuant to Article II, are as follows:—
 
