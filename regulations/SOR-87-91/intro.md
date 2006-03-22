@@ -8,7 +8,7 @@ Registration 1987-02-12
 
 Order Authorizing the Minister of State (Privatization and Regulatory Affairs) to Exercise the Powers Given to the Minister of Fisheries and Oceans Under the Act in Respect of Certain Companies
 
-P.C. 1987-256 1987-2-12
+P.C. 1987-256 1987-02-12
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to section 7 of the Atlantic Fisheries Restructuring Act*, is pleased hereby
 
