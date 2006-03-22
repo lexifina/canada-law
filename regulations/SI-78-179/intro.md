@@ -8,7 +8,7 @@ Registration 1978-12-13
 
 Declaring the United States to be a Reciprocating Country for Purposes of the Act
 
-P.C. 1975-896 1975-4-24
+P.C. 1975-896 1975-04-24
 
 Whereas the Governor General in Council is of opinion that satisfactory arrangements exist in the United States of America for compensation for injury or damage resulting from the production, processing, carriage, storage, use or disposition of nuclear material in that country, including any such injury or damage occasioned in Canada.
 
