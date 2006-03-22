@@ -8,7 +8,7 @@ Registration 1982-03-26
 
 Regulations Respecting the Appointment of Persons to the Staff of the Non-Public Funds, Canadian Forces
 
-P.C. 1982-942 1982-3-25
+P.C. 1982-942 1982-03-25
 
 Whereas the Public Service Commission has decided that it is not practicable nor in the best interests of the Public Service to apply the provisions of the Public Service Employment Act to positions and employees of the Staff of the Non-Public Funds, Canadian Forces;
 
