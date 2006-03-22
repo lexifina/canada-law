@@ -8,7 +8,7 @@ Registration 1995-07-06
 
 Order Issuing Directions to the Canadian Radio-Television and Telecommunications Commission Respecting Policy for the Licensing of Pay-Per-View Television Programming Undertakings that Provide Services Through Direct-To-Home (DTH) Satellite Distribution Undertakings
 
-P.C. 1995-1106 1995-7-6
+P.C. 1995-1106 1995-07-06
 
 Whereas pay-per-view services will become an increasingly important vehicle for the exhibition of feature films and other television programming and an increasingly important source of financial contribution to the development of independently-produced Canadian programming;
 
