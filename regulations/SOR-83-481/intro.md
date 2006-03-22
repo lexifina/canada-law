@@ -8,7 +8,7 @@ Registration 1983-05-26
 
 Regulations Prescribing a Definition for the Word Letter
 
-P.C. 1983-1566 1983-5-26
+P.C. 1983-1566 1983-05-26
 
 Whereas a copy of proposed Regulations prescribing a definition for the word letter, substantially in the form of the annexed regulations was published in the Canada Gazette Part I on February 12, 1983 and a reasonable opportunity was thereby afforded to interested persons to make representations to the Honourable André Ouellet with respect thereto.
 
