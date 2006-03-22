@@ -8,7 +8,7 @@ Registration 2006-05-17
 
 Order Designating the Commission of Inquiry into the Investigation of the Bombing of Air India Flight 182 as a Department and the Prime Minister as Appropriate Minister
 
-P.C. 2006-295 2006-5-1
+P.C. 2006-295 2006-05-01
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, hereby
 
