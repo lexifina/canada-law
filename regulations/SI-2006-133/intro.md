@@ -8,7 +8,7 @@ Registration 2006-11-29
 
 Order Recommending that Each Entity Listed as of July 23, 2006, in the Regulations Establishing a List of Entities Remain a Listed Entity
 
-P.C. 2006-1311 2006-11-9
+P.C. 2006-1311 2006-11-09
 
 Whereas, on July 23, 2006, four years had elapsed since the establishment of a list by the Regulations Establishing a List of Entities pursuant to subsection 83.05(1)a of the Criminal Code;
 
