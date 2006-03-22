@@ -8,7 +8,7 @@ Registration 1988-09-23
 
 Order Respecting the Sale or other Disposition of the Shares of Nordion International Inc. and of Theratronics International Limited by Atomic Energy of Canada Limited and the Acquisition of those Shares by Canada Development Investment Corporation
 
-P.C. 1988-2232 1988-9-23
+P.C. 1988-2232 1988-09-23
 
 Whereas the Governor in Council, pursuant to subsection 101(6)* of the Financial Administration Act, is satisfied that Atomic Energy of Canada Limited and Canada Development Investment Corporation are empowered to undertake the annexed transactions;
 
