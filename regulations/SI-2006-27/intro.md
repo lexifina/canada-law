@@ -8,7 +8,7 @@ Registration 2006-02-22
 
 Order Transferring from the Minister of National Revenue to the Minister of Transport the Control and Supervision of the Royal Canadian Mint
 
-P.C. 2006-66 2006-2-6
+P.C. 2006-66 2006-02-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Act, hereby transfers from the Minister of National Revenue to the Minister of Transport
 
