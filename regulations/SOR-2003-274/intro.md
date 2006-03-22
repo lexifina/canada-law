@@ -8,7 +8,7 @@ Registration 2003-07-24
 
 Chicken Farmers of Canada Delegation of Authority Order
 
-P.C. 2003-1124 2003-7-24
+P.C. 2003-1124 2003-07-24
 
 Whereas the Governor in Council has, by the Chicken Farmers of Canada Proclamationa, established Chicken Farmers of Canada pursuant to subsection 16(1)b of the Farm Products Agencies Actc;
 
