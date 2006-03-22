@@ -8,7 +8,7 @@ Registration 1996-09-24
 
 Alternative Fuels Regulations
 
-T.B. 824505 1996-9-19
+T.B. 824505 1996-09-19
 
 Whereas, pursuant to section 6 of the Alternative Fuels Act*, the President of the Treasury Board has consulted with such representatives of industry and environmental groups as the President considers appropriate;
 
