@@ -8,7 +8,7 @@ Registration 1992-10-07
 
 Issuance of Writs of Referendum Authorization Order
 
-P.C. 1992-2046 1992-9-17
+P.C. 1992-2046 1992-09-17
 
 Whereas, pursuant to subsection 3(1) of the Referendum Act, a proclamation has been issued directing that the opinion of the electors of the provinces of Ontario, Nova Scotia, New Brunswick, Manitoba, British Columbia, Prince Edward Island, Saskatchewan, Alberta, Newfoundland, the Yukon Territory and the Northwest Territories be obtained at a referendum by putting to the electors the following question:
 
