@@ -8,7 +8,7 @@ Registration 2002-06-06
 
 Retail Association Regulations
 
-P.C. 2002-975 2002-6-6
+P.C. 2002-975 2002-06-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 463a of the Cooperative Credit Associations Actb, hereby makes the annexed Retail Association Regulations.
 
