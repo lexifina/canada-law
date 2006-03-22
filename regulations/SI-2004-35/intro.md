@@ -8,7 +8,7 @@ Registration 2004-04-07
 
 Order Transferring to the Department of Transport Certain Portions of the Public Service in the Department of Fisheries and Oceans and of the Powers, Duties and Functions of the Minister of Fisheries and Oceans under certain paragraphs of the Canada Shipping Act
 
-P.C. 2004-322 2004-3-29
+P.C. 2004-322 2004-03-29
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a) of the Public Service Rearrangement and Transfer of Duties Act, hereby
 
