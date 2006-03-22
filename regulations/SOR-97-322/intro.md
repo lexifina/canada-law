@@ -8,7 +8,7 @@ Registration 1997-07-05
 
 CCFTA Tariff Preference Regulations
 
-P.C. 1997-953 1997-7-4
+P.C. 1997-953 1997-07-04
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to paragraph 13(2)(b)a of the Customs Tariffb, hereby makes the annexed CCFTA Tariff Preference Regulations.
 
