@@ -4,7 +4,7 @@ NATIONAL DEFENCE ACT
 
 Registration 1988-08-31
 
-P.C. 1988-1692 1988-8-18
+P.C. 1988-1692 1988-08-18
 
 Whereas the Security Council of the United Nations, by resolution number 619, dated August 9, 1988, established, under its authority, a United Nations Iran-Iraq Military Observer Group (UNIIMOG) to verify, confirm and supervise the cease-fire and withdrawal of the forces of the parties involved in the conflict between Iran and Iraq;
 
