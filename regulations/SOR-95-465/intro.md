@@ -8,7 +8,7 @@ Registration 1995-09-26
 
 Order Respecting Australia and New Zealand Rates of Customs Duty
 
-P.C. 1995-1609 1995-9-26
+P.C. 1995-1609 1995-09-26
 
 Whereas certain concessions relating to Canadian goods have been granted to Canada by Australia and New Zealand;
 
