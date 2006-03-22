@@ -8,7 +8,7 @@ Registration 2003-05-29
 
 Foreign Institutions Subject to the Canadian Residency Requirements Regulations (Insurance Companies)
 
-P.C. 2003-766 2003-5-29
+P.C. 2003-766 2003-05-29
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 1021a of the Insurance Companies Actb, hereby makes the annexed Foreign Institutions Subject to the Canadian Residency Requirements Regulations (Insurance Companies).
 
