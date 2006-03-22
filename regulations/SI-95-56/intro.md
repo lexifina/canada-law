@@ -8,7 +8,7 @@ Registration 1995-05-17
 
 Order Assigning to the Minister of the Environment the Administration of Certain Public Lands
 
-P.C. 1995-677 1995-4-26
+P.C. 1995-677 1995-04-26
 
 Whereas the Governor in Council is satisfied that the public lands described in the schedule hereto are required for wildlife research, conservation or interpretation;
 
