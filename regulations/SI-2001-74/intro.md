@@ -8,7 +8,7 @@ Registration 2001-06-20
 
 Order Designating the Office of Indian Residential Schools Resolution of Canada as a Department and the Executive Director and Deputy Head as the Deputy Head for Purposes of that Act
 
-P.C. 2001-996 2001-6-4
+P.C. 2001-996 2001-06-04
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, hereby
 
