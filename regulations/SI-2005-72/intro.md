@@ -8,7 +8,7 @@ Registration 2005-07-27
 
 Order Giving Notice of Decisions not to add Certain Species to the List of Endangered Species
 
-P.C. 2005-1343 2005-7-14
+P.C. 2005-1343 2005-07-14
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of the Environment, pursuant to paragraphs 27(1.1)(b) and (c) and subsection 27(1.2) of the Species at Risk Acta (the Act), hereby
 
