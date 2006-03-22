@@ -8,7 +8,7 @@ Registration 1996-06-25
 
 Order Varying Telecom Decision CRTC 95-14 and Requiring the CRTC to Report on the Matter of Directory Subscriber Listings
 
-P.C. 1996-1001 1996-6-25
+P.C. 1996-1001 1996-06-25
 
 Whereas, on March 8, 1995, by Telecom Decision CRTC 95-3, entitled Provision of Directory Database Information and Real-Time Access to Directory Assistance Databases, the Canadian Radio-television and Telecommunications Commission (hereinafter referred to as the “CRTC”) granted independent telephone directory publishers access to non-confidential residential telephone listing information, available in machine-readable form, held by Stentor member companies, except Manitoba Telephone System and Newfoundland Tel;
 
