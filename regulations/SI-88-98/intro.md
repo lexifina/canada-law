@@ -8,7 +8,7 @@ Registration 1988-06-22
 
 Minister of National Health and Welfare Authority to Prescribe Fees Order
 
-P.C. 1988-1066 1988-6-2
+P.C. 1988-1066 1988-06-02
 
 Whereas the Governor in Council is of the opinion that the cost of a drug submission evaluation service provided by the Department of National Health and Welfare should be borne by the person who uses the service.
 
