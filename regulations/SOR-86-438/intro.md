@@ -8,7 +8,7 @@ Registration 1986-04-14
 
 Regulations Respecting the Issuing of, Accounting for, Repayment and Recovery of Accountable Advances
 
-T.B. 801447 1986-4-10
+T.B. 801447 1986-04-10
 
 The Treasury Board, pursuant to section 31* of the Financial Administration Act, hereby revokes the Accountable Advances Regulations, C.R.C., c. 668 and makes the annexed Regulations respecting the issuing of, accounting for, repayment and recovery of accountable advances in substitution therefor.
 
