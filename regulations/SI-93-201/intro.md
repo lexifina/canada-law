@@ -8,7 +8,7 @@ Registration 1993-11-17
 
 Order Transferring to the Secretary of State of Canada Certain Powers, Duties and Functions of the Ministers of Employment and Immigration, the Solicitor General of Canada and Multiculturalism and Citizenship Relating to Immigration and Citizenship and to the Department of the Secretary of State of Canada the Control and Supervision of Certain Portions of the Public Service Relating Thereto
 
-P.C. 1993-1901 1993-11-4
+P.C. 1993-1901 1993-11-04
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a) of the Public Service Rearrangement and Transfer of Duties Act, is pleased hereby
 
