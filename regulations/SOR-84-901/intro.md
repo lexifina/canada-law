@@ -8,7 +8,7 @@ Registration 1984-11-08
 
 Regulations Respecting Zoning at St. Catharines Airport
 
-P.C. 1984-3652 1984-11-8
+P.C. 1984-3652 1984-11-08
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Transport, pursuant to section 6* of the Aeronautics Act, is pleased hereby to approve the annexed Regulations respecting zoning at St. Catharines Airport, made by the Minister of Transport.
 
