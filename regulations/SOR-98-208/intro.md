@@ -8,7 +8,7 @@ Registration 1998-03-24
 
 Special Authority to Possess Regulations (Firearms Act)
 
-P.C. 1998-483 1998-3-24
+P.C. 1998-483 1998-03-24
 
 Whereas, pursuant to section 118 of the Firearms Acta, the Minister of Justice had a copy of the proposed Special Authority to Possess Regulations (Firearms Act), substantially in the annexed form, laid before each House of Parliament on October 30, 1997, which date is at least 30 sitting days before the date of this Order;
 
