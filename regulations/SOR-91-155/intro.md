@@ -8,7 +8,7 @@ Registration 1991-02-21
 
 Regulations Respecting the Release into the Ambient Air of Lead from Secondary Lead Smelters
 
-P.C. 1991-303 1991-2-21
+P.C. 1991-303 1991-02-21
 
 Whereas, pursuant to subsection 48(1) of the Canadian Environmental Protection Act*, the Minister of the Environment published in the Canada Gazette Part I on September 15, 1990, a copy of the proposed Regulations respecting the release into the ambient air of lead from secondary lead smelters, substantially in the form annexed hereto;
 
