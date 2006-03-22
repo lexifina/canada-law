@@ -8,7 +8,7 @@ Registration 2003-06-05
 
 Order Extending the Time for the Assessment of the Status of Wildlife Species
 
-P.C. 2003-879 2003-6-5
+P.C. 2003-879 2003-06-05
 
 Whereas, pursuant to subsection 130(5) of the Species at Risk Acta, the Minister of the Environment has consulted with the competent ministers and has included a statement in the public registry setting out the reasons for the extension,
 
