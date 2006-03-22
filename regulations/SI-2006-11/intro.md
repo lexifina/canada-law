@@ -8,7 +8,7 @@ Registration 2006-02-22
 
 Order Amalgamating and Combining the Department of International Trade and the Department of Foreign Affairs and International Trade under the Minister and the Deputy Minister of Foreign Affairs
 
-P.C. 2006-40 2006-2-6
+P.C. 2006-40 2006-02-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, hereby
 
