@@ -8,7 +8,7 @@ Registration 1989-05-10
 
 Order Approving the Exclusion by the Public Service Commission from the Operation of Section 10 and Subsection 21(1) of the Public Service Employment Act of Certain Persons and Positions
 
-P.C. 1989-724 1989-4-28
+P.C. 1989-724 1989-04-28
 
 Whereas the Public Service Commission has decided it is not practicable nor in the best interests of the Public Service
 
