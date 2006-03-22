@@ -4,7 +4,7 @@ CANADA WILDLIFE ACT
 
 Registration 1980-06-25
 
-P.C. 1980-1480 1980-6-5
+P.C. 1980-1480 1980-06-05
 
 Whereas the Governor General in Council is satisfied that the public lands described in Schedules I and II hereto are required for wildlife research, conservation or interpretation.
 
