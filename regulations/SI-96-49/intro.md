@@ -8,7 +8,7 @@ Registration 1996-06-12
 
 Order Designating the Greater Toronto Airports Authority as a Designated Airport Authority and Designating the Date for the Transfer of the Toronto-Lester B. Pearson International Airport to the Greater Toronto Airport Authority
 
-P.C. 1996-808 1996-5-30
+P.C. 1996-808 1996-05-30
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Transport and the Treasury Board, pursuant to subsection 2(2) of the Airport Transfer (Miscellaneous Matters) Acta hereby designates
 
