@@ -8,7 +8,7 @@ Registration 2003-04-23
 
 Order Authorizing the Minister of the Environment to Exercise, with the Concurrence of the Minister of National Defence, the Administration of Certain Public Lands
 
-P.C. 2003-505 2003-4-10
+P.C. 2003-505 2003-04-10
 
 Whereas certain public lands under the administration of the Minister of National Defence are, in the opinion of the Minister of the Environment and the Minister of National Defence, required for wildlife research, conservation or interpretation;
 
