@@ -8,7 +8,7 @@ Registration 1990-06-21
 
 Order Authorizing the Canadian National Railway Company to Procure the Incorporation of Wholly-Owned Subsidiaries
 
-P.C. 1990-1187 1990-6-21
+P.C. 1990-1187 1990-06-21
 
 Whereas the Governor in Council, pursuant to subsection 91(6) of the Financial Administration Act, is satisfied that the Canadian National Railway Company is empowered to undertake the transactions described in the annexed Order;
 
