@@ -8,7 +8,7 @@ Registration 1990-11-09
 
 Regulations Respecting the Application of Federal Laws and Laws of Newfoundland in the Newfoundland Offshore Area for the Purposes of the Hibernia Development Project Act
 
-P.C. 1990-2419 1990-11-9
+P.C. 1990-2419 1990-11-09
 
 Whereas the Governor in Council considers that certain modifications or additions to the laws of Newfoundland that apply in the offshore area pursuant to section 8 of the Hibernia Development Project Act* are necessary;
 
