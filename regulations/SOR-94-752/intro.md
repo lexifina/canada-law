@@ -8,7 +8,7 @@ Registration 1994-12-06
 
 Order Declaring that the Provisions of Certain Regulations Made under Subsection 34(1) of the Canadian Environmental Protection Act do not Apply in the Province of Alberta
 
-P.C. 1994-2007 1994-12-6
+P.C. 1994-2007 1994-12-06
 
 Whereas the Minister of the Environment and the government of the Province of Alberta have agreed in writing dated June 1, 1994, that there are in force by or under the laws of the Province of Alberta
 
