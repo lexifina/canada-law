@@ -8,7 +8,7 @@ Registration 1998-02-23
 
 Payments and Settlements Requisitioning Regulations, 1997
 
-T.B. 825983-4 1998-2-19
+T.B. 825983-4 1998-02-19
 
 The Treasury Board, pursuant to sections 10a and 33 of the Financial Administration Act, hereby makes the annexed Payments and Settlements Requisitioning Regulations, 1997.
 
