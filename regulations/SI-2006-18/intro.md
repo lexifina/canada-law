@@ -8,7 +8,7 @@ Registration 2006-02-22
 
 Order Designating the Office of the Registrar of Lobbyists as a Department and the Registrar as Deputy Head
 
-P.C. 2006-54 2006-2-6
+P.C. 2006-54 2006-02-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, hereby
 
