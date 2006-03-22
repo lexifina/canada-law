@@ -4,7 +4,7 @@ PUBLIC SERVICE REARRANGEMENT AND TRANSFER OF DUTIES ACT
 
 Registration 1988-07-20
 
-P.C. 1988-1363 1988-6-30
+P.C. 1988-1363 1988-06-30
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to section 2 of the Public Service Rearrangement and Transfer of Duties Act, is pleased hereby to transfer
 
