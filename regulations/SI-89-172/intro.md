@@ -4,7 +4,7 @@ FINANCIAL ADMINISTRATION ACT
 
 Registration 1989-07-19
 
-P.C. 1989-1311 1989-6-29
+P.C. 1989-1311 1989-06-29
 
 Whereas the Governor in Council is of the opinion that part of the cost of courses or seminars and residential services provided by the Canadian Centre for Management Development should be borne by the person to whom they are provided;
 
