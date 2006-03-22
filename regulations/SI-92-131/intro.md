@@ -8,7 +8,7 @@ Registration 1992-07-29
 
 Fingerprinting, Palmprinting and Photography Order
 
-P.C. 1992-1354 1992-6-18
+P.C. 1992-1354 1992-06-18
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Justice and pursuant to paragraph 2(1)(b) of the Identification of Criminals Act, is pleased hereby
 
