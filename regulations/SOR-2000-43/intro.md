@@ -8,7 +8,7 @@ Registration 2000-02-01
 
 Gasoline and Gasoline Blend Dispensing Flow Rate Regulations
 
-P.C. 2000-79 2000-2-1
+P.C. 2000-79 2000-02-01
 
 Whereas, pursuant to subsection 48(1) of the Canadian Environmental Protection Acta, the Minister of the Environment published in the Canada Gazette, Part I, on June 5, 1999, a copy of the proposed Gasoline and Gasoline Blend Dispensing Flow Rate Regulations, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
