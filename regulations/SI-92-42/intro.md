@@ -8,7 +8,7 @@ Registration 1992-03-11
 
 Order Placing Members of the Canadian Forces on Active Service (Yugoslavia)
 
-P.C. 1992-354 1992-2-27
+P.C. 1992-354 1992-02-27
 
 Whereas the Security Council of the United Nations, by Resolution 743 of February 21, 1992, established a United Nations Protection Force to assist in the creation of the conditions of peace and security required for the negotiation of an overall settlement of the Yugoslav crisis;
 
