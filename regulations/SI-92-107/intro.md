@@ -8,7 +8,7 @@ Registration 1992-06-17
 
 Order Assigning to the Minister of the Environment, the Administration, Management and Control of Certain Public Lands
 
-P.C. 1992-1205 1992-6-4
+P.C. 1992-1205 1992-06-04
 
 Whereas the Governor in Council is satisfied that the public lands described in the schedule hereto are required for wildlife research, conservation or interpretation;
 
