@@ -8,7 +8,7 @@ Registration 2006-02-22
 
 Order Transferring from the Minister of Industry to the Registrar of Lobbyists the Control and Supervision of the Office of the Registrar of Lobbyists
 
-P.C. 2006-50 2006-2-06
+P.C. 2006-50 2006-02-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, hereby
 
