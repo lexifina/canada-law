@@ -8,7 +8,7 @@ Registration 1984-05-25
 
 Order Respecting the Withdrawal of Certain Lands in and Between the Bracebridge-Goodsir Inlets at Bathurst Island in the Northwest Territories From Disposal
 
-P.C. 1984-1768 1984-5-24
+P.C. 1984-1768 1984-05-24
 
 Whereas exploratory permits covering the lands described in Schedule I hereto (hereafter referred to as the “lands”) were issued by the Minister of Indian Affairs and Northern Development under the Canada Oil and Gas Land Regulations and extensive exploration for oil and gas has been conducted pursuant to such permits (hereafter referred to as the “permits”);
 
