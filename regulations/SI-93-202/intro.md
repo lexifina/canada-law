@@ -8,7 +8,7 @@ Registration 1993-11-17
 
 Order Transferring to the Department of Communications the Control and Supervision of Certain Portions of the Public Service and to the Minister of Communications Certain Powers, Duties and Functions of the Secretary of State of Canada and of the Minister of Multiculturalism and Citizenship and Amalgamating and Combining the Departments of Communications and Multiculturalism and Citizenship under the Minister of Communications
 
-P.C. 1993-1902 1993-11-4
+P.C. 1993-1902 1993-11-04
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, is pleased hereby
 
