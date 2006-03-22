@@ -8,7 +8,7 @@ Registration 1994-04-06
 
 Order Directing that Certain Documents be Discontinued
 
-P.C. 1994-506 1994-3-24
+P.C. 1994-506 1994-03-24
 
 Whereas it appears to the Governor in Council that the documents set out in the schedule hereto, each required by or under an Act of Parliament to be laid before one or both Houses of Parliament, contain the same information as or less information than is contained in the Public Accounts or in any estimates of expenditures submitted to Parliament;
 
