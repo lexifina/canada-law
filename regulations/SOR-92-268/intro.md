@@ -8,7 +8,7 @@ Registration 1992-05-07
 
 Regulations Respecting the Manufacture, Import, Offering for Sale, Sale and Use of Defoamers Containing Dibenzofuran or Dibenzo-Para-Dioxin at Pulp and Paper Mills Using Chlorine Bleaching Processes and of Wood Chips Containing Polychlorinated Phenols at All Pulp and Paper Mills
 
-P.C. 1992-960 1992-5-7
+P.C. 1992-960 1992-05-07
 
 Whereas, pursuant to subsection 48(1) of the Canadian Environmental Protection Act*, the Minister of the Environment published in the Canada Gazette Part I on December 14, 1991, a copy of the proposed Regulations respecting the manufacture, import, offering for sale, sale and use of defoamers containing dibenzofuran or dibenzo-para-dioxin at pulp and paper mills using chlorine bleaching processes and of wood chips containing polychlorinated phenols at all pulp and paper mills, and amending the List of Toxic Substances in Schedule I to the Canadian Environmental Protection Act*, substantially in the form annexed hereto;
 
