@@ -8,7 +8,7 @@ Registration 2003-01-30
 
 Regulations Prescribing Alternative Means of Publication (Foreign Companies)
 
-P.C. 2003-61 2003-1-30
+P.C. 2003-61 2003-01-30
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 1015a and paragraph 1021(a)a of the Insurance Companies Actb, hereby makes the annexed Regulations Prescribing Alternative Means of Publication (Foreign Companies).
 
