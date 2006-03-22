@@ -8,7 +8,7 @@ Registration 1995-03-22
 
 Order Transferring from the Minister of Employment and Immigration to the Minister of Labour, all the Powers, Duties and Functions of the Minister of Employment and Immigration under Certain Acts
 
-P.C. 1995-373 1995-3-7
+P.C. 1995-373 1995-03-07
 
 Whereas, pursuant to paragraph 2(a) of the Public Service Rearrangement and Transfer of Duties Act, all the powers, duties and functions of the Minister of Labour under any Act of Parliament were transferred to the Minister of Employment and Immigration by Order in Council P.C. 1993-1488 of June 25, 1993*;
 
