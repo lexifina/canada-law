@@ -4,7 +4,7 @@ NATIONAL DEFENCE ACT
 
 Registration 1989-04-26
 
-P.C. 1989-584 1989-4-6
+P.C. 1989-584 1989-04-06
 
 Whereas the Security Council of the United Nations, by Resolution 632 of February 16, 1989, established under its authority a United Nations Transition Assistance Group (UNTAG) to verify, confirm and supervise Namibia's transition to independence under the auspices of the United Nations;
 
