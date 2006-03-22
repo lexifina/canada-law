@@ -8,7 +8,7 @@ Registration 2005-03-22
 
 Direction to the CRTC (Reservation of Channels for the Distribution of CPAC)
 
-P.C. 2005-380 2005-3-22
+P.C. 2005-380 2005-03-22
 
 Whereas on March 12, 2003, the Government of Canada released a new official languages accountability and coordination framework in which it renewed its commitment to supporting Canada's linguistic duality;
 
