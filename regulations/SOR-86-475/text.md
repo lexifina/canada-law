@@ -8,7 +8,7 @@ Registration 1986-04-24
 
 Regulations Respecting Technical Assistance to Developing Countries and Countries in Transition
 
-P.C. 1986-993 1986-4-24
+P.C. 1986-993 1986-04-24
 
 Her Excellency the Governor General in Council, on the recommendation of the Secretary of State for External Affairs and the Treasury Board, pursuant to External Affairs Vote 40 of Appropriation Act No. 2, 1985-86*, is pleased hereby to revoke the Technical Assistance Regulations made by Order in Council P.C. 1978-1268 of 20th April, 1978**, and to make the annexed Regulations respecting technical assistance to developing countries in substitution therefor.
 
