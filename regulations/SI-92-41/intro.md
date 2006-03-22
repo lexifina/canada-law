@@ -8,7 +8,7 @@ Registration 1992-03-11
 
 Withdrawal of Certain Lands (North Baffin Island, N.W.T.) from Disposal Order
 
-P.C. 1992-345 1992-2-27
+P.C. 1992-345 1992-02-27
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Indian Affairs and Northern Development, pursuant to paragraph 23(a) of the Territorial Lands Act, is pleased hereby to order the withdrawal from disposal of the lands described in the schedule hereto, for the reason that the lands are required to facilitate the establishment of a National Park, including all mines and minerals, whether solid, liquid or gaseous, construction material that may be disposed of pursuant to the Territorial Quarrying Regulations, and timber that may be disposed of pursuant to the Forest Management Act (Northwest Territories), without prejudice to the following interests, including any renewals, replacements, extensions or transfers thereof:
 
