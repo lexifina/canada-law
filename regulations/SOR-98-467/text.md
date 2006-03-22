@@ -8,7 +8,7 @@ Registration 1998-09-16
 
 Order Declaring an Amnesty Period
 
-P.C. 1998-1667 1998-9-16
+P.C. 1998-1667 1998-09-16
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Justice, pursuant to subsection 117.14(1)a of the Criminal Code, hereby makes the annexed Order Declaring an Amnesty Period.
 
