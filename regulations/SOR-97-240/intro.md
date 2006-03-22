@@ -8,7 +8,7 @@ Registration 1997-04-23
 
 Cheque Issue Regulations, 1997
 
-T.B. 825240 1997-4-17
+T.B. 825240 1997-04-17
 
 The Treasury Board, pursuant to section 10a of the Financial Administration Act, hereby makes the annexed Cheque Issue Regulations, 1997.
 
