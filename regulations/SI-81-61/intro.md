@@ -8,7 +8,7 @@ Registration 1981-04-22
 
 Minister of Transport Authority to Prescribe Fees or Charges Order
 
-P.C. 1981-928 1981-4-2
+P.C. 1981-928 1981-04-02
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Transport and the Treasury Board, is pleased hereby
 
