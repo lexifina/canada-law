@@ -8,7 +8,7 @@ Registration 2001-08-01
 
 Order Declaring the Pickering Lands as an Airport Site
 
-P.C. 2001-1406 2001-8-1
+P.C. 2001-1406 2001-08-01
 
 Whereas the title to the lands whose land titles are set out in the schedule hereto is vested in Her Majesty in right of Canada;
 
