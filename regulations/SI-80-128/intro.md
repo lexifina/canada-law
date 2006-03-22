@@ -8,7 +8,7 @@ Registration 1980-07-23
 
 The Socio-Economic and Environmental Terms and Conditions in Respect of the Certificate of Public Convenience and Necessity Declared to Be Issued under Subsection 20(1) of the Northern Pipeline Act to Foothills Pipe Lines (South B.C.) Ltd. in Respect of that Portion of the Pipeline in Southern British Columbia
 
-P.C. 1980-1790 1980-7-3
+P.C. 1980-1790 1980-07-03
 
 Order No. NP-MO-2-80
 
