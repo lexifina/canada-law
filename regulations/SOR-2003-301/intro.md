@@ -8,7 +8,7 @@ Registration 2003-08-13
 
 Investments in Associations and Cooperatively-owned Entities Regulations
 
-P.C. 2003-1223 2003-8-13
+P.C. 2003-1223 2003-08-13
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to paragraph 396(a)a of the Cooperative Credit Associations Actb, hereby makes the annexed Investments in Associations and Cooperatively-owned Entities Regulations.
 
