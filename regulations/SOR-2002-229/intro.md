@@ -8,7 +8,7 @@ Registration 2002-06-11
 
 Immigration Division Rules
 
-P.C. 2002-999 2002-6-11
+P.C. 2002-999 2002-06-11
 
 The Chairperson of the Immigration and Refugee Board, pursuant to subsection 161(1) of the Immigration and Refugee Protection Acta and subject to the approval of the Governor in Council, in consultation with the Deputy Chairpersons and the Director General of the Immigration Division, hereby makes the annexed Immigration Division Rules.
 
