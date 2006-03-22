@@ -8,7 +8,7 @@ Registration 1993-07-14
 
 Order Transferring to the Department of Employment and Immigration the Control and Supervision of Certain Portions of the Public Service and Transferring to the Minister of Employment and Immigration the Powers, Duties and Functions of the Minister of Labour and Amalgamating and Combining the Department of Employment and Immigration and the Department of Labour Under the Minister of Employment and Immigration
 
-P.C. 1993-1488 1993-6-25
+P.C. 1993-1488 1993-06-25
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, is pleased hereby
 
