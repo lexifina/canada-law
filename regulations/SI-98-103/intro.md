@@ -8,7 +8,7 @@ Registration 1998-10-28
 
 Order Assigning to the Minister of the Environment the Administration of Certain Public Lands
 
-P.C. 1998-1801 1998-10-8
+P.C. 1998-1801 1998-10-08
 
 Whereas the Governor in Council is satisfied that the public lands described in the annexed schedule are required for wildlife research, conservation or interpretation;
 
