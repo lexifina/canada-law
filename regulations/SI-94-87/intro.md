@@ -8,7 +8,7 @@ Registration 1994-07-27
 
 Order Authorizing the Minister of Communications to Prescribe, By Order, the Fees to be Paid By Users for Whom the National Library Provides Certain Services
 
-P.C. 1994-1133 1994-7-4
+P.C. 1994-1133 1994-07-04
 
 Whereas, pursuant to paragraph 2(a) of the Public Service Rearrangement and Transfer of Duties Act, all the powers, duties and functions referred to in subparagraph (b)(i) of Order in Council P.C. 1993-1900 of November 4, 1993* were transferred from the Secretary of State of Canada to the Minister of Communications;
 
