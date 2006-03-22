@@ -8,7 +8,7 @@ Registration 1982-04-13
 
 Order Designating Special Areas in the Province of Quebec and Ontario and Approving a Plan for the Areas
 
-P.C. 1982-1072 1982-4-8
+P.C. 1982-1072 1982-04-08
 
 Whereas the areas in the Province of Quebec and Ontario described in Schedule I to the Order annexed hereto are part of a region that requires, by reason of exceptional inadequacy of opportunities for productive employment of people of that region, special measures to facilitate economic expansion and social adjustment;
 
