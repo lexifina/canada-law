@@ -8,7 +8,7 @@ Registration 1993-07-14
 
 Order Transferring to the Department of Supply and Services the Control and Supervision of the Government Telecommunications Agency and the Translation Bureau and Transferring to the Minister of Supply and Services the Powers, Duties and Functions of the Minister of Public Works and Amalgamating and Combining the Department of Supply and Services and the Department of Public Works Under the Minister of Supply and Services
 
-P.C. 1993-1484 1993-6-25
+P.C. 1993-1484 1993-06-25
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, is pleased hereby
 
