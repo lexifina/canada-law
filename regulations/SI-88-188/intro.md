@@ -8,7 +8,7 @@ Registration 1988-10-12
 
 Minister of National Revenue Authority to Prescribe Fees Order
 
-P.C. 1988-2270 1988-9-29
+P.C. 1988-2270 1988-09-29
 
 Whereas the Governor in Council is of the opinion that the cost of statistical analyses and data processing services provided to the public by the Department of National Revenue (Taxation) should be borne by the persons using those services;
 
