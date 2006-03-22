@@ -8,7 +8,7 @@ Registration 1991-04-11
 
 Regulations Respecting Zoning at Cold Lake Airport
 
-P.C. 1991-634 1991-4-11
+P.C. 1991-634 1991-04-11
 
 Whereas, pursuant to subsection 5.5(1)* of the Aeronautics Act, a copy of proposed Regulations respecting zoning at Cold Lake Airport was published in two successive issues of a newspaper serving the area to which the proposed Regulations relate and in two successive issues of the Canada Gazette Part I, on March 31 and April 7, 1990;
 
