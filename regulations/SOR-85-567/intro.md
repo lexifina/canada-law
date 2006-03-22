@@ -8,7 +8,7 @@ Registration 1985-06-19
 
 Regulations Respecting Mailable Matter Bearing No Postage or Insufficient Postage
 
-P.C. 1985-1954 1985-6-18
+P.C. 1985-1954 1985-06-18
 
 Whereas a copy of the proposed Regulations were published in the Canada Gazette Part I on April 10, 1985 and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister with respect thereto.
 
