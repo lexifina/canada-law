@@ -8,7 +8,7 @@ Registration 2002-03-21
 
 Moose Jaw Airport Zoning Regulations
 
-P.C. 2002-441 2002-3-21
+P.C. 2002-441 2002-03-21
 
 Whereas, pursuant to subsection 5.5(1)a of the Aeronautics Act, a copy of the proposed Moose Jaw Airport Zoning Regulations, substantially in the form annexed hereto, was published in two successive issues of the Canada Gazette, Part I, on March 31 and April 7, 2001 and in two successive issues of the Moose Jaw Times Herald on March 23 and 24, 2001 and the Regina Leader Post on April 6 and 7, 2001 and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of National Defence with respect thereto;
 
