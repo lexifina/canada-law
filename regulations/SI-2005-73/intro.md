@@ -8,7 +8,7 @@ Registration 2005-08-10
 
 Order Transferring Functions from the Department of Human Resources Development to the Canada Customs and Revenue Agency of the National Collection Services and of the Collections Litigation and Advisory Services
 
-P.C. 2005-1355 2005-7-28
+P.C. 2005-1355 2005-07-28
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Act, hereby transfers
 
