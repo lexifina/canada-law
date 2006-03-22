@@ -8,7 +8,7 @@ Registration 2001-05-09
 
 Order Designating the Commission on the Future of Health Care in Canada as a Department and the Prime Minister as Appropriate Minister
 
-P.C. 2001-742 2001-4-26
+P.C. 2001-742 2001-04-26
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, hereby
 
