@@ -8,7 +8,7 @@ Registration 1965-06-18
 
 Pensionable Service Order
 
-P.C. 1965-1116 1965-6-18
+P.C. 1965-1116 1965-06-18
 
 His Excellency the Governor General in Council, on the recommendation of the Associate Minister of National Defence, pursuant to Vote 545 of the Appropriation Act No. 5, 1961, is pleased hereby to revoke the order made by Order in Council P.C. 1962-761 of 28th May, 1962(1), and to make the annexed Pensionable Service Order in substitution therefor.
 
