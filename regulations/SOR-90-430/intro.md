@@ -8,7 +8,7 @@ Registration 1990-07-27
 
 Order Authorizing Dundee Estates Limited to Sell all of the Assets of Dundee Estates Limited to Odyssey Cape Breton Tourist Attractions Limited
 
-P.C. 1990-1519 1990-7-27
+P.C. 1990-1519 1990-07-27
 
 Whereas the Governor in Council, pursuant to subsection 91(6) of the Financial Administration Act, is satisfied that Dundee Estates Limited, a wholly-owned subsidiary of Enterprise Cape Breton Corporation, is otherwise empowered to sell all of the assets of Dundee Estates Limited;
 
