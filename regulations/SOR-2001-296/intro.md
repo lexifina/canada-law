@@ -8,7 +8,7 @@ Registration 2001-08-01
 
 Educational Program, Work and Other Subject-matter Record-keeping Regulations
 
-P.C. 2001-1404 2001-8-1
+P.C. 2001-1404 2001-08-01
 
 The Copyright Board, pursuant to subsection 29.9(2)a of the Copyright Act, hereby makes the annexed Educational Program, Work and Other Subject-matter Record-keeping Regulations.
 
