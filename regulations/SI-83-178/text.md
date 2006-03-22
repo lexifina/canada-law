@@ -8,7 +8,7 @@ Registration 1983-10-26
 
 Order Respecting the Remission of Customs Duties and Part of the Sales Tax on Official Airline Guide Catalogues Imported Bby Professional Courier Limited, Mississauga, Ontario
 
-P.C. 1983-3138 1983-10-6
+P.C. 1983-3138 1983-10-06
 
 His Excellency the Governor General in Council, considering that it is in the public interest to make the annexed remission order, is pleased hereby, on the recommendation of the Minister of Finance and the Treasury Board and pursuant to section 17 of the Financial Administration Act, to make the annexed Order respecting the remission of customs duty and part of the sales tax on official airline guide catalogues imported by Professional Courier Limited, Mississauga, Ontario.
 
