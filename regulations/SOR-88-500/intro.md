@@ -8,7 +8,7 @@ Registration 1988-09-23
 
 Order Authorizing Atomic Energy of Canada Limited to Incorporate a Corporation and to Hold and Acquire Shares Thereof and to Sell or Otherwise Dispose of the Property of the Medical Products Division to that Corporation
 
-P.C. 1988-2230 1988-9-23
+P.C. 1988-2230 1988-09-23
 
 Whereas the Governor in Council, pursuant to subsection 101(6)* of the Financial Administration Act, is satisfied that Atomic Energy of Canada Limited, a corporation continued under section 181**, of the Canada Business Corporations Act***, is empowered to incorporate a corporation and to hold and acquire the shares thereof;
 
