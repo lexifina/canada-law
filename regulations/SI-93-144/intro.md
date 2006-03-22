@@ -8,7 +8,7 @@ Registration 1993-07-14
 
 Order Transferring to the Minister of Energy, Mines and Resources the Powers, Duties and Functions of the Minister of Forestry and Amalgamating and Combining the Department of Energy, Mines and Resources and the Department of Forestry under the Minister of Energy, Mines and Resources
 
-P.C. 1993-1490 1993-6-25
+P.C. 1993-1490 1993-06-25
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, is pleased hereby
 
