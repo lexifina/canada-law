@@ -8,7 +8,7 @@ Registration 1992-09-23
 
 Order Transferring to the Canada Employment and Immigration Commission from the Department of External Affairs the Control and Supervision of the Consular, Immigration and Passport Affairs Branch and the Immigration Sections of the Programs Division
 
-P.C. 1992-1992 1992-9-3
+P.C. 1992-1992 1992-09-03
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to section 2 of the Public Service Rearrangement and Transfer of Duties Act, is pleased hereby to transfer to the Canada Employment and Immigration Commission, effective August 31, 1992, the control and supervision of the following portions of the public service of Canada in the Department of External Affairs, namely
 
