@@ -8,7 +8,7 @@ Registration 1981-02-25
 
 The Socio-Economic and Environmental Terms and Conditions in Respect of the Certificate of Public Convenience and Necessity Declared to be Issued Under Subsection 20(1) of the Northern Pipeline Act to Foothills Pipe Lines (Sask.) Ltd. in Respect of that Portion of the Pipeline in the Province of Saskatchewan
 
-P.C. 1981-214 1981-1-29
+P.C. 1981-214 1981-01-29
 
 His Excellency the Governor General in Council, on the recommendation of the Minister responsible for the Northern Pipeline Agency, pursuant to subsection 20(4) of the Northern Pipeline Act*, is pleased hereby to approve the annexed Order No. NP-MO-13-80 made by the designated officer on August 29, 1980, rescinding in part and adding to the terms and conditions set out or deemed to be set out in Schedule III to the Northern Pipeline Act.
 
