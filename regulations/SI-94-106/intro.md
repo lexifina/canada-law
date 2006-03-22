@@ -8,7 +8,7 @@ Registration 1994-08-24
 
 Order Authorizing the Minister of Communications to Prescribe By Order the Fees to be Paid by Users or Classes of Users of a Service or Facility of the National Archives of Canada
 
-P.C. 1994-1346 1994-8-4
+P.C. 1994-1346 1994-08-04
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Communications and the Treasury Board, pursuant to paragraph 19(1)(b)* of the Financial Administration Act, is pleased hereby
 
