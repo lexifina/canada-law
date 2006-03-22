@@ -8,7 +8,7 @@ Registration 1998-09-16
 
 Order Authorizing the Minister of the Environment to Prescribe Charges
 
-P.C. 1998-1495 1998-8-26
+P.C. 1998-1495 1998-08-26
 
 His Excellency the Governor General in Council, on the recommendation of the Treasury Board,
 
