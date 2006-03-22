@@ -8,7 +8,7 @@ Registration 1993-07-14
 
 Order Transferring to the Department of Industry, Science and Technology the Control and Supervision of Certain Portions of the Public Service and Transferring to the Minister of Industry, Science and Technology the Powers, Duties and Functions of the Minister of Consumer and Corporate Affairs and Amalgamating and Combining the Departments of Industry, Science and Technology and the Department of Consumer and Corporate Affairs under the Minister of Industry, Science and Technology
 
-P.C. 1993-1487 1993-6-25
+P.C. 1993-1487 1993-06-25
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, is pleased hereby
 
