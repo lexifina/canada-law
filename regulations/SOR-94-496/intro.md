@@ -8,7 +8,7 @@ Registration 1994-07-04
 
 Order Varying Decision No. 712-W-1993 of the National Transportation Agency
 
-P.C. 1994-1160 1994-7-4
+P.C. 1994-1160 1994-07-04
 
 Whereas, pursuant to section 64 of the National Transportation Act, 1987, the Laurentian Pilotage Authority has petitioned the Governor in Council to rescind Decision No. 712-W-1993 of the National Transportation Agency dated October 19, 1993;
 
