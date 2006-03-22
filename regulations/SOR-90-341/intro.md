@@ -8,7 +8,7 @@ Registration 1990-06-14
 
 Regulations Respecting the Release into the Ambient Air of Asbestos from Asbestos Mines and Mills
 
-P.C. 1990-1111 1990-6-14
+P.C. 1990-1111 1990-06-14
 
 Whereas, pursuant to subsection 48(1) of the Canadian Environmental Protection Act*, the Minister of the Environment published in the Canada Gazette Part I on April 29, 1989 a copy of the proposed Regulations respecting the release into the ambient air of asbestos from asbestos mills and mines, substantially in the form annexed hereto;
 
