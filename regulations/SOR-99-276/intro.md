@@ -8,7 +8,7 @@ Registration 1999-06-23
 
 Public Inquiry (Authorized Foreign Banks) Rules
 
-P.C. 1999-1162 1999-6-23
+P.C. 1999-1162 1999-06-23
 
 The Superintendent of Financial Institutions, pursuant to subsection 525(7)a of the Bank Actb, hereby makes the annexed Public Inquiry (Authorized Foreign Banks) Rules.
 
