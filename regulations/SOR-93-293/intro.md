@@ -8,7 +8,7 @@ Registration 1993-06-08
 
 Regulations Respecting Zoning at Bagotville Airport
 
-P.C. 1993-1203 1993-6-8
+P.C. 1993-1203 1993-06-08
 
 Whereas, pursuant to subsection 5.5(1)* of the Aeronautics Act, a copy of proposed Regulations Respecting Zoning at Bagotville Airport was published in two successive issues of a newspaper serving the area to which the proposed Regulations relate, on May 27 and May 28, 1992, and in two successive issues of the Canada Gazette Part I, on April 11 and April 18, 1992;
 
