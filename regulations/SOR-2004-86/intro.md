@@ -8,7 +8,7 @@ Registration 2004-04-22
 
 Edmonton Garrison Heliport Zoning Regulations
 
-P.C. 2004-431 2004-4-22
+P.C. 2004-431 2004-04-22
 
 Whereas, pursuant to subsection 5.5(1)a of the Aeronautics Act, a copy of the proposed Edmonton Garrison Heliport Zoning Regulations, substantially in the annexed form, was published in two successive issues of a newspaper serving the area to which the proposed Regulations relate, namely on March 28 and 29, 2002, and in two successive issues of the Canada Gazette, Part I, on March 30 and April 6, 2002, and a reasonable opportunity was afforded to interested persons to make representations to the Minister of National Defence with respect to the proposed Regulations;
 
