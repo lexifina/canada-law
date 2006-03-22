@@ -8,7 +8,7 @@ Registration 2000-07-27
 
 Rules of the Board of Arbitration (Agriculture and Agri-Food)
 
-P.C. 2000-1125 2000-7-27
+P.C. 2000-1125 2000-07-27
 
 The Board of Arbitration continued by subsection 4(1)a of the Canada Agricultural Products Actb, pursuant to subsection 8(3)c of that Act, hereby makes the annexed Rules of the Board of Arbitration (Agriculture and Agri-Food).
 
