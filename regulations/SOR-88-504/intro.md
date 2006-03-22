@@ -8,7 +8,7 @@ Registration 1988-09-23
 
 Order Authorizing Air Canada to Apply for Articles of Amendment to Amend its Articles of Incorporation
 
-P.C. 1988-2215 1988-9-22
+P.C. 1988-2215 1988-09-22
 
 Whereas Air Canada is a parent Crown corporation and subject to Part XII of the Financial Administration Act;
 
