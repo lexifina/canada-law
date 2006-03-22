@@ -8,7 +8,7 @@ Registration 1986-05-14
 
 Designating the Civil Aviation Tribunal as a Department; the Minister of Transport as Appropriate Minister for Purposes of the Financial Administration Act and as Minister for Purposes of Section 31 of the Aeronautics Act
 
-P.C. 1986-1068 1986-5-1
+P.C. 1986-1068 1986-05-01
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, is pleased hereby
 
