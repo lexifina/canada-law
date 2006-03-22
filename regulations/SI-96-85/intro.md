@@ -8,7 +8,7 @@ Registration 1996-09-18
 
 Order Designating the Ottawa Macdonald-Cartier International Airport Authority as a Designated Airport Authority and Designating the Date for the Transfer of the Ottawa Macdonald-Cartier International Airport to the Ottawa Macdonald-Cartier International Airport Authority
 
-P.C. 1996-1391 1996-8-28
+P.C. 1996-1391 1996-08-28
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Transport and the Treasury Board, pursuant to subsection 2(2) of the Airport Transfer (Miscellaneous Matters) Acta, hereby designates
 
