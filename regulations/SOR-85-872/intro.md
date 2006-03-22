@@ -8,7 +8,7 @@ Registration 1985-09-10
 
 Order Respecting Geographical Coordinates of Points from which Baselines May Be Determined
 
-P.C. 1985-2739 1985-9-10
+P.C. 1985-2739 1985-09-10
 
 Whereas Canada has long maintained and exercised sovereignty over the waters of the Canadian Arctic archipelago.
 
