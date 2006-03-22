@@ -8,7 +8,7 @@ Registration 2003-06-05
 
 Regulations Respecting the Information to be Displayed on Alcohol Containers and their Packaging
 
-P.C. 2003-855 2003-6-5
+P.C. 2003-855 2003-06-05
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of National Revenue, pursuant to paragraph 304(1)(f) of the Excise Act, 2001a, hereby makes the annexed Regulations Respecting the Information to be Displayed on Alcohol Containers and their Packaging.
 
