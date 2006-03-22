@@ -8,7 +8,7 @@ Registration 1989-10-25
 
 Minister of National Revenue Authority to Prescribe Fees Order
 
-P.C. 1989-1949 1989-9-28
+P.C. 1989-1949 1989-09-28
 
 Whereas the Governor in Council is of the opinion that the cost of providing a service in respect of a request for an advance income tax ruling should be borne by the person to whom it is provided.
 
