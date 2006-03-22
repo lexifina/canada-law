@@ -8,7 +8,7 @@ Registration 1987-08-19
 
 Order Respecting the Remission of the Customs Duties and the Partial Remission of the Sales Tax Paid or Payable on Defence Supplies Imported into Canada as Part of or for Use in the Manufacture of a Low Level Air Defence System
 
-P.C. 1987-1534 1987-7-30
+P.C. 1987-1534 1987-07-30
 
 Her Excellency the Governor General in Council, considering that it is in the public interest, is pleased hereby, on the recommendation of the Minister of National Revenue and the Treasury Board, pursuant to section 17* of the Financial Administration Act, to make the annexed Order respecting the remission of the customs duty and the partial remission of the sales tax paid or payable on defence supplies imported into Canada as part of or for use in the manufacture of a Low Level Air Defence System.
 
