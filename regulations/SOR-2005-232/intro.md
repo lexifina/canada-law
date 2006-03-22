@@ -8,7 +8,7 @@ Registration 2005-07-29
 
 Order Authorizing Negotiations for the Settlement of the Dispute Causing the Extraordinary Disruption of the National Transportation System in Relation to Container Movements into and out of Certain Ports in British Columbia
 
-P.C. 2005-1356 2005-7-29
+P.C. 2005-1356 2005-07-29
 
 Whereas the Governor in Council is of the opinion that an extraordinary disruption to the effective continued operation of the national transportation system, other than a labour disruption, exists;
 
