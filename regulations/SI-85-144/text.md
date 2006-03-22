@@ -8,7 +8,7 @@ Registration 1985-08-21
 
 Order Respecting the Remission of Certain Income Taxes Payable by an Indian
 
-P.C. 1985-2446 1985-8-7
+P.C. 1985-2446 1985-08-07
 
 Her Excellency the Governor General in Council, considering that it is in the public interest to make the annexed Remission order, is pleased hereby, on the recommendation of the Minister of Indian Affairs and Northern Development and the Treasury Board and pursuant to section 17* of the Financial Administration Act, to make the annexed Order respecting the remission of certain income taxes payable by an Indian.
 
