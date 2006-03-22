@@ -4,7 +4,7 @@ STATISTICS ACTFINANCIAL ADMINISTRATION ACT
 
 Registration 1990-03-14
 
-P.C. 1990-398 1990-2-23
+P.C. 1990-398 1990-02-23
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, is pleased hereby
 
