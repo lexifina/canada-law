@@ -8,7 +8,7 @@ Registration 1987-07-30
 
 Regulations Respecting Zoning at Stephenville Airport
 
-P.C. 1987-1455 1987-7-30
+P.C. 1987-1455 1987-07-30
 
 Whereas, pursuant to section 4.5* of the Aeronautics Act, a copy of the proposed Zoning Regulations Respecting Stephenville Airport, substantially in the form set out in the schedule hereto, was published in the Canada Gazette Part I on October 4, 1986 and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of Transport with respect thereto.
 
