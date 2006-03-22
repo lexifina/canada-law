@@ -8,7 +8,7 @@ Registration 2000-03-23
 
 Persistence and Bioaccumulation Regulations
 
-P.C. 2000-348 2000-3-23
+P.C. 2000-348 2000-03-23
 
 Whereas, pursuant to subsection 332(1) of the Canadian Environmental Protection Act, 1999a, the Minister of the Environment published in the Canada Gazette, Part I, on December 11, 1999, a copy of the proposed Persistence and Bioaccumulation Regulations, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
