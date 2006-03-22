@@ -8,7 +8,7 @@ Registration 1993-11-17
 
 Order Transferring to the Department of External Affairs from the Department of the Solicitor General, the Control and Supervision of the Passport Office
 
-P.C. 1993-1903 1993-11-4
+P.C. 1993-1903 1993-11-04
 
 Whereas, pursuant to paragraph 2(a) of the Public Service Rearrangement and Transfer of Duties Act, the control and supervision of the Passport Office was transferred from the Department of External Affairs to the Department of the Solicitor General by Order in Council P.C. 1993-1485 of June 25, 1993*;
 
