@@ -4,7 +4,7 @@ REVISED STATUTES OF CANADA, 1985 ACT
 
 Registration 1989-05-10
 
-P.C. 1989-735 1989-4-28
+P.C. 1989-735 1989-04-28
 
 Whereas the Statute Revision Commission has reported in writing the completion of the 3rd Supplement to the Revised Statutes of Canada, 1985;
 
