@@ -8,7 +8,7 @@ Registration 1996-08-07
 
 Regulations Respecting Zoning at Trenton Airport
 
-P.C. 1996-1225 1996-8-7
+P.C. 1996-1225 1996-08-07
 
 Whereas, pursuant to subsection 5.5(1)* of the Aeronautics Act, a copy of proposed Regulations respecting zoning at Trenton Airport, substantially in the form annexed hereto, was published in two successive issues of newspapers serving the area to which the proposed Regulations relate, namely on November 27 and 28, 1995 in the Belleville Intelligencer, on November 27 and 29, 1995 in the Trentonian and on December 12 and 19, 1995 in the Brighton Independent, and in two successive issues of the Canada Gazette Part I, on July 2 and 9, 1994, and a reasonable opportunity was afforded to interested persons to make representations to the Minister of National Defence with respect to the proposed Regulations;
 
