@@ -8,7 +8,7 @@ Registration 2006-02-22
 
 Order Tranferring from the Minister of Public Safety and Emergency Preparedness to the Minister of Canadian Heritage the Control and Supervision of the Office of Indian Residential Schools Resolution of Canada
 
-P.C. 2006-89 2006-2-6
+P.C. 2006-89 2006-02-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, hereby
 
