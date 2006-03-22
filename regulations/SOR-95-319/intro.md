@@ -8,7 +8,7 @@ Registration 1995-07-06
 
 Order Issuing Directions to the Canadian Radio-Television and Telecommunications Commission Respecting Policy for the Licensing of Direct-To-Home (DTH) Satellite Distribution Undertakings
 
-P.C. 1995-1105 1995-7-6
+P.C. 1995-1105 1995-07-06
 
 Whereas all classes and types of satellite broadcasting undertakings play a significant role in the implementation of the broadcasting policy for Canada set out in subsection 3(1) of the Broadcasting Act*;
 
