@@ -8,7 +8,7 @@ Registration 1985-09-12
 
 Regulations Respecting Payment to Her Majesty in Right of Nova Scotia of the Nova Scotia Share of Offshore Sales Tax Under Part III of the Canada-Nova Scotia Oil and Gas Agreement Act
 
-P.C. 1985-2790 1985-9-12
+P.C. 1985-2790 1985-09-12
 
 Whereas pursuant to subsection 58(3) of the Canada-Nova Scotia Oil and Gas Agreement Act, as that subsection applies by virtue of subsection 70(2) of the said Act, the Minister of Energy, Mines and Resources has furnished a copy of the proposed Nova Scotia Share of Offshore Sales Tax Payment Regulations, in the form set out in the Regulations hereto, to the Minister of Finance for Nova Scotia to the Minister of Mines and Energy for Nova Scotia on September 9th, 1985;
 
