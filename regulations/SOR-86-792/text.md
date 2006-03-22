@@ -8,7 +8,7 @@ Registration 1986-07-24
 
 Regulations Respecting the Determination of the Value for Duty of Imported Goods
 
-P.C. 1986-1668 1986-7-23
+P.C. 1986-1668 1986-07-23
 
 Whereas, pursuant to subsection 164(3) of the Customs Act*, a copy of the proposed Regulations respecting the determination of the value for duty of imported goods was published in the Canada Gazette Part I on March 15, 1986 and a reasonable opportunity was thereby afforded to interested persons to make representations with respect thereto.
 
