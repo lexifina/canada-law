@@ -8,7 +8,7 @@ Registration 1993-12-15
 
 Order Designating the Minister of Industry, Science and Technology as Minister for Purposes of the Act
 
-P.C. 1993-1981 1993-12-2
+P.C. 1993-1981 1993-12-02
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to the definition Minister in section 2 of the Canadian Space Agency Act*, is pleased hereby
 
