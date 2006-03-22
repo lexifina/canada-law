@@ -8,7 +8,7 @@ Registration 1996-06-21
 
 Softwood Lumber Products Export Permit Fees Regulations
 
-P.C. 1996-995 1996-6-21
+P.C. 1996-995 1996-06-21
 
 Whereas the Government of Canada and the Government of the United States concluded the Softwood Lumber Agreement, on May 29, 1996;
 
