@@ -8,7 +8,7 @@ Registration 1995-04-19
 
 Order Designating the Commission of Inquiry into the Deployment of Canadian Forces to Somalia as a Department and the Prime Minister as Appropriate Minister
 
-P.C. 1995-529 1995-3-28
+P.C. 1995-529 1995-03-28
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, is pleased hereby
 
