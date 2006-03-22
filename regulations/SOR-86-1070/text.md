@@ -8,7 +8,7 @@ Registration 1986-11-06
 
 Regulations Respecting the Establishment and Maintenance of a Land Registry System for the Registration of Rights and Interests in Category IA and IA-N Cree-Naskapi Land and in Buildings Situated Thereon
 
-P.C. 1986-2490 1986-11-6
+P.C. 1986-2490 1986-11-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Indian Affairs and Northern Development, pursuant to section 151 of the Cree-Naskapi (of Quebec) Act*, is pleased hereby to make the annexed Regulations respecting the establishment and maintenance of a land registry system for the registration of rights and interests in category IA and IA-N Cree-Naskapi Land and in buildings situated thereon.
 
