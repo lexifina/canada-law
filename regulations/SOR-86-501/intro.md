@@ -8,7 +8,7 @@ Registration 1986-05-01
 
 Order Respecting the Granting of Certain Privileges and Immunities to the Pacific Salmon Commission
 
-P.C. 1986-1083 1986-5-1
+P.C. 1986-1083 1986-05-01
 
 Whereas on January 28, 1985, the Government of Canada and the Government of the United States of America have signed the Treaty between the Government of Canada and the Government of the United States of America concerning Pacific Salmon;
 
