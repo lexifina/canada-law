@@ -8,7 +8,7 @@ Registration 2001-10-04
 
 Exempt Classes of Foreign Banks Regulations
 
-P.C. 2001-1752 2001-10-4
+P.C. 2001-1752 2001-10-04
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 14.2a of the Bank Actb, hereby makes the annexed Exempt Classes of Foreign Banks Regulations.
 
