@@ -8,7 +8,7 @@ Registration 1998-05-14
 
 Order Designating the Province of Manitoba for the Purposes of the Definition “applicable guidelines” in subsection 2(1) of the Divorce Act
 
-P.C. 1998-835 1998-5-14
+P.C. 1998-835 1998-05-14
 
 Whereas the Province of Manitoba has established comprehensive guidelines for the determination of child support that deal with the matters referred to in section 26.1a of the Divorce Actb;
 
