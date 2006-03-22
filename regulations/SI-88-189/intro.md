@@ -8,7 +8,7 @@ Registration 1988-10-12
 
 Minister of National Revenue Authority to Prescribe Fees Order
 
-P.C. 1988-2271 1988-9-29
+P.C. 1988-2271 1988-09-29
 
 Whereas the Governor in Council is of the opinion that the cost of providing copies of documents containing information to be communicated or made available to the public under subsection 149.1(15) of the Income Tax Act should be borne by the persons who receive that service;
 
