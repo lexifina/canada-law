@@ -8,7 +8,7 @@ Registration 1987-12-03
 
 Regulations Respecting Special Excise Services
 
-P.C. 1987-2413 1987-12-3
+P.C. 1987-2413 1987-12-03
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of National Revenue, pursuant to paragraph 125(a)* of the Excise Act, is pleased hereby to make the annexed Regulations respecting special excise services.
 
