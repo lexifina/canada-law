@@ -8,7 +8,7 @@ Registration 1986-07-24
 
 Rules Respecting Public Hearings Held by an Arbitration Committee Pursuant to Section 75.16 of the National Energy Board Act
 
-P.C. 1986-1660 1986-7-23
+P.C. 1986-1660 1986-07-23
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Energy, Mines and Resources, pursuant to section 75.29* of the National Energy Board Act, is pleased hereby to approve
 
