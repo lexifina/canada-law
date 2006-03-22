@@ -8,7 +8,7 @@ Registration 1984-04-04
 
 Order Respecting the Partial Remission of Customs Duties and Sales Tax on Laminated Glass Dinnerware
 
-P.C. 1984-965 1984-3-22
+P.C. 1984-965 1984-03-22
 
 His Excellency the Governor General in Council, considering that it is in the public interest to make the annexed remission order, is pleased hereby, on the recommendation of the Minister of Finance and the Treasury Board and pursuant to section 17 of the Financial Administration Act, to make the annexed Order respecting the partial remission of customs duty and sales tax on laminated glass dinnerware.
 
