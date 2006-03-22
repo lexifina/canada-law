@@ -8,7 +8,7 @@ Registration 1988-09-23
 
 Order Authorizing Theratronics International Limited to Incorporate a Corporation and to Hold and Acquire Shares thereof
 
-P.C. 1988-2231 1988-9-23
+P.C. 1988-2231 1988-09-23
 
 Whereas the Governor in Council, pursuant to subsection 101(6)* of the Financial Administration Act, is satisfied that Theratronics International Limited, as a corporation incorporated under the Canada Business Corporations Act**, is empowered to procure the incorporation of a corporation and to hold and acquire the shares thereof;
 
