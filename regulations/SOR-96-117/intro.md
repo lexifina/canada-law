@@ -8,7 +8,7 @@ Registration 1996-02-13
 
 Regulations Respecting Geophysical Operations in Relation to Exploration for Oil and Gas in any Area to which the Canada Oil and Gas Operations Act Applies
 
-P.C. 1996-166 1996-2-13
+P.C. 1996-166 1996-02-13
 
 Whereas, pursuant to subsection 15(1) of the Canada Oil and Gas Operations Act*, a copy of the proposed Regulations respecting geophysical operations in relation to exploration for oil and gas in any area to which the Canada Oil and Gas Operations Act applies, substantially in the form set out in the annexed text, was published in the Canada Gazette Part I on June 11, 1994, and a reasonable opportunity was afforded to interested persons to make representations with respect thereto;
 
