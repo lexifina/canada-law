@@ -8,7 +8,7 @@ Registration 1982-02-10
 
 Designating the Advisory Council on the Status of Women as a Portion of the Public Service and Authorizing the President to Exercise and Perform all the Powers and Functions of the Treasury Board in Relation to Personnel Management of the Council
 
-P.C. 1982-48 1982-1-14
+P.C. 1982-48 1982-01-14
 
 His Excellency the Governor General in Council, on the recommendation of the Honourable Judy Erola, is pleased hereby
 
