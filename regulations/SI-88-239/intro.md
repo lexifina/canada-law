@@ -4,7 +4,7 @@ REVISED STATUTES OF CANADA, 1985 ACT
 
 Registration 1988-12-21
 
-P.C. 1988-2666 1988-12-7
+P.C. 1988-2666 1988-12-07
 
 Whereas the Statute Revision Commission has reported in writing the completion of the Second Supplement to the Revised Statutes of Canada, 1985;
 
