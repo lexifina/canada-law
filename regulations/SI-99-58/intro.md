@@ -8,7 +8,7 @@ Registration 1999-06-09
 
 Order Designating the Minister of Foreign Affairs, the Minister of National Defence and the Minister of Public Works and Government Services as the Ministers for Purposes of Certain Sections of the Act
 
-P.C. 1999-952 1999-5-27
+P.C. 1999-952 1999-05-27
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to section 5 of the Anti-Personnel Mines Convention Implementation Acta, hereby designates
 
