@@ -8,7 +8,7 @@ Registration 1996-07-03
 
 Railway Traffic and Passenger Tariffs Regulations
 
-P.C. 1996-1064 1996-7-3
+P.C. 1996-1064 1996-07-03
 
 ORDER NO. 96-R-275
 
