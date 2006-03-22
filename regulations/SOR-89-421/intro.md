@@ -8,7 +8,7 @@ Registration 1989-08-24
 
 Regulations Respecting the Fees To Be Paid by the Commissioner of the Bermuda Police Force for Services Provided by the Forensic Laboratory Services and Identification Services of the Royal Canadian Mounted Police
 
-P.C. 1988-1591 1989-8-24
+P.C. 1988-1591 1989-08-24
 
 Whereas the Governor in Council is of the opinion that the cost of services provided to persons by the Royal Canadian Mounted Police should be borne by the persons using those services.
 
