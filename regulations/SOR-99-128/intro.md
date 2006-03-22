@@ -8,7 +8,7 @@ Registration 1999-03-12
 
 Mutual Company (Life Insurance) Conversion Regulations
 
-P.C. 1999-422 1999-3-12
+P.C. 1999-422 1999-03-12
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 236.1a and 237b and paragraph 703(b) of the Insurance Companies Actc, hereby makes the annexed Mutual Company (Life Insurance) Conversion Regulations.
 
