@@ -8,7 +8,7 @@ Registration 1989-09-25
 
 Order Authorizing Petro-Canada Limited and its Wholly-Owned Subsidiaries to Undertake Certain Transactions in Relation to the Completion of the Acquisition of the Assets and Undertaking Comprising the Propane Business of Inter-City Gas Corporation
 
-P.C. 1989-1913 1989-9-25
+P.C. 1989-1913 1989-09-25
 
 Whereas Petro-Canada proposes to acquire the assets and undertaking comprising the propane business of Inter-City Gas Corporation;
 
