@@ -8,7 +8,7 @@ Registration 2004-02-25
 
 Order Transferring from Communication Canada to the Privy Council Office the Control and Supervision of Certain Portions in Communication Canada
 
-P.C. 2004-98 2004-2-16
+P.C. 2004-98 2004-02-16
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a) of the Public Service Rearrangement and Transfer of Duties Act, hereby transfers from Communication Canada to the Privy Council Office control and supervision of those portions of the public service in Communication Canada known as
 
