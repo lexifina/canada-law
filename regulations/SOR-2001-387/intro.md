@@ -8,7 +8,7 @@ Registration 2001-10-04
 
 Factoring Entity Regulations
 
-P.C. 2001-1758 2001-10-4
+P.C. 2001-1758 2001-10-04
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 978a of the Bank Actb, 463c of the Cooperative Credit Associations Actd, 1021e of the Insurance Companies Actf and 531g of the Trust and Loan Companies Acth, hereby makes the annexed Factoring Entity Regulations.
 
