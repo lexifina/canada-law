@@ -8,7 +8,7 @@ Registration 1995-09-20
 
 Order Transferring to the Minister of National Revenue, the Powers, Duties and Functions of the Minister of Industry under the Tax Rebate Discounting Act
 
-P.C. 1995-1481 1995-8-30
+P.C. 1995-1481 1995-08-30
 
 Whereas the expression “Minister of Consumer and Corporate Affairs” in the definition Minister in subsection 2(1) of the Tax Rebate Discounting Act was replaced by the expression “Minister of Industry” pursuant to paragraph 62(1)(t) of the Department of Industry Act*, which Act was brought into force by Order in Council P.C. 1995-536 of March 29, 1995**;
 
