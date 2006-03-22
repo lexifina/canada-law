@@ -61,3 +61,7 @@
   - Royal Typewriter
 
   - Rotary Chair
+
+[Image: Part II Annex A - Map that shows part of Hay River, Northwest Territories, with lot numbers.]
+
+[Image: Part III - Map that shows part of Fort McMurray, Alberta, with lot numbers.]
