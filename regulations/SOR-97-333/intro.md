@@ -8,7 +8,7 @@ Registration 1997-07-05
 
 NAFTA and CCFTA Verification of Origin Regulations
 
-P.C. 1997-964 1997-7-4
+P.C. 1997-964 1997-07-04
 
 Whereas the proposed NAFTA and CCFTA Verification of Origin Regulationsimplement provisions of free trade agreements (NAFTA and CCFTA) and otherwise make no material substantive change in an existing regulation and are therefore, by virtue of paragraphs 164(4)(a.01)a and (d) of the Customs Actb, not required to be published under subsection 164(3) of that Act;
 
