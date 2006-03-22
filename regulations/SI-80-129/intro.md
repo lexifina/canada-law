@@ -8,7 +8,7 @@ Registration 1980-07-23
 
 Assigning to the Minister of the Environment the Administration, Management and Control of Certain Public Lands
 
-P.C. 1980-1828 1980-7-10
+P.C. 1980-1828 1980-07-10
 
 Whereas the Governor in Council is satisfied that the public lands described in the schedule hereto are required for wildlife research, conservation or interpretation.
 
