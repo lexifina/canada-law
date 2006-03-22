@@ -8,7 +8,7 @@ Registration 1987-06-11
 
 Regulations Respecting Limits of Liability for Spills, Authorized Discharges and Debris Emanating or Originating from Work or Activity Related to the Exploration for or Production of Oil and Gas
 
-P.C. 1987-1174 1987-6-11
+P.C. 1987-1174 1987-06-11
 
 Whereas, pursuant to section 12.1* of the Oil and Gas Production and Conservation Act, a copy of proposed Regulations respecting limits of liability for spills, authorized discharges and debris emanating or originating from work or activity related to the exploration for or production of oil and gas was published in the Canada Gazette Part I on January 3, 1987 and a reasonable opportunity was thereby afforded to interested persons to make representations with respect thereto;
 
