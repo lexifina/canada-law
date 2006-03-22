@@ -8,7 +8,7 @@ Registration 2001-10-04
 
 Information Processing Activities (Banks and Authorized Foreign Banks) Regulations
 
-P.C. 2001-1762 2001-10-4
+P.C. 2001-1762 2001-10-04
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsections 410(3)a and 539(3)b of the Bank Actc, hereby makes the annexed Information Processing Activities (Banks and Authorized Foreign Banks) Regulations.
 
