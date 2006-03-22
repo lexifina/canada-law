@@ -8,7 +8,7 @@ Registration 2001-10-04
 
 Aggregate Financial Exposure (Banks) Regulations
 
-P.C. 2001-1734 2001-10-4
+P.C. 2001-1734 2001-10-04
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 978a of the Bank Actb, hereby makes the annexed Aggregate Financial Exposure (Banks) Regulations.
 
