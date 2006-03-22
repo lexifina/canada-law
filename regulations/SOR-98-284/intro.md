@@ -8,7 +8,7 @@ Registration 1998-05-07
 
 Direction to the CRTC (Reservation Of Frequencies For Toronto) Order
 
-P.C. 1998-800 1998-5-7
+P.C. 1998-800 1998-05-07
 
 Whereas it is anticipated that the Canadian Broadcasting Corporation will no longer use frequencies 740 kHz in Toronto and 93.5 MHz in Peterborough, Ontario;
 
