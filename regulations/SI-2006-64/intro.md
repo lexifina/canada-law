@@ -8,7 +8,7 @@ Registration 2006-05-03
 
 Order Designating the Public Appointments Commission Secretariat as a Department and the Executive Director as Deputy Head
 
-P.C. 2006-230 2006-4-21
+P.C. 2006-230 2006-04-21
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, hereby
 
