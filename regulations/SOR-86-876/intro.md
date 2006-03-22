@@ -8,7 +8,7 @@ Registration 1986-08-14
 
 Regulations Prescribing the Terms and Conditions Subject to Which Goods Exported to Canada from any Country but that Pass in Transit Through Another Country Shall Be Deemed to Be Shipped Directly to Canada from the First Mentioned Country
 
-P.C. 1986-1853 1986-8-13
+P.C. 1986-1853 1986-08-13
 
 Whereas, pursuant to subsection 164(3) of the Customs Act, a copy of proposed Regulations, substantially in the form annexed hereto, was published in Part I of the Canada Gazette on March 15, 1986 and a reasonable opportunity was thereby afforded to interested persons to make representations with respect thereto to the Minister of National Revenue.
 
