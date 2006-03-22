@@ -8,7 +8,7 @@ Registration 1993-02-23
 
 Regulations Respecting the Employment of Persons for One or More Specified Periods of Less Than Three Months Totalling Less Than Six Months in the Aggregate During any Consecutive 12-Month Period in the Department of Forestry in the Clerical and Regulatory Group and the Secretarial, Stenographic, Typing Group of the Administrative Support Category, in the Engineering and Scientific Support Group and the Social Science Support Group of the Technical Category, in the Heating, Power and Stationary Plant Operation Group, in the General Labour and Trades Group and the General Services Group of the Operational Category During the Period Beginning on March 1, 1993 and Ending on December 31, 1993
 
-P.C. 1993-323 1993-2-23
+P.C. 1993-323 1993-02-23
 
 Whereas the Public Service Commission has decided that it is not practicable nor in the best interests of the Public Service to apply the provisions of the Public Service Employment Act to all persons appointed on or after March 1, 1993 for one or more specified periods of less than three months totalling less than six months in the aggregate during any consecutive 12-month period for the purpose of being employed in the Department of Forestry in the Clerical and Regulatory group and the Secretarial, Stenographic, Typing group of the Administrative Support Category, in the Engineering and Scientific Support group and the Social Science Support group of the Technical Category, in the Heating, Power and Stationary Plant Operation group, in the General Labour and Trades group and the General Services group of the Operational Category during the period beginning on March 1, 1993 and ending on December 31, 1993;
 
