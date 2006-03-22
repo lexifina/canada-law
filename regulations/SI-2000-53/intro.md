@@ -8,7 +8,7 @@ Registration 2000-07-05
 
 Northwest Territories Mining District and Nunavut Mining District Order
 
-P.C. 2000-1026 2000-6-21
+P.C. 2000-1026 2000-06-21
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Indian Affairs and Northern Development, pursuant to paragraph 23(g)a of the Territorial Lands Act, hereby makes the annexed Northwest Territories Mining District and Nunavut Mining District Order.
 
