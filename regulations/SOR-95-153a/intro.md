@@ -8,7 +8,7 @@ Registration 1995-03-21
 
 Order Approving the Exclusion by the Public Service Commission, from the Operation of the Public Service Employment Act, of all Persons Appointed for a Specified Period on or after April 1, 1995 for the Purpose of Being Employed by Statistics Canada in the Clerical and Regulatory, Programme Administration, Administrative Services, Information Services and General Services Groups in Connection with Data Collection and Data Processing for the 1996 Census of Population, During the Period Beginning on April 1, 1995 and ending on March 31, 1997
 
-P.C. 1995-466 1995-3-21
+P.C. 1995-466 1995-03-21
 
 Whereas the Public Service Commission has decided that it is not practicable nor in the best interests of the Public Service to apply the provisions of the Public Service Employment Act to all persons appointed for a specified period on or after April 1, 1995 for the purpose of being employed by Statistics Canada in the Clerical and Regulatory, Programme Administration, Administrative Services, Information Services and General Services groups in connection with data collection and data processing for the 1996 Census of Population, during the period beginning on April 1, 1995 and ending on March 31, 1997;
 
