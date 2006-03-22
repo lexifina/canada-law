@@ -8,7 +8,7 @@ Registration 1955-11-03
 
 Regulations — Defence Services Pension Act — Part V
 
-P.C. 1955-1636 1955-11-3
+P.C. 1955-1636 1955-11-03
 
 ## Short Title and Application
 
