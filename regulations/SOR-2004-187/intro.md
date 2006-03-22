@@ -8,7 +8,7 @@ Registration 2004-09-01
 
 Eskasoni Band Council Method of Election Regulations
 
-P.C. 2004-958 2004-09-1
+P.C. 2004-958 2004-09-01
 
 Whereas, pursuant to subsection 74(4) of the Indian Act, the majority of the electors of the Eskasoni Band in the Province of Nova Scotia who were present and voted at a referendum have decided that the reserve of the band should for voting purposes consist of one electoral section instead of five, and the Minister of Indian Affairs and Northern Development so recommends;
 
