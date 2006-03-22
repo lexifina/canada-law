@@ -8,7 +8,7 @@ Registration 1993-08-04
 
 Regulations Respecting Zoning at Swift Current Airport
 
-P.C. 1993-1622 1993-8-4
+P.C. 1993-1622 1993-08-04
 
 Whereas, pursuant to section 5.5 of the Aeronautics Act, a copy of the proposed Regulations respecting zoning at Swift Current Airport, substantially in the form set out in the schedule hereto, was published in two successive issues of the Canada Gazette Part I, on March 20th and 27th, 1993, and in two successive issues of the Southwest Booster on March 22nd and April 5th, 1993, and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of Transport with respect thereto;
 
