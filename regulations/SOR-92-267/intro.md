@@ -8,7 +8,7 @@ Registration 1992-05-07
 
 Regulations Respecting the Release of Polychlorinated Dibenzo-Para-Dioxins and Polychlorinated Dibenzofurans in Effluents from Pulp and Paper Mills
 
-P.C. 1992-959 1992-5-7
+P.C. 1992-959 1992-05-07
 
 Whereas pursuant to subsection 48(1) of the Canadian Environmental Protection Act*, the Minister of the Environment published in the Canada Gazette Part I on December 14, 1991 a copy of the proposed Regulations respecting the release of polychlorinated dibenzo-para-dioxins and polychlorinated dibenzofurans in effluents from pulp and paper mills, and amending the List of Toxic Substances in Schedule I to the Canadian Environmental Protection Act*, substantially in the form annexed hereto;
 
