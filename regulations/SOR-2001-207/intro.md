@@ -8,7 +8,7 @@ Registration 2001-06-07
 
 Railway Company Pay Out of Excess Revenue for the Movement of Grain Regulations
 
-P.C. 2001-1051 2001-06-7
+P.C. 2001-1051 2001-06-07
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Transport, pursuant to paragraph 152(c)a of the Canada Transportation Actb, hereby makes the annexed Railway Company Pay Out of Excess Revenue for the Movement of Grain Regulations.
 
