@@ -8,7 +8,7 @@ Registration 1987-11-06
 
 Regulations Prescribing Regions for the Purposes of Subsection 76(1) of the Canada Petroleum Resources Act
 
-P.C. 1987-2254 1987-11-6
+P.C. 1987-2254 1987-11-06
 
 Whereas, pursuant to subsection 107(2) of the Canada Petroleum Resources Act*, a copy of the proposed Regulations prescribing regions for the purposes of subsection 76(1) of the Canada Petroleum Resources Act, in the form set out in the schedule hereto, was published in the Canada Gazette Part I on May 23, 1987 and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of Energy, Mines and Resources or to the Minister of Indian Affairs and Northern Development with respect thereto;
 
