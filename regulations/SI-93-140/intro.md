@@ -8,7 +8,7 @@ Registration 1993-07-14
 
 Order Transferring to the Department of Agriculture the Control and Supervision of those Portions of the Public Service in the Department of Industry, Science and Technology Relating to Agri-Food Processing and Manufacturing and in the Department of Consumer and Corporate Affairs Relating to Agri-Food and Labelling
 
-P.C. 1993-1486 1993-6-25
+P.C. 1993-1486 1993-06-25
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a) of the Public Service Rearrangement and Transfer of Duties Act, is pleased hereby to transfer to the Department of Agriculture the control and supervision of the following portions of the public service, namely
 
