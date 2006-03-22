@@ -8,7 +8,7 @@ Registration 1996-09-18
 
 Order Designating the Winnipeg Airports Authority Inc. as a Designated Airport Authority and Designating the Date for the Transfer of the Winnipeg International Airport to the Winnipeg Airports Authority Inc.
 
-P.C. 1996-1388 1996-8-28
+P.C. 1996-1388 1996-08-28
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Transport and the Treasury Board, pursuant to subsection 2(2) of the Airport Transfer (Miscellaneous Matters) Acta, hereby designates
 
