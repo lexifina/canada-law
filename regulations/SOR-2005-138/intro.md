@@ -8,7 +8,7 @@ Registration 2005-05-10
 
 Related Party of a Retail Association Regulations
 
-P.C. 2005-811 2005-5-10
+P.C. 2005-811 2005-05-10
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 410(1.1)a and paragraph 463(i.2)b of the Cooperative Credit Associations Actc, hereby makes the annexed Related Party of a Retail Association Regulations.
 
