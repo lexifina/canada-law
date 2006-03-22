@@ -8,7 +8,7 @@ Registration 1990-02-14
 
 Order Placing Members of the Canadian Forces on Active Service (ONUCA — Central America)
 
-P.C. 1990-192 1990-2-1
+P.C. 1990-192 1990-02-01
 
 Whereas the Security Council of the United Nations, by Resolution 644 of November 7, 1989, established under its authority a United Nations Observer Group in Central America (ONUCA) to conduct on-site verification of the cessation of aid to irregular forces and insurrectionist movements in Central America and of the cessation of the use of the territory of one State for attacks on other States in Central America;
 
