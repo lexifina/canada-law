@@ -8,7 +8,7 @@ Registration 1995-04-19
 
 Order Transferring from the Minister of Finance, to the Minister of National Health and Welfare and to the Minister of Employment and Immigration Certain Powers, Duties and Functions with Respect to Certain Programs
 
-P.C. 1995-593 1995-4-4
+P.C. 1995-593 1995-04-04
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a) of the Public Service Rearrangement and Transfer of Duties Act, is pleased hereby to transfer
 
