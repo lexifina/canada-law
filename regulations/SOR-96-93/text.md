@@ -8,7 +8,7 @@ Registration 1996-01-23
 
 Order Setting Aside Certain Lands for the Gwaii Haanas National Park Reserve
 
-P.C. 1996-78 1996-1-23
+P.C. 1996-78 1996-01-23
 
 Whereas the title to the lands described in the annexes to the annexed Order is vested in Her Majesty in right of Canada;
 
@@ -207,6 +207,8 @@ Surveyor General and Director
 Legal Surveys Division
 
 December 2, 1994
+
+[Image: Map of the boundaries of South Moresby National Park Reserve (now known as Gwaii Haanas National Park Reserve of Canada)]
 
 ### (Province of British Columbia OIC No. 1432)
 
