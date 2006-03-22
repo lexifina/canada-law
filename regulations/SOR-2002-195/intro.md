@@ -8,7 +8,7 @@ Registration 2002-05-23
 
 Regulations Clarifying the Application of Provisions of the Convention on the Privileges and Immunities of the United Nations
 
-P.C. 2002-827 2002-5-23
+P.C. 2002-827 2002-05-23
 
 Whereas the Governor General in Council considers it necessary to clarify, in relation to section 5 of the Foreign Missions and International Organizations Acta, the application of the Convention on the Privileges and Immunities of the United Nations.
 
