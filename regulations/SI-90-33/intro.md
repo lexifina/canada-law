@@ -8,7 +8,7 @@ Registration 1990-03-14
 
 Order Designating the Minister of Industry, Science and Technology as Minister for Purposes of the Act
 
-P.C. 1990-392 1990-2-23
+P.C. 1990-392 1990-02-23
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to section 2 of the Agricultural and Rural Development Act (ARDA), is pleased hereby
 
