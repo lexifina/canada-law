@@ -8,7 +8,7 @@ Registration 1981-02-25
 
 The Socio-Economic and Environmental Terms and Conditions in Respect of the Certificate of Public Convenience and Necessity Declared To Be Issued Under Subsection 20(1) of the Northern Pipeline Act to Foothills Pipe Lines (South Yukon) Ltd. in Respect of the Swift River Portion of the Pipeline in the Province of British Columbia
 
-P.C. 1981-212 1981-1-29
+P.C. 1981-212 1981-01-29
 
 Order No. NP-MO-11-80
 
