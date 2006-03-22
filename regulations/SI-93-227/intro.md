@@ -8,7 +8,7 @@ Registration 1993-12-15
 
 Order Designating the Minister of Communications as Appropriate Minister with Respect to the National Battlefields Commission
 
-P.C. 1993-1979 1993-12-2
+P.C. 1993-1979 1993-12-02
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph (c.1)* of the definition appropriate Minister in section 2 of the Financial Administration Act, is pleased hereby
 
