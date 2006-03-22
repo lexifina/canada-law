@@ -8,7 +8,7 @@ Registration 1979-02-14
 
 Minister of Communications Authority to Prescribe Fees Order
 
-P.C. 1979-18 1979-1-18
+P.C. 1979-18 1979-01-18
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Communications and the Treasury Board, pursuant to paragraph 13(b) of the Financial Administration Act, is pleased hereby
 
