@@ -8,7 +8,7 @@ Registration 2004-04-21
 
 Order Transferring Certain Portions of the Public Service Commission to the Public Service Human Resources Management Agency of Canada
 
-P.C. 2004-369 2004-3-30
+P.C. 2004-369 2004-03-30
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a) of the Public Service Rearrangement and Transfer of Duties Act, hereby transfers from the Public Service Commission to the Public Service Human Resources Management Agency of Canada, effective April 1, 2004, the control and supervision of those portions of the public service in the Public Service Commission known as
 
