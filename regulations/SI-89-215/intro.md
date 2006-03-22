@@ -8,7 +8,7 @@ Registration 1989-10-11
 
 Solicitor General of Canada Authority to Prescribe Fees or Charges Order (Police Information Retrieval System)
 
-P.C. 1989-1899 1989-9-21
+P.C. 1989-1899 1989-09-21
 
 Whereas the Governor in Council is of the opinion that the cost of providing services or the use of facilities to persons by the Royal Canadian Mounted Police should be borne by the persons to whom those services or facilities are provided.
 
