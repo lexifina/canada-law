@@ -8,7 +8,7 @@ Registration 1992-08-12
 
 Withdrawal of Certain Lands (North and South Baffin, Kitikmeot East and West and Keewatin, N.W.T.) from Disposal Order
 
-P.C. 1992-1598 1992-7-16
+P.C. 1992-1598 1992-07-16
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Indian Affairs and Northern Development, and for the reason that the lands are required to facilitate the settlement of native land claims, pursuant to paragraph 23(a) of the Territorial Lands Act, is pleased hereby:
 
