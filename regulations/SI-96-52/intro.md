@@ -8,7 +8,7 @@ Registration 1996-06-26
 
 Order Transferring Food Inspection Activities from the Minister of National Health and Welfare to the Minister of Agriculture and Agri-Food and Transferring Food Safety Policy Activities from the Department of Agriculture and Agri-Food to the Department of National Health and Welfare
 
-P.C. 1996-884 1996-6-13
+P.C. 1996-884 1996-06-13
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a) of the Public Service Rearrangement and Transfer of Duties Act, hereby transfers, effective July 1, 1996:
 
