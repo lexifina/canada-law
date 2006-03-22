@@ -8,7 +8,7 @@ Registration 1988-09-28
 
 Order Assigning to the Minister of the Environment the Administration, Management and Control of Certain Public Lands
 
-P.C. 1988-2036 1988-9-15
+P.C. 1988-2036 1988-09-15
 
 Whereas the Governor General in Council is satisfied that the public lands described in the schedule hereto are required for wildlife research, conservation or interpretation;
 
