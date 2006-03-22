@@ -8,7 +8,7 @@ Registration 1995-03-08
 
 Order Respecting the Withdrawal from Disposal of Certain Lands in the Northwest Territories
 
-P.C. 1995-228 1995-2-14
+P.C. 1995-228 1995-02-14
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Indian Affairs and Northern Development, pursuant to paragraph 23(a) of the Territorial Lands Act, is pleased hereby:
 
