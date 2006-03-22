@@ -8,7 +8,7 @@ Registration 1995-03-22
 
 Order Transferring from the Department of Employment and Immigration to the Department of National Revenue the Control and Supervision of those Portions of the Public Service in the Income Security Programs Branch relating to Child Tax Benefit Program and Special Allowances under the Children’s Special Allowances Act
 
-P.C. 1995-342 1995-2-28
+P.C. 1995-342 1995-02-28
 
 Whereas, pursuant to paragraph 2(a) of the Public Service Rearrangement and Transfer of Duties Act, the control and supervision of the Income Security Programs Branch were transferred from the Department of National Health and Welfare to the Department of Employment and Immigration by Order in Council P.C. 1993-1488 of June 25, 1993*;
 
