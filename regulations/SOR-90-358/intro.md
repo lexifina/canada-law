@@ -8,7 +8,7 @@ Registration 1990-06-15
 
 Order Authorizing the Canada Post Corporation to Procure the Incorporation of Canada Post Systems Management Limited
 
-P.C. 1990-1170 1990-6-15
+P.C. 1990-1170 1990-06-15
 
 Whereas the Governor in Council, pursuant to subsection 91(6) of the Financial Administration Act, is satisfied that the Canada Post Corporation is empowered under section 16 of the Canada Post Corporation Act to undertake the transaction described in the annexed Order;
 
