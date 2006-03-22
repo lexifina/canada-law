@@ -8,7 +8,7 @@ Registration 1985-08-07
 
 Solicitor General of Canada Authority to Prescribe Fees Order
 
-P.C. 1985-2320 1985-7-24
+P.C. 1985-2320 1985-07-24
 
 Whereas the Governor General in Council is of the opinion that part of the cost of providing performances by the Royal Canadian Mounted Police Musical Ride should be borne by the sponsors of the Ride.
 
