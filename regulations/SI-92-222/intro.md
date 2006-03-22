@@ -8,7 +8,7 @@ Registration 1992-12-30
 
 Order No. 2 Placing Members of the Canadian Forces on Active Service (Somalia)
 
-P.C. 1992-2519 1992-12-7
+P.C. 1992-2519 1992-12-07
 
 Whereas the Security Council of the United Nations, by Resolution 794 of December 3, 1992, determined that the magnitude of the human tragedy caused by the conflict in Somalia, further exacerbated by the obstacles being created to the distribution of humanitarian assistance, constitutes a threat to international peace and security;
 
