@@ -8,7 +8,7 @@ Registration 1999-06-23
 
 Exchange Rate (Authorized Foreign Banks) Regulations
 
-P.C. 1999-1159 1999-6-23
+P.C. 1999-1159 1999-06-23
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsections 545(2)a and (6)a of the Bank Actb, hereby makes the annexed Exchange Rate (Authorized Foreign Banks) Regulations.
 
