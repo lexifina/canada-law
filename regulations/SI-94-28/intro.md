@@ -8,7 +8,7 @@ Registration 1994-03-23
 
 Reservation to the Crown Waiver Order (Great Slave Lake, N.T.)
 
-P.C. 1994-390 1994-3-10
+P.C. 1994-390 1994-03-10
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Indian Affairs and Northern Development, is pleased hereby,
 
