@@ -8,7 +8,7 @@ Registration 1994-09-13
 
 Regulations Respecting Zoning at Teslin Airport
 
-P.C. 1994-1525 1994-9-13
+P.C. 1994-1525 1994-09-13
 
 Whereas, pursuant to section 5.5 of the Aeronautics Act, a copy of the proposed Regulations respecting zoning at Teslin Airport, substantially in the form set out in the schedule hereto, was published in two successive issues of the Canada Gazette Part I on June 11th and 18th, 1994, and in two successive issues of The Whitehorse Star on May 27th and 30th, 1994, and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of Transport with respect thereto;
 
