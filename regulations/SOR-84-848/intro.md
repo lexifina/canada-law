@@ -8,7 +8,7 @@ Registration 1984-11-01
 
 Regulations Respecting the Interim Payment to Her Majesty in Right of Nova Scotia of the Nova Scotia Share of Offshore Revenue Under Part III of the Canada-Nova Scotia Oil and Gas Agreement Act
 
-P.C. 1984-3486 1984-11-1
+P.C. 1984-3486 1984-11-01
 
 Whereas, pursuant to subsection 70(2) of the Canada-Nova Scotia Oil and Gas Agreement Act*, a copy of the proposed Nova Scotia Share of Offshore Revenue Interim Period Payment Regulations , in the form set out in the schedule hereto, was furnished to the Minister of Finance for Nova Scotia and to the Minister of Mines and Energy for Nova Scotia on October 18, 1984;
 
