@@ -8,7 +8,7 @@ Registration 1983-02-04
 
 Regulations Respecting Oil and Gas Operations on Canada Lands
 
-P.C. 1983-334 1983-2-3
+P.C. 1983-334 1983-02-03
 
 Whereas a copy of the proposed Canada Oil and Gas Operations Regulations was published in the Canada Gazette Part I on May 8, 1982 and a reasonable opportunity was thereby afforded to interested persons to make representations with respect thereto.
 
