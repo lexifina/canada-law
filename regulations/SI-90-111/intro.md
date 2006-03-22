@@ -8,7 +8,7 @@ Registration 1990-09-26
 
 Order Placing Members of the Canadian Forces on Active Service (Arabian Peninsula)
 
-P.C. 1990-1995 1990-9-15
+P.C. 1990-1995 1990-09-15
 
 Whereas on August 2, 1990, Iraq invaded Kuwait without justification;
 
