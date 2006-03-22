@@ -8,7 +8,7 @@ Registration 2001-10-04
 
 Investment Limits (Canadian Societies) Regulations
 
-P.C. 2001-1765 2001-10-4
+P.C. 2001-1765 2001-10-04
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 553a, 564b and 1021c of the Insurance Companies Actd, hereby makes the annexed Investment Limits (Canadian Societies) Regulations.
 
