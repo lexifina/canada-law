@@ -8,7 +8,7 @@ Registration 2004-02-25
 
 Order Designating the Commission of Inquiry into the Actions of Canadian Officials in Relation to Maher Arar as a Department and Designating the Prime Minister as Appropriate Minister with Respect to the Commission
 
-P.C. 2004-72 2004-2-12
+P.C. 2004-72 2004-02-12
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, hereby
 
