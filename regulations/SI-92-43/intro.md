@@ -8,7 +8,7 @@ Registration 1992-03-11
 
 Order Placing Members of the Canadian Forces on Active Service (Cambodia)
 
-P.C. 1992-355 1992-2-27
+P.C. 1992-355 1992-02-27
 
 Whereas the Security Council of the United Nations, by Resolution 717 of October 16, 1991, established a United Nations Advance Mission in Cambodia to assist in the initial implementation of the Agreements on a Comprehensive Political Settlement of the Cambodia Conflict, signed in Paris on October 23, 1991;
 
