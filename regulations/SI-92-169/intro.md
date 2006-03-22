@@ -8,7 +8,7 @@ Registration 1992-09-23
 
 Order Placing Members of the Canadian Forces on Active Service (Somalia)
 
-P.C. 1992-2006 1992-9-8
+P.C. 1992-2006 1992-09-08
 
 Whereas the Security Council of the United Nations, by Resolution 751 of April 24, 1992, established a United Nations Operation in Somalia to promote the process of reconciliation and political settlement in Somalia and to provide urgent humanitarian assistance;
 
