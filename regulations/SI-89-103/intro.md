@@ -4,7 +4,7 @@ NATIONAL DEFENCE ACT
 
 Registration 1989-04-26
 
-P.C. 1989-583 1989-4-6
+P.C. 1989-583 1989-04-06
 
 Whereas it is desirable, in consequence of action undertaken by Canada to provide forces for collective defence under the North Atlantic Treaty, to place officers and non-commissioned members of the Canadian Forces on active service;
 
