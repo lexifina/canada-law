@@ -8,7 +8,7 @@ Registration 1986-06-25
 
 Minister of Public Works Authority to Prescribe Fees Order
 
-P.C. 1986-1346 1986-6-5
+P.C. 1986-1346 1986-06-05
 
 Whereas the Governor General in Council is of the opinion that the cost of the use of government parking facilities provided to the public should be borne by the persons using those facilities.
 
