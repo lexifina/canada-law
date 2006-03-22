@@ -8,7 +8,7 @@ Registration 1992-03-11
 
 Order Designating the National Transportation Act Review Commission as a Department and the Prime Minister as Appropriate Minister
 
-P.C. 1992-293 1992-2-20
+P.C. 1992-293 1992-02-20
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, is pleased hereby
 
