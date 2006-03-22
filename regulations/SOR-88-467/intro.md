@@ -8,7 +8,7 @@ Registration 1988-09-06
 
 Order Authorizing the Acquisition, from Gulf + Western Industries, Inc. or any of its Subsidiaries, by the Canada Development Investment Corporation of Shares Representing Fifty-one Per Cent of a Corporation To Be Created which will own the Businesses of Ginn and Company (Canada), Formerly a Division of Xerox Canada Inc., and GLC Publishers Limited
 
-P.C. 1988-1943 1988-9-1
+P.C. 1988-1943 1988-09-01
 
 Whereas the Canada Development Investment Corporation is a parent Crown corporation within the meaning of the Financial Administration Act;
 
