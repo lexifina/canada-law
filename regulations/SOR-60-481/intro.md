@@ -8,7 +8,7 @@ Registration 1960-10-20
 
 Quebec Apple Growers’ Marketing Order
 
-P.C. 1960-1430 1960-10- 20
+P.C. 1960-1430 1960-10-20
 
 WHEREAS under the provisions of the Agricultural Products Marketing Act, the Governor in Council may by order grant authority in interprovincial and export trade to any board or agency authorized under the law of any province to exercise powers of regulation in relation to the marketing of any agricultural product locally within the province, and for such purposes to exercise all or any powers like the powers exercisable by such board or agency in relation to the marketing of such product locally within the province;
 
