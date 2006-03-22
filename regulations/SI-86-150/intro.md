@@ -8,7 +8,7 @@ Registration 1986-08-20
 
 Assigning the Administration, Management and Control of Certain Lands from the Minister of Indian Affairs and Northern Development to the Minister of the Environment
 
-P.C. 1985-2663 1985-8-28
+P.C. 1985-2663 1985-08-28
 
 Whereas it is in the public interest to establish a National Wildlife Area in the Bracebridge-Goodsir Inlet region of Bathurst Island as recommended by the Minister of Indian Affairs and Northern Development following a review of a report for the establishment of the Polar Bear Pass Ecological Site;
 
