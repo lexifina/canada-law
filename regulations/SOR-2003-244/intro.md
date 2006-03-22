@@ -8,7 +8,7 @@ Registration 2003-06-18
 
 Exemption from Approval for Certain Investments in Intragroup Service Entities (Life Companies and Insurance Holding Companies) Regulations
 
-P.C. 2003-995 2003-6-18
+P.C. 2003-995 2003-06-18
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to paragraphs 501(b)a and 977(b)b and section 1021b of the Insurance Companies Actc, hereby makes the annexed Exemption from Approval for Certain Investments in Intragroup Service Entities (Life Companies and Insurance Holding Companies) Regulations.
 
