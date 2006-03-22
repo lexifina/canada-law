@@ -8,7 +8,7 @@ Registration 1984-06-07
 
 Regulations Respecting Occupational Health and Safety in Uranium Mines in the Province of Ontario
 
-P.C. 1984-1955 1984-6-7
+P.C. 1984-1955 1984-06-07
 
 Whereas Part IV of the Canada Labour Code applies, subject to any other Act of the Parliament of Canada and any regulations thereunder,
 
