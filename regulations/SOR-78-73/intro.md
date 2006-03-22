@@ -8,7 +8,7 @@ Registration 1978-01-24
 
 Regulations Respecting Conversion of Values Expressed in Gold Francs into Canadian Dollar Equivalents for Purposes of the Canada Shipping Act
 
-P.C. 1978-104 1978-1-19
+P.C. 1978-104 1978-01-19
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance and the Minister of Transport, is pleased hereby
 
