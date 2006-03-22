@@ -8,7 +8,7 @@ Registration 1998-10-01
 
 International Submarine Cable Licences Regulations
 
-P.C. 1998-1773 1998-10-1
+P.C. 1998-1773 1998-10-01
 
 Whereas, pursuant to subsection 22(4) of the Telecommunications Acta, a copy of the proposed International Submarine Cable Licences Regulations, substantially in the form set out in the annexed regulations, was published in the Canada Gazette, Part I, on July 25, 1998 and a reasonable opportunity was thereby given to interested persons to make representations to the Minister of Industry with respect to the proposed Regulations;
 
