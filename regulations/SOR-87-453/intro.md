@@ -8,7 +8,7 @@ Registration 1987-07-30
 
 Zoning Regulations Respecting Quesnel Airport
 
-P.C. 1987-1459 1987-7-30
+P.C. 1987-1459 1987-07-30
 
 Whereas, pursuant to section 4.5* of the Aeronautics Act, a copy of the proposed Zoning regulations respecting Quesnel Airport, substantially in the form set out in the schedule hereto, was published in the Canada Gazette Part I on March 22, 1986 and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of Transport with respect thereto.
 
