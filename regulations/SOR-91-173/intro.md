@@ -8,7 +8,7 @@ Registration 1991-02-28
 
 Regulations Respecting Zoning at Chatham Airport
 
-P.C. 1991-349 1991-2-28
+P.C. 1991-349 1991-02-28
 
 Whereas, pursuant to section 5.5* of the Aeronautics Act, a copy of the proposed Zoning Regulations respecting Chatham Airport, substantially in the form set out in the schedule hereto, was published in two successive issues of the Canada Gazette Part I, on July 30th and August 6th, 1988, and in two successive issues of the Chatham Daily News on September 2nd and 3rd, 1988, and in two successive issues of the Blenheim News-Tribune on August 31st and September 7th, 1988, and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of Transport with respect thereto;
 
