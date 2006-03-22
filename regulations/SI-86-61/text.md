@@ -8,7 +8,7 @@ Registration 1986-04-30
 
 Order Respecting the Remission of Customs Duties and Sales Tax on Pet Food Imported for Testing
 
-P.C. 1986-963 1986-4-17
+P.C. 1986-963 1986-04-17
 
 Her Excellency the Governor General in Council, considering that it is in the public interest to make the annexed remission Order, is pleased hereby, on the recommendation of the Minister of Finance and the Treasury Board, pursuant to section 17* of the Financial Administration Act, to make the annexed Order respecting the remission of customs duty and sales tax on pet food imported for testing.
 
