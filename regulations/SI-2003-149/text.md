@@ -8,7 +8,7 @@ Registration 2003-08-27
 
 Order Respecting the Withdrawal from Disposal of Certain Lands in Nunavut (The Nunavik Marine Region, Nunavut)
 
-P.C. 2003-1231 2003-8-13
+P.C. 2003-1231 2003-08-13
 
 [Repealed, SI/2006-60, s. 5]
 
