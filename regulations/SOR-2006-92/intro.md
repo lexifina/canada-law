@@ -8,7 +8,7 @@ Registration 2006-05-11
 
 Banking Industry Commission-paid Salespeople Hours of Work Regulations
 
-P.C. 2006-371 2006-5-11
+P.C. 2006-371 2006-05-11
 
 Whereas, pursuant to subsection 248(1) of the Canada Labour Code, the Minister of Labour on February 10, 2004 appointed a Commissioner to make an inquiry into and concerning the employment of the class of employees known as commission-paid salespeople who are employed in the banking industry in Canada and to report to the Minister as to whether the general hours of work provisions of that Act can reasonably be applied to that class of employees without adversely affecting the banks and the employees;
 
