@@ -8,7 +8,7 @@ Registration 2006-05-31
 
 Order Transferring from the Minister of Canadian Heritage to the Minister of Indian Affairs and Northern Development the Control and Supervision of the Office of Indian Residential Schools Resolution of Canada and ordering the Minister of Indian Affairs and Northern Development to Preside Over the Office
 
-P.C. 2006-399 2006-5-17
+P.C. 2006-399 2006-05-17
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, hereby
 
