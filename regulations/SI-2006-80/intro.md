@@ -8,7 +8,7 @@ Registration 2006-05-31
 
 Order Transferring from the Canadian Firearms Centre to the Royal Canadian Mounted Police the Control and Supervision of the Canadian Firearms Centre
 
-P.C. 2006-388 2006-5-17
+P.C. 2006-388 2006-05-17
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Act, hereby transfers from the Canadian Firearms Centre to the Royal Canadian Mounted Police, effective May 17, 2006, the control and supervision of all of the portions of the federal public administration within the Canadian Firearms Centre.
 
