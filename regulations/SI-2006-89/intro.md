@@ -8,7 +8,7 @@ Registration 2006-06-14
 
 Office of the Governor-General’s Secretary Exclusion Approval Order
 
-P.C. 2006-434 2006-6-1
+P.C. 2006-434 2006-06-01
 
 Whereas, pursuant to subsection 20(3) of the Public Service Employment Acta, the Public Service Commission has re-applied, subject to the approval of the Governor in Council, the provisions of that Act to the positions excluded under the Office of the Governor-General’s Secretary Exclusion Approval Orderb;
 
