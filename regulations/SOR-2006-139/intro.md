@@ -8,7 +8,7 @@ Registration 2006-06-15
 
 Order Rescinding Decision No. 618-W-2005 of the Canadian Transportation Agency
 
-P.C. 2006-532 2006-6-15
+P.C. 2006-532 2006-06-15
 
 Whereas, pursuant to section 40 of the Canada Transportation Act, the Laurentian Pilotage Authority has petitioned the Governor in Council to rescind Decision No. 618-W-2005 of the Canadian Transportation Agency dated October 14, 2005;
 
