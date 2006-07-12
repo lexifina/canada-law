@@ -8,7 +8,7 @@ Registration 2002-08-28
 
 Order Respecting the Withdrawal from Disposal of Certain Lands in the Northwest Territories (Salt River First Nation, N.W.T.)
 
-P.C. 2002-1415 2002-8-8
+P.C. 2002-1415 2002-08-08
 
 [Repealed, SI/2006-98, s. 5]
 
