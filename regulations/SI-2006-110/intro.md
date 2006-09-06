@@ -8,7 +8,7 @@ Registration 2006-09-06
 
 Order Giving Notice of Decisions not to add Certain Species to the List of Endangered Species
 
-P.C. 2006-769 2006-8-15
+P.C. 2006-769 2006-08-15
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of the Environment, pursuant to subsections 27(1.1) and (1.2) of the Species at Risk Acta (the Act), hereby
 
