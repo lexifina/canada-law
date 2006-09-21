@@ -8,7 +8,7 @@ Registration 2005-06-07
 
 Motor Carrier Safety Fitness Certificate Regulations
 
-P.C. 2005-1128 2005-6-7
+P.C. 2005-1128 2005-06-07
 
 Whereas pursuant to section 16.1a of the Motor Vehicle Transport Actb, the Minister of Transport has consulted with each province affected by the proposed Motor Carrier Safety Fitness Certificate Regulations, in the annexed form;
 
