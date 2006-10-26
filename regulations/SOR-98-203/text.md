@@ -8,7 +8,7 @@ Registration 1998-03-24
 
 Public Agents Firearms Regulations
 
-P.C. 1998-478 1998-3-24
+P.C. 1998-478 1998-03-24
 
 Whereas, pursuant to section 118 of the Firearms Acta, the Minister of Justice had the proposed Public Agents Firearms Regulations, substantially in the annexed form, laid before each House of Parliament on October 30, 1997, which date is at least 30 sitting days before the date of this Order;
 
