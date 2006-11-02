@@ -8,7 +8,7 @@ Registration 2001-12-06
 
 Canada Small Business Financing (Establishment and Operation of Capital Leasing Pilot Project) Regulations
 
-P.C. 2001-2237 2001-12-6
+P.C. 2001-2237 2001-12-06
 
 Whereas, pursuant to subsection 13(5) of the Canada Small Business Financing Acta, the Minister of Industry caused a copy of the proposed Canada Small Business Financing (Establishment and Operation of Capital Leasing Pilot Project) Regulations, substantially in the form set out in the annexed regulations, to be laid before the House of Commons and before the Senate on October 3, 2001;
 
