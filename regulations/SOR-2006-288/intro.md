@@ -8,7 +8,7 @@ Registration 2006-11-09
 
 Order Varying Telecom Decision CRTC 2005-28
 
-P.C. 2006-1314 2006-11-9
+P.C. 2006-1314 2006-11-09
 
 Whereas, on May 12, 2005, the Canadian Radio-television and Telecommunications Commission rendered Telecom Decision CRTC 2005-28 (“the Decision”), entitled Regulatory framework for voice communication services using Internet Protocol;
 
