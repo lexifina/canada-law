@@ -8,7 +8,7 @@ Registration 1999-06-17
 
 Ranch-raised Fur Pelts Designation Regulations
 
-P.C. 1999-1122 1999-6-17
+P.C. 1999-1122 1999-06-17
 
 [Repealed, SOR/2006-293, s. 6]
 
