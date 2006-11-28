@@ -8,7 +8,7 @@ Registration 2001-10-04
 
 Prospectus Exemptions (Bank Holding Companies) Regulations
 
-P.C. 2001-1785 2001-10-4
+P.C. 2001-1785 2001-10-04
 
 [Repealed, SOR/2006-318, s. 6]
 
