@@ -8,7 +8,7 @@ Registration 1994-01-13
 
 Prospectus Exemptions (Trust and Loan Companies) Regulations
 
-P.C. 1994-55 1994-1-13
+P.C. 1994-55 1994-01-13
 
 [Repealed, SOR/2006-321, s. 4]
 
