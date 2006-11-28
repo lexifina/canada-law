@@ -8,7 +8,7 @@ Registration 2000-03-23
 
 Insider Reports Exemptions (Banks) Regulations
 
-P.C. 2000-368 2000-3-23
+P.C. 2000-368 2000-03-23
 
 [Repealed, SOR/2006-310, s. 6]
 
