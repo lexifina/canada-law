@@ -8,7 +8,7 @@ Registration 1995-07-26
 
 Regulations Respecting the Form, Content and Distribution of a Preliminary Prospectus and Prospectus Relating to the Securities of a Cooperative Credit Association
 
-P.C. 1995-1181 1995-7-26
+P.C. 1995-1181 1995-07-26
 
 [Repealed, SOR/2006-319, s. 5]
 
