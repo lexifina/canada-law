@@ -8,7 +8,7 @@ Registration 1994-01-13
 
 Prospectus Exemptions (Cooperative Credit Associations) Regulations
 
-P.C. 1994-53 1994-1-13
+P.C. 1994-53 1994-01-13
 
 [Repealed, SOR/2006-319, s. 4]
 
