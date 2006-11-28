@@ -8,7 +8,7 @@ Registration 1994-01-13
 
 Prospectus Exemptions (Banks) Regulations
 
-P.C. 1994-52 1994-1-13
+P.C. 1994-52 1994-01-13
 
 [Repealed, SOR/2006-318, s. 4]
 
