@@ -8,7 +8,7 @@ Registration 1996-06-21
 
 Export Permits Regulations (Softwood Lumber Products)
 
-P.C. 1996-994 1996-6-21
+P.C. 1996-994 1996-06-21
 
 [Repealed, SOR/2007-15, s. 5]
 
