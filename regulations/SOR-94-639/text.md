@@ -8,7 +8,7 @@ Registration 1994-10-07
 
 Regulations Prescribing Those Projects and Classes of Projects For Which an Environmental Assessment is not Required
 
-P.C. 1994-1688 1994-10-7
+P.C. 1994-1688 1994-10-07
 
 [Repealed, SOR/2007-108, s. 5]
 
