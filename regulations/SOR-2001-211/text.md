@@ -8,7 +8,7 @@ Registration 2001-06-07
 
 Plum Pox Virus Compensation Regulations
 
-P.C. 2001-1064 2001-6-7
+P.C. 2001-1064 2001-06-07
 
 [Repealed, SOR/2007-110, s. 1]
 
