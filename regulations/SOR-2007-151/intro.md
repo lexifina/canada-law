@@ -8,7 +8,7 @@ Registration 2007-06-14
 
 “MV Sonia” Remission Order, 2007
 
-P.C. 2007-1002 2007-6-14
+P.C. 2007-1002 2007-06-14
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 115 of the Customs Tariffa, hereby makes the annexed “MV Sonia” Remission Order, 2007.
 
