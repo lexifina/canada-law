@@ -8,7 +8,7 @@ Registration 2003-08-27
 
 Order Respecting the Withdrawal from Disposal of Certain Lands in the Northwest Territories (Deh Cho First Nations, N.W.T.)
 
-P.C. 2003-1230 2003-8-13
+P.C. 2003-1230 2003-08-13
 
 [Repealed, SI/2007-68, s. 5]
 
