@@ -8,7 +8,7 @@ Registration 1997-08-20
 
 Non-Canadian Ships Safety Order
 
-P.C. 1997-1078 1997-7-25
+P.C. 1997-1078 1997-07-25
 
 [Repealed, SI/2007-62, s. 3]
 
