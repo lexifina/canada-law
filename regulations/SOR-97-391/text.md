@@ -8,7 +8,7 @@ Registration 1997-07-28
 
 Marine Certification Regulations
 
-P.C. 1997-1079 1997-7-25
+P.C. 1997-1079 1997-07-25
 
 [Repealed, SOR/2007-115, s. 402]
 
