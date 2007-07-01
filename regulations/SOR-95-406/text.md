@@ -8,7 +8,7 @@ Registration 1995-08-15
 
 Regulations Prescribing How Standards to be Incorporated by Reference Into the Regulations are to be Made Public
 
-P.C. 1995-1338 1995-8-15
+P.C. 1995-1338 1995-08-15
 
 [Repealed, SOR/2006-128, s. 1]
 
