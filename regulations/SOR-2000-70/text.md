@@ -8,7 +8,7 @@ Registration 2000-02-24
 
 Ship Registration and Tonnage Regulations
 
-P.C. 2000-216 2000-2-24
+P.C. 2000-216 2000-02-24
 
 [Repealed, SOR/2007-126, s. 19]
 
