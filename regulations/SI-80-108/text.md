@@ -8,7 +8,7 @@ Registration 1980-06-11
 
 Load Line Assignment Authorization Order
 
-P.C. 1980-1445 1980-5-29
+P.C. 1980-1445 1980-05-29
 
 [Repealed, SI/2007-62, s. 1]
 
