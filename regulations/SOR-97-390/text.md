@@ -8,7 +8,7 @@ Registration 1997-07-28
 
 Crewing Regulations
 
-P.C. 1997-1077 1997-7-25
+P.C. 1997-1077 1997-07-25
 
 [Repealed, SOR/2007-115, s. 401]
 
