@@ -8,7 +8,7 @@ Registration 2007-09-18
 
 Agricultural Product Priority Claim (Banks) Regulations
 
-P.C. 2007-1348 2007-9-18
+P.C. 2007-1348 2007-09-18
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subparagraph 427(7)(b)(ii)a and section 978b of the Bank Actc, hereby makes the annexed Agricultural Product Priority Claim (Banks) Regulations.
 
