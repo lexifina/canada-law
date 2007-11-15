@@ -8,7 +8,7 @@ Registration 1989-08-24
 
 Regulations Respecting the Advertising, Sale and Importation of Products that are Composed of or Contain Crocidolite Asbestos Fibres
 
-P.C. 1989-1709 1989-8-24
+P.C. 1989-1709 1989-08-24
 
 [Repealed, SOR/2007-260, s. 7]
 
