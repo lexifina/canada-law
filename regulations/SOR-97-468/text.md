@@ -8,7 +8,7 @@ Registration 1997-10-09
 
 Canada Health and Social Transfer Regulations
 
-P.C. 1997-1463 1997-10-9
+P.C. 1997-1463 1997-10-09
 
 [Repealed, SOR/2007-303, s. 44]
 
