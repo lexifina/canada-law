@@ -8,7 +8,7 @@ Registration 1994-04-14
 
 Regulations Respecting Fiscal Equalization Payments and the Recovery of Over-Payments for the Fiscal Year Beginning on April 1, 1994
 
-P.C. 1994-557 1994-4-14
+P.C. 1994-557 1994-04-14
 
 [Repealed, SOR/2007-303, s. 44]
 
