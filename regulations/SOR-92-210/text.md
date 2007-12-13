@@ -8,7 +8,7 @@ Registration 1992-04-10
 
 Regulations Respecting Fiscal Equalization Payments in Respect of the Fiscal Year Beginning on April 1, 1992
 
-P.C. 1992-756 1992-4-10
+P.C. 1992-756 1992-04-10
 
 [Repealed, SOR/2007-303, s. 44]
 
