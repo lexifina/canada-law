@@ -8,7 +8,7 @@ Registration 1982-07-09
 
 Regulations Respecting Population Recovery Adjustment Payments
 
-P.C. 1982-2018 1982-7-8
+P.C. 1982-2018 1982-07-08
 
 [Repealed, SOR/2007-303, s. 44]
 
