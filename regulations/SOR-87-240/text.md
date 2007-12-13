@@ -8,7 +8,7 @@ Registration 1987-04-15
 
 Regulations Respecting the Payments or Contributions that may be made Under Parts I, II and IV of the Federal-Provincial Fiscal Arrangements and Federal Post-Secondary Education and Health Contributions Act, 1977, in Respect of Fiscal Years Beginning on or After April 1, 1987
 
-P.C. 1987-789 1987-4-15
+P.C. 1987-789 1987-04-15
 
 [Repealed, SOR/2007-303, s. 44]
 
