@@ -8,7 +8,7 @@ Registration 1999-04-15
 
 Fiscal Equalization Payments Regulations, 1999
 
-P.C. 1999-627 1999-4-15
+P.C. 1999-627 1999-04-15
 
 [Repealed, SOR/2007-303, s. 44]
 
