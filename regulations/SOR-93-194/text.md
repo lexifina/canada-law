@@ -8,7 +8,7 @@ Registration 1993-04-14
 
 Regulations Respecting the Payments or Contributions that may be Made Under Parts I, II And IV of the Federal-Provincial Fiscal Arrangements and Federal Post-Secondary Education and Health Contributions Act, in Respect of Fiscal Years Beginning on or After April 1, 1992
 
-P.C. 1993-730 1993-4-14
+P.C. 1993-730 1993-04-14
 
 [Repealed, SOR/2007-303, s. 44]
 
