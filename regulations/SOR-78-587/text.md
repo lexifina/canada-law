@@ -8,7 +8,7 @@ Registration 1978-07-24
 
 Regulations Made Pursuant to Parts I, II, III, V, VI and VII of the Federal-Provincial Fiscal Arrangements and Federal Post-Secondary Education and Health Contribution Act
 
-P.C. 1978-2300 1978-7-20
+P.C. 1978-2300 1978-07-20
 
 [Repealed, SOR/2007-303, s. 44]
 
