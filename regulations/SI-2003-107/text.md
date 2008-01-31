@@ -8,7 +8,7 @@ Registration 2003-06-04
 
 Order Respecting the Withdrawal from Disposal of Certain Tracts of Territorial Lands in the Northwest Territories (Nành’Geenjit Gwitr’it Tigwaa’in/Working for the Land: Gwich’in Land Use Plan), N.W.T.
 
-P.C. 2003-691 2003-5-15
+P.C. 2003-691 2003-05-15
 
 [Repealed, SI/2008-20, s. 5]
 
