@@ -8,7 +8,7 @@ Registration 2003-03-12
 
 Order Respecting the Withdrawal from Disposal of Certain Lands (Tuktut Nogait National Park, Northwest Territories and Nunavut)
 
-P.C. 2003-270 2003-2-27
+P.C. 2003-270 2003-02-27
 
 [Repealed, SI/2008-26, s. 5]
 
