@@ -8,7 +8,7 @@ Registration 1989-04-28
 
 Regulations Prescribing the Manner of Calculation of Contribution Rates
 
-P.C. 1989-711 1989-4-28
+P.C. 1989-711 1989-04-28
 
 [Repealed, SOR/2008-50, s. 5]
 
