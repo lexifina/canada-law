@@ -8,7 +8,7 @@ Registration 2000-02-10
 
 Prescribed Deposits (Banks without Deposit Insurance) Regulations
 
-P.C. 2000-133 2000-2-10
+P.C. 2000-133 2000-02-10
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsections 413(5)a and (6)a of the Bank Actb, hereby makes the annexed Prescribed Deposits (Banks without Deposit Insurance) Regulations.
 
