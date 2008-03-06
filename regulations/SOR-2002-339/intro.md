@@ -8,7 +8,7 @@ Registration 2002-09-24
 
 Shared Premises Regulations (Banks)
 
-P.C. 2002-1563 2002-9-24
+P.C. 2002-1563 2002-09-24
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to paragraph 413.3(4)(a)a of the Bank Actb, hereby makes the annexed Shared Premises Regulations (Banks).
 
