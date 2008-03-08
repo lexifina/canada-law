@@ -8,7 +8,7 @@ Registration 2008-03-06
 
 Notices of Uninsured Deposits Regulations (Retail Associations)
 
-P.C. 2008-517 2008-3-6
+P.C. 2008-517 2008-03-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 378.2(3)a of the Cooperative Credit Associations Actb, hereby makes the annexed Notices of Uninsured Deposits Regulations (Retail Associations).
 
