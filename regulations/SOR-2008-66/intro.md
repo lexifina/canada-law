@@ -8,7 +8,7 @@ Registration 2008-03-06
 
 Prescribed Deposits (Trust and Loan Companies Without Deposit Insurance) Regulations
 
-P.C. 2008-518 2008-3-6
+P.C. 2008-518 2008-03-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 413(5)a of the Trust and Loan Companies Actb, hereby makes the annexed Prescribed Deposits (Trust and Loan Companies Without Deposit Insurance) Regulations.
 
