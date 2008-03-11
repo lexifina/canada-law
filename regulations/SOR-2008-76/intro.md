@@ -8,7 +8,7 @@ Registration 2008-03-11
 
 Point Lepreau, New Brunswick Nuclear Facility Exclusion Regulations (Parts I, II and III of the Canada Labour Code and the Non-Smokers’ Health Act)
 
-P.C. 2008-547 2008-3-11
+P.C. 2008-547 2008-03-11
 
 Whereas the nuclear facility at Point Lepreau, New Brunswick is a work or undertaking that is a corporation — the New Brunswick Power Nuclear Corporation — that is an agent of Her Majesty in right of New Brunswick whose activities are regulated pursuant to the Nuclear Safety and Control Acta;
 
