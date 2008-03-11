@@ -8,7 +8,7 @@ Registration 2005-05-10
 
 Children’s Jewellery Regulations
 
-P.C. 2005-805 2005-5-10
+P.C. 2005-805 2005-05-10
 
 [Repealed, SOR/2008-90, s. 1]
 
