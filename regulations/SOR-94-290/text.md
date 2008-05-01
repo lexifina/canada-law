@@ -8,7 +8,7 @@ Registration 1994-04-14
 
 Rules for Regulating the Practice and Procedure of the Competition Tribunal
 
-P.C. 1994-548 1994-4-14
+P.C. 1994-548 1994-04-14
 
 [Repealed, SOR/2008-141, s. 141]
 
