@@ -8,7 +8,7 @@ Registration 2008-05-01
 
 Competition Tribunal Rules
 
-P.C. 2008-818 2008-5-1
+P.C. 2008-818 2008-05-01
 
 The Competition Tribunal, pursuant to subsection 16(1) of the Competition Tribunal Acta and subject to the approval of the Governor in Council, hereby makes the annexed Competition Tribunal Rules.
 
