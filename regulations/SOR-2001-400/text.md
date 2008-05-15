@@ -8,7 +8,7 @@ Registration 2001-10-04
 
 Material Percentage Regulations
 
-P.C. 2001-1771 2001-10-4
+P.C. 2001-1771 2001-10-04
 
 [Repealed, SOR/2008-163, s. 3]
 
