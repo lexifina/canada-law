@@ -8,7 +8,7 @@ Registration 2008-05-15
 
 Material Banking Group Percentage Regulations
 
-P.C. 2008-943 2008-5-15
+P.C. 2008-943 2008-05-15
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 978a of the Bank Actb, hereby makes the annexed Material Banking Group Percentage Regulations.
 
