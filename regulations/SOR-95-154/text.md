@@ -8,7 +8,7 @@ Registration 1995-03-21
 
 Regulations Respecting an Exemption from the Operation of Section 14 of the Export and Import Permits Act for Certain Beef and Veal Imports
 
-P.C. 1995-467 1995-3-21
+P.C. 1995-467 1995-03-21
 
 [Repealed, SOR/2008-153, s. 1]
 
