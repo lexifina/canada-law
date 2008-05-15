@@ -8,7 +8,7 @@ Registration 2003-02-13
 
 Information Technology Activities (Life Companies) Regulations
 
-P.C. 2003-187 2003-2-13
+P.C. 2003-187 2003-02-13
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 501a and 1021b of the Insurance Companies Actc, hereby makes the annexed Information Technology Activities (Life Companies) Regulations.
 
