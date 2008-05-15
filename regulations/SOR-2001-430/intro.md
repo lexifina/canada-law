@@ -8,7 +8,7 @@ Registration 2001-10-04
 
 Specialized Financing (Retail Associations) Regulations
 
-P.C. 2001-1801 2001-10-4
+P.C. 2001-1801 2001-10-04
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 389a, 396a and 463b of the Cooperative Credit Associations Actc, hereby makes the annexed Specialized Financing (Retail Associations) Regulations.
 
