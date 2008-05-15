@@ -8,7 +8,7 @@ Registration 1977-08-03
 
 Regulations Respecting the Extension for a Further Twenty Year Period of the Final Licence for the Development of Water Power at Horseshoe Falls on the Bow River in the Province Of Alberta
 
-P.C. 1977-2153 1977-7-28
+P.C. 1977-2153 1977-07-28
 
 [Repealed, SOR/2008-170, s. 1]
 
