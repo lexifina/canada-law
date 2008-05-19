@@ -8,7 +8,7 @@ Registration 2002-02-28
 
 Name Use (Affiliates of Banks, or Bank Holding Companies, that Are Not Widely Held) Regulations
 
-P.C. 2002-274 2002-2-28
+P.C. 2002-274 2002-02-28
 
 [Repealed, SOR/2008-158, s. 3]
 
