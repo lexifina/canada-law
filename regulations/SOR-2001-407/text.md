@@ -8,7 +8,7 @@ Registration 2001-10-04
 
 Name Use (Foreign Banks) Regulations
 
-P.C. 2001-1778 2001-10-4
+P.C. 2001-1778 2001-10-04
 
 [Repealed, SOR/2008-156, s. 5]
 
