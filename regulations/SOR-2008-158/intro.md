@@ -8,7 +8,7 @@ Registration 2008-05-15
 
 Name Use (Affiliates of Banks or Bank Holding Companies) Regulations
 
-P.C. 2008-938 2008-5-15
+P.C. 2008-938 2008-05-15
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 978a and subsection 983(18)b of the Bank Actc, hereby makes the annexed Name Use (Affiliates of Banks or Bank Holding Companies) Regulations.
 
