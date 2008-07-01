@@ -8,7 +8,7 @@ Registration 2002-02-28
 
 Index-linked Deposits Interest Disclosure Regulations
 
-P.C. 2002-273 2002-2-28
+P.C. 2002-273 2002-02-28
 
 [Repealed, SOR/2008-180, s. 14]
 
