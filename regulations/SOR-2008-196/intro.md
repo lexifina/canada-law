@@ -8,7 +8,7 @@ Registration 2008-06-11
 
 Evaluation of Impaired Operation (Drugs and Alcohol) Regulations
 
-P.C. 2008-1033 2008-6-11
+P.C. 2008-1033 2008-06-11
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Justice, pursuant to section 254.1a of the Criminal Codeb, hereby makes the annexed Evaluation of Impaired Operation (Drugs and Alcohol) Regulations.
 
