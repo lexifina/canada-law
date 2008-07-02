@@ -8,7 +8,7 @@ Registration 1995-12-07
 
 Regulations Respecting the Registration of Lobbyists
 
-P.C. 1995-2056 1995-12-7
+P.C. 1995-2056 1995-12-07
 
 [Repealed, SOR/2008-116, s. 12]
 
