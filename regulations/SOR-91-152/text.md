@@ -8,7 +8,7 @@ Registration 1991-02-21
 
 Regulations Respecting Chlorobiphenyls
 
-P.C. 1991-300 1991-2-21
+P.C. 1991-300 1991-02-21
 
 [Repealed, SOR/2008-273, s. 46]
 
