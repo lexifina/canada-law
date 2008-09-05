@@ -8,7 +8,7 @@ Registration 2007-06-27
 
 Order Respecting the Withdrawal from Disposal of Certain Lands in the Northwest Territories (Deh Cho First Nations, N.W.T.)
 
-P.C. 2007-966 2007-6-14
+P.C. 2007-966 2007-06-14
 
 [Repealed, SI/2008-103, s. 5]
 
