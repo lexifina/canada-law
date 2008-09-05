@@ -8,7 +8,7 @@ Registration 2007-06-27
 
 Withdrawal of Certain Lands in the Northwest Territories (Edéhzhie (Horn Plateau), N.W.T.) from Disposal Order
 
-P.C. 2007-1003 2007-6-14
+P.C. 2007-1003 2007-06-14
 
 [Repealed, SI/2008-102, s. 5]
 
