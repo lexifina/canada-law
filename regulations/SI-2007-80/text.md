@@ -8,7 +8,7 @@ Registration 2007-08-22
 
 Withdrawal of Certain Lands in the Northwest Territories (Nahanni National Park Reserve of Canada) from Disposal Order
 
-P.C. 2007-1202 2007-7-31
+P.C. 2007-1202 2007-07-31
 
 [Repealed, SI/2008-101, s. 5]
 
