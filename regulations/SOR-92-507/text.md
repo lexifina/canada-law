@@ -8,7 +8,7 @@ Registration 1992-08-27
 
 Regulations Respecting The Storage Of Material Containing Chlorobiphenyls (PCBs)
 
-P.C. 1992-1842 1992-8-27
+P.C. 1992-1842 1992-08-27
 
 [Repealed, SOR/2008-273, s. 47]
 
