@@ -8,6 +8,6 @@ Registration 2008-04-03
 
 Conference of Defence Ministers of the Americas (CDMA) Privileges and Immunities Order, 2008
 
-P.C. 2008-616 2008-4-3
+P.C. 2008-616 2008-04-03
 
 [Repealed by operation of law, 1991, c. 41, s. 5]
