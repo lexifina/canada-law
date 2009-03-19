@@ -8,7 +8,7 @@ Registration 1993-02-11
 
 Regulations Respecting Zoning at Waterloo-Guelph Airport
 
-P.C. 1993-264 1993-2-11
+P.C. 1993-264 1993-02-11
 
 [Repealed, SOR/2006-78, s. 7]
 
