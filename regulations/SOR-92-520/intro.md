@@ -8,7 +8,7 @@ Registration 1992-08-27
 
 Order Respecting an Increase in Compensation for Merchant Seamen and their Dependants, 1992
 
-P.C. 1992-1866 1992-8-27
+P.C. 1992-1866 1992-08-27
 
 Whereas the annexed order does not increase the amount or maximum rate of earnings payable to merchant seamen as compensation to an amount or maximum rate of earnings that exceeds the highest equivalent amount or maximum rate of earnings presently specified in the enactments of the Legislature of the Province of Nova Scotia, New Brunswick, Prince Edward Island or Newfoundland relating to compensation of workers and their dependants for accidents occurring to workers during the course of their employment;
 
