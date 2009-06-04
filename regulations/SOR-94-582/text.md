@@ -8,7 +8,7 @@ Registration 1994-08-30
 
 Regulations Respecting Measures to Give Effect to the Resolution of the Security Council of the United Nations Concerning Rwanda
 
-P.C. 1994-1428 1994-8-30
+P.C. 1994-1428 1994-08-30
 
 [Repealed, SOR/2009-170, s. 1]
 
