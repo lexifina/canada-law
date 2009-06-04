@@ -8,7 +8,7 @@ Registration 1995-06-06
 
 Regulations Respecting Computer Reservation Systems (CRS) Operated in Canada for the Purpose of Displaying or Selling Air Services
 
-P.C. 1995-887 1995-6-6
+P.C. 1995-887 1995-06-06
 
 Whereas the Government wishes to promote aeronautics, in accordance with the Aeronautics Act, by ensuring that air carriers offering passenger air services that are displayed or sold in Canada are guaranteed fair and neutral presentation of those services in any computer reservation system operated in Canada for the purpose of displaying or selling air services;
 
