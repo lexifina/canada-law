@@ -8,7 +8,7 @@ Registration 2009-06-18
 
 CEFTA Rules of Origin for Casual Goods Regulations
 
-P.C. 2009-1038 2009-6-18
+P.C. 2009-1038 2009-06-18
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 16(2)a of the Customs Tariffb, hereby makes the annexed CEFTA Rules of Origin for Casual Goods Regulations.
 
