@@ -8,7 +8,7 @@ Registration 2006-08-29
 
 Set Top Boxes Remission Order
 
-P.C. 2006-799 2006-8-29
+P.C. 2006-799 2006-08-29
 
 [Repealed, SOR/2009-230, s. 1]
 
