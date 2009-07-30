@@ -8,7 +8,7 @@ Registration 2006-07-12
 
 Order Respecting the Withdrawal from Disposal of Certain Lands in the Northwest Territories (Salt River First Nation, N.W.T.)
 
-P.C. 2006-547 2006-6-22
+P.C. 2006-547 2006-06-22
 
 [Repealed, SI/2009-73, s. 5]
 
