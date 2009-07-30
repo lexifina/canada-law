@@ -8,7 +8,7 @@ Registration 1993-08-05
 
 Order Respecting the Remission of Customs Duty on Beer Originating in the United States
 
-P.C. 1993-1664 1993-8-5
+P.C. 1993-1664 1993-08-05
 
 [Repealed, SOR/2009-230, s. 1]
 
