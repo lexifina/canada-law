@@ -8,7 +8,7 @@ Registration 1997-03-19
 
 British Preferential Tariff Direct Shipment Without Transhipment Exemption Order — Hong Kong Special Administrative Region of the People’s Republic of China
 
-P.C. 1997-385 1997-3-19
+P.C. 1997-385 1997-03-19
 
 [Repealed, SOR/2009-230, s. 1]
 
