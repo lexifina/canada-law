@@ -8,7 +8,7 @@ Registration 1990-08-28
 
 Order Respecting the Partial Remission of Customs Duties and Sales Tax on Non-Alcoholic Wine
 
-P.C. 1990-1841 1990-8-28
+P.C. 1990-1841 1990-08-28
 
 [Repealed, SOR/2009-230, s. 1]
 
