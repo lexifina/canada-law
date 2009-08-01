@@ -8,7 +8,7 @@ Registration 2009-07-30
 
 CPFTA Tariff Preference Regulations
 
-P.C. 2009-1205 2009-7-30
+P.C. 2009-1205 2009-07-30
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 16(2)a of the Customs Tariffb, hereby makes the annexed CPFTA Tariff Preference Regulations.
 
