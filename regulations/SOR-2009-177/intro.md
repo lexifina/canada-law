@@ -8,7 +8,7 @@ Registration 2009-06-11
 
 Order Designating Nova Scotia for the Purposes of the Criminal Interest Rate Provisions of the Criminal Code
 
-P.C. 2009-946 2009-6-11
+P.C. 2009-946 2009-06-11
 
 Whereas Nova Scotia has legislative measures that protect recipients of payday loans and that provide for limits on the total cost of borrowing under a payday loan agreement;
 
