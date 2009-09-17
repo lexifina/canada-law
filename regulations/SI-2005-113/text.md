@@ -8,7 +8,7 @@ Registration 2005-11-16
 
 Order Respecting the Withdrawal from Disposal of Certain Lands in the Northwest Territories (Sahoyúé — ʔehdacho (Grizzly Bear Mountain and Scented Grass Hills), National Historic Site, N.W.T.)
 
-P.C. 2005-1900 2005-11-1
+P.C. 2005-1900 2005-11-01
 
 [Repealed, SI/2009-94, s. 4]
 
