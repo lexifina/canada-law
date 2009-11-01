@@ -8,7 +8,7 @@ Registration 2009-10-01
 
 Order Designating British Columbia for the Purposes of the Criminal Interest Rate Provisions of the Criminal Code
 
-P.C. 2009-1629 2009-10-1
+P.C. 2009-1629 2009-10-01
 
 Whereas British Columbia has legislative measures that protect recipients of payday loans and that provide for limits on the total cost of borrowing under a payday loan agreement;
 
