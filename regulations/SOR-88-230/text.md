@@ -8,7 +8,7 @@ Registration 1988-04-14
 
 Regulations Respecting the Administration and Registration of Interests and Instruments in Relation to Frontier Lands and Prescribing Fees to be Paid in Respect of Such Interests and Instruments
 
-P.C. 1988-668 1988-4-14
+P.C. 1988-668 1988-04-14
 
 Whereas, pursuant to subsection 107(2) of the Canada Petroleum Resources Act*, a copy of proposed Regulations respecting the administration and registration of interests and instruments in relation to frontier lands and prescribing fees to be paid in respect of such interests and instruments, substantially in the form annexed hereto, was published in the Canada Gazette Part I on January 23, 1988 and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of Energy, Mines and Resources and the Minister of Indian Affairs and Northern Development with respect thereto.
 
