@@ -8,7 +8,7 @@ Registration 2009-10-01
 
 Order Designating Ontario for the Purposes of the Criminal Interest Rate Provisions of the Criminal Code
 
-P.C. 2009-1628 2009-10-1
+P.C. 2009-1628 2009-10-01
 
 Whereas Ontario has legislative measures that protect recipients of payday loans and that provide for limits on the total cost of borrowing under a payday loan agreement;
 
