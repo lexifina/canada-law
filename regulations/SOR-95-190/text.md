@@ -8,7 +8,7 @@ Registration 1995-04-11
 
 Regulations Respecting Safety, Conservation Practices and the Protection of the Environment in Operations Undertaken for the Production of Petroleum in the Nova Scotia Offshore Area
 
-P.C. 1995-605 1995-4-4
+P.C. 1995-605 1995-04-04
 
 [Repealed, SOR/2009-317, s. 105]
 
