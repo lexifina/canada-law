@@ -8,7 +8,7 @@ Registration 1995-02-21
 
 Regulations Respecting Safety, Conservation Practices and the Protection of the Environment in Operations Undertaken for the Production of Petroleum in the Newfoundland Offshore Area
 
-P.C. 1995-256 1995-2-21
+P.C. 1995-256 1995-02-21
 
 [Repealed, SOR/2009-316, s. 105]
 
