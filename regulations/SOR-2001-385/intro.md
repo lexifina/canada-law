@@ -8,7 +8,7 @@ Registration 2001-10-04
 
 Exemption from Restrictions on Investments (Insurance Companies, Insurance Holding Companies and Societies) Regulations
 
-P.C. 2001-1756 2001-10-4
+P.C. 2001-1756 2001-10-04
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to paragraphs 501(a)a and (b)a and 554(9)(a)b and (b)b of the Insurance Companies Actc, hereby makes the annexed Exemption from Restrictions on Investments (Insurance Companies, Insurance Holding Companies and Societies) Regulations.
 
