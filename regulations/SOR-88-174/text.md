@@ -8,7 +8,7 @@ Registration 1988-03-10
 
 Regulations Levying a Streetworks Tax in the Town of Jasper
 
-P.C. 1988-455 1988-3-10
+P.C. 1988-455 1988-03-10
 
 [Repealed, SOR/2010-23, s. 10]
 
