@@ -8,7 +8,7 @@ Registration 2010-03-17
 
 Order Giving Notice of Decisions Not to Add Certain Species to the List of Endangered Species
 
-P.C. 2010-202 2010-2-23
+P.C. 2010-202 2010-02-23
 
 List of Wildlife Species at Risk (Decisions Not to Add Certain Species) Order
 
