@@ -8,7 +8,7 @@ Registration 2010-02-02
 
 Order Designating Alberta for the Purposes of the Criminal Interest Rate Provisions of the Criminal Code
 
-P.C. 2010-100 2010-2-2
+P.C. 2010-100 2010-02-02
 
 Whereas Alberta has legislative measures that protect recipients of payday loans and that provide for limits on the total cost of borrowing under a payday loan agreement;
 
