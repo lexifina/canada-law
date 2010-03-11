@@ -8,7 +8,7 @@ Registration 2010-03-11
 
 Declarations Regulations (Chemical Weapons Convention)
 
-P.C. 2010-259 2010-3-11
+P.C. 2010-259 2010-03-11
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Foreign Affairs, pursuant to sections 11a and 18 of the Chemical Weapons Convention Implementation Actb, hereby makes the annexed Declarations Regulations (Chemical Weapons Convention).
 
