@@ -8,7 +8,7 @@ Registration 2009-11-05
 
 Vancouver 2010 Aviation Security Regulations
 
-P.C. 2009-1855 2009-11-5
+P.C. 2009-1855 2009-11-05
 
 [Repealed, SOR/2009-298, s. 47]
 
