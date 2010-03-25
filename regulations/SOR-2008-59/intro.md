@@ -8,7 +8,7 @@ Registration 2008-03-06
 
 Corporate Interrelationships (Insurance Companies and Insurance Holding Companies) Regulations
 
-P.C. 2008-511 2008-3-6
+P.C. 2008-511 2008-03-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 76.01a and 755.1b and subsection 1021(1)c of the Insurance Companies Actd, hereby makes the annexed Corporate Interrelationships (Insurance Companies and Insurance Holding Companies) Regulations.
 
