@@ -8,7 +8,7 @@ Registration 2008-03-06
 
 Corporate Interrelationships (Banks and Bank Holding Companies) Regulations
 
-P.C. 2008-509 2008-3-6
+P.C. 2008-509 2008-03-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 72.1a and 716.1b and subsection 978(1)c of the Bank Actd, hereby makes the annexed Corporate Interrelationships (Banks and Bank Holding Companies) Regulations
 
