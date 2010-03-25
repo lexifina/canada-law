@@ -8,7 +8,7 @@ Registration 2008-03-06
 
 Corporate Interrelationships (Trust and Loan Companies) Regulations
 
-P.C. 2008-512 2008-3-6
+P.C. 2008-512 2008-03-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 75.1a and subsection 531(1)b of the Trust and Loan Companies Actc, hereby makes the annexed Corporate Interrelationships (Trust and Loan Companies) Regulations.
 
