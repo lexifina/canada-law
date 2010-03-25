@@ -8,7 +8,7 @@ Registration 2008-03-06
 
 Corporate Interrelationships (Cooperative Credit Associations) Regulations
 
-P.C. 2008-510 2008-3-6
+P.C. 2008-510 2008-03-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 80.1a and subsection 463(1)b of the Cooperative Credit Associations Actc, hereby makes the annexed Corporate Interrelationships (Cooperative Credit Associations) Regulations.
 
