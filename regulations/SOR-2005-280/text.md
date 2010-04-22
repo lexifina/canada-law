@@ -8,7 +8,7 @@ Registration 2005-08-31
 
 Boat and Fire Drill and Means of Exit Regulations
 
-C.P. 2005-1530 2005-8-31
+C.P. 2005-1530 2005-08-31
 
 [Repealed, SOR/2010-83, s. 38]
 
