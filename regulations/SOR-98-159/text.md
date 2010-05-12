@@ -8,7 +8,7 @@ Registration 1998-03-12
 
 Motor Vehicle Restraint Systems and Booster Cushions Safety Regulations
 
-P.C. 1998-355 1998-3-12
+P.C. 1998-355 1998-03-12
 
 [Repealed, SOR/2010-90, s. 701]
 
