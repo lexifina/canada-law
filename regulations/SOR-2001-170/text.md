@@ -8,7 +8,7 @@ Registration 2001-05-10
 
 Place of Supply (GST/HST) Regulations
 
-P.C. 2001-827 2001-5-10
+P.C. 2001-827 2001-05-10
 
 [Repealed, SOR/2010-117, s. 59]
 
