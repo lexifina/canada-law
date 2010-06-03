@@ -8,7 +8,7 @@ Registration 1987-03-26
 
 Regulations Made Under Part II of the Canada Labour Code Respecting Occupational Safety and Health of Employees Employed on Ships Registered in Canada While in Operation, or on Uncommissioned Ships of Her Majesty in Right of Canada and Employees Employed in The Loading and Unloading of Ships
 
-P.C. 1987-585 1987-3-26
+P.C. 1987-585 1987-03-26
 
 [Repealed, SOR/2010-120, s. 282]
 
