@@ -8,7 +8,7 @@ Registration 1997-04-08
 
 Regulations Respecting the Hiring of Persons within Student Employment Programs
 
-P.C. 1997-488 1997-4-8
+P.C. 1997-488 1997-04-08
 
 [Repealed, SOR/2010-148, s. 8]
 
