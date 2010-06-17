@@ -8,7 +8,7 @@ Registration 2010-07-07
 
 Student Employment Programs Participants Exclusion Approval Order
 
-P.C. 2010-775 2010-6-17
+P.C. 2010-775 2010-06-17
 
 Whereas the Public Service Commission has decided that it is neither practicable nor in the best interests of the public service to apply certain provisions of the Public Service Employment Acta to participants in the Federal Student Work Experience Program, the Research Affiliate Program, the Post-Secondary Co-op/Internship Program or any other student employment program established by the Treasury Board after consultation with the Public Service Commission, for the purposes of hiring and during the course of their employment under the program;
 
