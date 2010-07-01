@@ -8,7 +8,7 @@ Registration 2010-04-29
 
 Nova Scotia HST Regulations, 2010
 
-P.C. 2010-559 2010-4-29
+P.C. 2010-559 2010-04-29
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to the definition tax ratea in subsection 123(1) and sections 277b and 277.1c of the Excise Tax Actd, hereby makes the annexed Nova Scotia HST Regulations, 2010.
 
