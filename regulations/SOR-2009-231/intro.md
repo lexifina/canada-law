@@ -8,7 +8,7 @@ Registration 2009-07-30
 
 Ottawa Macdonald-Cartier International Airport Zoning Regulations
 
-P.C. 2009-1267 2009-7-30
+P.C. 2009-1267 2009-07-30
 
 Whereas, pursuant to subsection 5.5(1)a of the Aeronautics Actb, a notice of the proposed Ottawa Macdonald-Cartier International Airport Zoning Regulations, was published in two successive issues of the Canada Gazette, Part I, on March 15 and March 22, 2008, and issues of the Ottawa Citizen and Le Droit on March 26 and 29, 2008 and May 2 and 3, 2008, and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of Transport, Infrastructure and Communities with respect to the proposed Regulations;
 
