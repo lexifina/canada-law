@@ -8,7 +8,7 @@ Registration 2006-09-28
 
 Interest Rates (Excise Tax Act) Regulations
 
-P.C. 2006-1057 2006-9-28
+P.C. 2006-1057 2006-09-28
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsections 59(3.1)a and (3.4)b and section 277c of the Excise Tax Act, hereby makes the annexed Interest Rates (Excise Tax Act) Regulations.
 
