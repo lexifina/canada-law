@@ -8,7 +8,7 @@ Registration 2009-03-12
 
 Infrastructure Projects Environmental Assessment Adaptation Regulations
 
-P.C. 2009-392 2009-3-12
+P.C. 2009-392 2009-03-12
 
 [Repealed, 2010, c. 12, s. 2171]
 
