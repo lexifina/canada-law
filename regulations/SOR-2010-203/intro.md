@@ -8,7 +8,7 @@ Registration 2010-09-23
 
 Certain Ships Remission Order, 2010
 
-P.C. 2010-1164 2010-9-23
+P.C. 2010-1164 2010-09-23
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 115a of the Customs Tariffb, hereby makes the annexed Certain Ships Remission Order, 2010.
 
