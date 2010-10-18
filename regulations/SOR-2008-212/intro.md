@@ -8,7 +8,7 @@ Registration 2008-06-12
 
 Order Designating Manitoba for the Purposes of the Criminal Interest Rate Provisions of the Criminal Code
 
-P.C. 2008-1091 2008-6-12
+P.C. 2008-1091 2008-06-12
 
 Whereas Manitoba has legislative measures that protect recipients of payday loans and that provide for limits on the total cost of borrowing under a payday loan agreement;
 
