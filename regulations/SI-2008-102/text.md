@@ -8,7 +8,7 @@ Registration 2008-09-17
 
 Withdrawal from Disposal of Certain Tracts of Territorial Lands in the Northwest Territories (Edéhzhíe (Horn Plateau)) Order
 
-P.C. 2008-1676 2008-9-5
+P.C. 2008-1676 2008-09-05
 
 [Repealed, SI/2010-84, s. 5]
 
