@@ -8,7 +8,7 @@ Registration 2008-09-17
 
 Withdrawal from Disposal of Certain Tracts of Territorial Lands in the Northwest Territories (Dehcho First Nations) Order
 
-P.C. 2008-1677 2008-9-5
+P.C. 2008-1677 2008-09-05
 
 [Repealed, SI/2010-83, s. 5]
 
