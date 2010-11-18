@@ -8,7 +8,7 @@ Registration 1986-09-11
 
 Regulations Respecting the Advertising, Sale and Importation of Cribs and Cradles
 
-P.C. 1986-2086 1986-9-11
+P.C. 1986-2086 1986-09-11
 
 [Repealed, SOR/2010-261, s. 44]
 
