@@ -8,7 +8,7 @@ Registration 1987-04-30
 
 Regulations Respecting Interruption of Postal Services
 
-P.C. 1987-890 1987-4-30
+P.C. 1987-890 1987-04-30
 
 Whereas a copy of proposed Regulations respecting interruption of postal services, substantially in the form annexed hereto, was published in the Canada Gazette Part I on February 14, 1987, and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister with respect thereto.
 
