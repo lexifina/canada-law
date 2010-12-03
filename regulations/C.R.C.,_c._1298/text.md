@@ -409,3 +409,5 @@ History:
 [Repealed, SOR/98-556, s. 5]
 
 ## SCHEDULE III (s. 17)
+
+[Image: Change of Address Notice to Publisher form]
