@@ -8,7 +8,7 @@ Registration 2010-12-22
 
 Order Accepting the Recommendation of the Minister of Public Safety and Emergency Preparedness that Each Entity Listed as of July 23, 2010, in the Regulations Establishing a List of Entities Remain a Listed Entity
 
-P.C. 2010-1522 2010-12-7
+P.C. 2010-1522 2010-12-07
 
 Whereas, on July 23, 2010, eight years had elapsed since the establishment of a list by the Regulations Establishing a List of Entitiesa pursuant to subsection 83.05(1)b of the Criminal Codec;
 
