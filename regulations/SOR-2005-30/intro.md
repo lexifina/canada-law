@@ -8,7 +8,7 @@ Registration 2005-02-01
 
 Secure Electronic Signature Regulations
 
-P.C. 2005-57 2005-2-1
+P.C. 2005-57 2005-02-01
 
 Whereas the Governor in Council is satisfied that the technology or process prescribed in the annexed Secure Electronic Signature Regulations can be proved to meet the requirements set out in paragraphs 48(2)(a) to (d) of the Personal Information Protection and Electronic Documents Acta;
 
