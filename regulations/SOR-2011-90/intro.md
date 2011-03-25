@@ -8,7 +8,7 @@ Registration 2011-03-25
 
 Release and Environmental Emergency Notification Regulations
 
-P.C. 2011-454 2011-3-25
+P.C. 2011-454 2011-03-25
 
 Whereas, pursuant to subsection 332(1)a of the Canadian Environmental Protection Act, 1999b, the Minister of the Environment published in the Canada Gazette, Part I, on December 19, 2009, a copy of the proposed Release and Environmental Emergency Notification Regulations, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the proposed Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
