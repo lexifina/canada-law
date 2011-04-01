@@ -8,7 +8,7 @@ Registration 1998-08-26
 
 Fees In Respect of Medical Devices Regulations
 
-P.C. 1998-1509 1998-8-26
+P.C. 1998-1509 1998-08-26
 
 [Repealed, SOR/2011-79, s. 55]
 
