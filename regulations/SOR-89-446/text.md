@@ -8,7 +8,7 @@ Registration 1989-09-21
 
 Regulations Respecting the Advertising, Sale and Importation of Booster Cushions for Children for Use in Motor Vehicles
 
-P.C. 1989-1775 1989-9-21
+P.C. 1989-1775 1989-09-21
 
 [Repealed, SOR/2011-16, s. 4]
 
