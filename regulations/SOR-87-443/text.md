@@ -8,7 +8,7 @@ Registration 1987-07-30
 
 Regulations Respecting the Advertising, Sale and Importation of Children’s Nightgowns, Nightshirts, Dressing Gowns, Bathrobes, Housecoats and Robes, Pyjamas and Baby-Doll Pyjamas
 
-P.C. 1987-1448 1987-7-30
+P.C. 1987-1448 1987-07-30
 
 [Repealed, SOR/2011-15, s. 6]
 
