@@ -8,7 +8,7 @@ Registration 1988-02-25
 
 Regulations Respecting the Advertising, Sale or Importation into Canada of Child Restraint Systems
 
-P.C. 1988-307 1988-2-25
+P.C. 1988-307 1988-02-25
 
 [Repealed, SOR/2011-16, s. 3]
 
