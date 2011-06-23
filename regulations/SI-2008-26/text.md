@@ -8,7 +8,7 @@ Registration 2008-03-05
 
 Order Respecting the Withdrawal from Disposal of Certain Tracts of Territorial Lands (Tuktut Nogait National Park, in the Northwest Territories and Nunavut)
 
-P.C. 2008-384 2008-2-26
+P.C. 2008-384 2008-02-26
 
 [Repealed, SI/2011-58, s. 5]
 
