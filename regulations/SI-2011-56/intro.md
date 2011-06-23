@@ -8,7 +8,7 @@ Registration 2011-07-06
 
 Order Giving Notice of Decisions Not to Add Certain Species to the List of Endangered Species
 
-P.C. 2011-729 2011-6-23
+P.C. 2011-729 2011-06-23
 
 List of Wildlife Species at Risk (Decisions Not to Add Certain Species) Order
 
