@@ -8,7 +8,7 @@ Registration 2011-03-25
 
 Fort William First Nation Sawmill Regulations
 
-P.C. 2011-449 2011-3-25
+P.C. 2011-449 2011-03-25
 
 Whereas in accordance with paragraph 5(a) of the First Nations Commercial and Industrial Development Acta the Minister of Indian Affairs and Northern Development has received a resolution of the council of the Fort William First Nation requesting that the Minister recommend to the Governor in Council the making of the annexed Fort William First Nation Sawmill Regulations;
 
