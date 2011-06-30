@@ -8,7 +8,7 @@ Registration 1992-05-21
 
 Reinsurance (Foreign Companies) Regulations
 
-P.C. 1992-1077 1992-5-21
+P.C. 1992-1077 1992-05-21
 
 [Repealed, SOR/2011-13, s. 2]
 
