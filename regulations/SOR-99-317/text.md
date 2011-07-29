@@ -8,7 +8,7 @@ Registration 1999-07-28
 
 European Union Surtax Order
 
-P.C. 1999-1323 1999-7-28
+P.C. 1999-1323 1999-07-28
 
 [Repealed, SOR/2011-157, s. 2]
 
