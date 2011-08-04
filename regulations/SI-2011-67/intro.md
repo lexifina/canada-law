@@ -8,7 +8,7 @@ Registration 2011-08-17
 
 Order Transfering to Shared Services Canada the Control and Supervision of Certain Portions of the Federal Public Administration in the Department of Public Works and Government Services
 
-P.C. 2011-877 2011-8-3
+P.C. 2011-877 2011-08-03
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, hereby
 
