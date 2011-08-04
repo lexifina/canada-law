@@ -8,7 +8,7 @@ Registration 2011-08-17
 
 Order Designating Shared Services Canada as a Department and the President as Deputy Head for Purposes of the Act
 
-P.C. 2011-881 2011-8-3
+P.C. 2011-881 2011-08-03
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, hereby
 
