@@ -8,7 +8,7 @@ Registration 2011-06-23
 
 CCOFTA Rules of Origin Regulations
 
-P.C. 2011-733 2011-6-23
+P.C. 2011-733 2011-06-23
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 16(2)a of the Customs Tariffb, hereby makes the annexed CCOFTA Rules of Origin Regulations.
 
