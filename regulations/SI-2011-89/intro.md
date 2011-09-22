@@ -8,7 +8,7 @@ Registration 2011-10-26
 
 Proclamation Giving Notice that the Agreement on Social Security between Canada and the Republic of Macedonia Comes into Force on November 1, 2011
 
-P.C. 2011-948 2011-9-22
+P.C. 2011-948 2011-09-22
 
 DAVID JOHNSTON
 
