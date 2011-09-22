@@ -8,7 +8,7 @@ Registration 2008-09-17
 
 Withdrawal from Disposal of Certain Tracts of Territorial Lands In Nunavut (Eeyou Marine Region) Order
 
-P.C. 2008-1678 2008-9-5
+P.C. 2008-1678 2008-09-05
 
 [Repealed, SI/2011-78, s. 5]
 
