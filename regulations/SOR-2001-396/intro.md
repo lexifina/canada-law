@@ -8,7 +8,7 @@ Registration 2001-10-04
 
 Investment Limits (Insurance Companies) Regulations
 
-P.C. 2001-1767 2001-10-4
+P.C. 2001-1767 2001-10-04
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 494aa, 509a and 1021b of the Insurance Companies Actc, hereby makes the annexed Investment Limits (Insurance Companies) Regulations.
 
