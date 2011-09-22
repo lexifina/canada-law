@@ -8,7 +8,7 @@ Registration 2001-01-30
 
 Supervisory Information (Insurance Companies) Regulations
 
-P.C. 2001-137 2001-1-30
+P.C. 2001-137 2001-01-30
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 672.1a and paragraph 703(a) of the Insurance Companies Actb, hereby makes the annexed Supervisory Information (Insurance Companies) Regulations.
 
