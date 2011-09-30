@@ -8,7 +8,7 @@ Registration 2005-05-02
 
 Toronto Port Authority Regulations
 
-P.C. 2005-690 2005-5-2
+P.C. 2005-690 2005-05-02
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Transport, pursuant to paragraph 62(1)(b) of the Canada Marine Acta, hereby makes the annexed Toronto Port Authority Regulations.
 
