@@ -8,7 +8,7 @@ Registration 2006-06-08
 
 Ballast Water Control and Management Regulations
 
-P.C. 2006-495 2006-6-8
+P.C. 2006-495 2006-06-08
 
 [Repealed, SOR/2011-237, s. 15]
 
