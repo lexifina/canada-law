@@ -8,7 +8,7 @@ Registration 2007-11-14
 
 Order Respecting the Withdrawal from Disposal of Certain Lands in the Northwest Territories (Ts’ude niline Tu’eyeta (Ramparts River and Wetlands))
 
-P.C. 2007-1660 2007-11-1
+P.C. 2007-1660 2007-11-01
 
 [Repealed, SI/2011-93, s. 5]
 
