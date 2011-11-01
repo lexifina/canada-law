@@ -8,7 +8,7 @@ Registration 2011-03-25
 
 Prescribed Products Regulations
 
-P.C. 2011-510 2011-3-25
+P.C. 2011-510 2011-03-25
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 978a of the Bank Actb, section 463c of the Cooperative Credit Associations Actd and section 531e of the Trust and Loan Companies Actf, hereby makes the annexed Prescribed Products Regulations.
 
