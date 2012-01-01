@@ -8,7 +8,7 @@ Registration 2000-03-23
 
 Canadian Aviation Security Regulations
 
-P.C. 2000-364 2000-3-23
+P.C. 2000-364 2000-03-23
 
 [Repealed, SOR/2011-318, s. 806]
 
