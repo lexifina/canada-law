@@ -8,7 +8,7 @@ Registration 2011-09-30
 
 Order Designating Saskatchewan for the Purposes of the Criminal Interest Rate Provisions of the Criminal Code
 
-P.C. 2011-1108 2011-9-29
+P.C. 2011-1108 2011-09-29
 
 Whereas Saskatchewan has legislative measures that protect recipients of payday loans and that provide for limits on the total cost of borrowing under a payday loan agreement;
 
