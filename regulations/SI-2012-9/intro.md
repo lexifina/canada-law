@@ -8,7 +8,7 @@ Registration 2012-03-14
 
 Proclamation Establishing Electoral Boundaries Commissions
 
-P.C. 2012-86 2012-2-21
+P.C. 2012-86 2012-02-21
 
 ANDROMAHI KARAKATSANIS
 
