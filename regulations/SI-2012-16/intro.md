@@ -8,7 +8,7 @@ Registration 2012-03-28
 
 Proclamation Giving Notice that the Convention between the Government of Canada and the Government of the Italian Republic for the Avoidance of Double Taxation with Respect to Taxes on Income and the Prevention of Fiscal Evasion Came into Force on November 25, 2011
 
-P.C. 2012-230 2012-3-1
+P.C. 2012-230 2012-03-01
 
 THOMAS A. CROMWELL
 
