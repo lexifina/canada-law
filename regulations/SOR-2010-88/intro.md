@@ -8,7 +8,7 @@ Registration 2010-04-22
 
 Renewable Fuel Used as Ships’ Stores Remission Order
 
-P.C. 2010-484 2010-4-22
+P.C. 2010-484 2010-04-22
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Public Safety and Emergency Preparedness, pursuant to section 115a of the Customs Tariffb, hereby makes the annexed Renewable Fuel Used as Ships’ Stores Remission Order.
 
