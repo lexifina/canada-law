@@ -8,7 +8,7 @@ Registration 1995-07-26
 
 Regulations Respecting the Reporting of Discharges or Probable Discharges of Pollutants
 
-P.C. 1995-1192 1995-7-26
+P.C. 1995-1192 1995-07-26
 
 [Repealed, SOR/2012-69, s. 136]
 
