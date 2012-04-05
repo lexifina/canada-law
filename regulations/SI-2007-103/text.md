@@ -8,7 +8,7 @@ Registration 2007-11-14
 
 Order Respecting the Withdrawal from Disposal of Certain Lands in the Northwest Territories (Akaitcho Dene First Nations, N.W.T.)
 
-P.C. 2007-1661 2007-11-1
+P.C. 2007-1661 2007-11-01
 
 [Repealed, SI/2012-24, s. 5]
 
