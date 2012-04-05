@@ -8,7 +8,7 @@ Registration 2008-03-05
 
 Order Respecting the Withdrawal from Disposal of Certain Tracts of Territorial Lands in the Northwest Territories (Nááts’ihch’oh National Park Reserve)
 
-P.C. 2008-385 2008-2-26
+P.C. 2008-385 2008-02-26
 
 [Repealed, SI/2012-25, s. 5]
 
