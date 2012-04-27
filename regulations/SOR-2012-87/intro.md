@@ -8,7 +8,7 @@ Registration 2012-04-27
 
 International Organization for Migration Privileges and Immunities Order
 
-P.C. 2012-526 2012-4-26
+P.C. 2012-526 2012-04-26
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Foreign Affairs, pursuant to paragraphs 5(1)(a), (b), (c)a and (f) to (h)b of the Foreign Missions and International Organizations Actc, hereby makes the annexed International Organization for Migration Privileges and Immunities Order.
 
