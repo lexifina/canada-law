@@ -8,7 +8,7 @@ Registration 2012-06-01
 
 Crown Share Adjustment Payments Regulations
 
-P.C. 2012-744 2012-5-31
+P.C. 2012-744 2012-05-31
 
 Whereas, pursuant to subsection 154(1) of the Canada-Nova Scotia Offshore Petroleum Resources Accord Implementation Acta, a copy of the proposed Crown Share Adjustment Payments Regulations, substantially in the annexed form, was published in the Canada Gazette, Part I on February 11, 2012 and interested persons were given an opportunity to make representations to the Minister of Natural Resources with respect to the proposed Regulations;
 
