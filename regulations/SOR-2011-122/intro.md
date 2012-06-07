@@ -8,7 +8,7 @@ Registration 2011-06-10
 
 Royal Canadian Mounted Police (Dependants) Pension Fund Increase in Benefits Order
 
-T.B. 836109 2011-6-9
+T.B. 836109 2011-06-09
 
 Whereas it appears from a report made under section 56 of the Royal Canadian Mounted Police Pension Continuation Acta that the Royal Canadian Mounted Police (Dependants) Pension Fund is substantially in excess of the amount required to make adequate provision for the prospective payments out of it;
 
