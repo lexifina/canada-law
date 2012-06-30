@@ -8,7 +8,7 @@ Registration 2012-08-01
 
 Order Transferring to the Department of Health and to the Public Health Agency of Canada the Control and Supervision of Certain Portions of the Federal Public Administration
 
-P.C. 2012-965 2012-6-29
+P.C. 2012-965 2012-06-29
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, transfers, effective June 30, 2012,
 
