@@ -8,7 +8,7 @@ Registration 2002-01-03
 
 Cheque Holding Policy Disclosure (Banks) Regulations
 
-P.C. 2002-1 2002-1-3
+P.C. 2002-1 2002-01-03
 
 [Repealed, SOR/2012-24, s. 10]
 
