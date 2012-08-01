@@ -8,7 +8,7 @@ Registration 2012-03-02
 
 Access to Funds Regulations
 
-P.C. 2012-217 2012-3-1
+P.C. 2012-217 2012-03-01
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 458.2a, 458.3b, 459.4c, 575.1d and 576.2e of the Bank Actf, sections 385.251g, 385.252h and 385.28i of the Cooperative Credit Associations Actj and sections 443.1k, 443.2l and 444.3m of the Trust and Loan Companies Actn, hereby makes the annexed Access to Funds Regulations.
 
