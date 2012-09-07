@@ -8,7 +8,7 @@ Registration 2012-09-07
 
 Order Establishing a List of Foreign State Supporters of Terrorism
 
-P.C. 2012-1067 2012-9-7
+P.C. 2012-1067 2012-09-07
 
 Whereas the Governor in Council, on the recommendation of the Minister of Foreign Affairs made after consultation with the Minister of Public Safety and Emergency Preparedness, is satisfied that there are reasonable grounds to believe that each of the foreign states set out on the list established by the annexed Order supported or supports terrorism;
 
