@@ -8,7 +8,7 @@ Registration 1998-03-24
 
 Gun Shows Regulations
 
-P.C. 1998-486 1998-3-24
+P.C. 1998-486 1998-03-24
 
 [Repealed, SOR/2012-262, s. 3]
 
