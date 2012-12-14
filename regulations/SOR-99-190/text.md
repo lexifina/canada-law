@@ -8,7 +8,7 @@ Registration 1999-04-22
 
 Canada Pension Plan Investment Board Regulations
 
-P.C. 1999-731 1999-4-22
+P.C. 1999-731 1999-04-22
 
 Whereas, pursuant to subsection 53(2) of the Canada Pension Plan Investment Board Acta, the annexed regulations entitled Canada Pension Plan Investment Board Regulations have no force or effect until the appropriate provincial Minister of each of at least two thirds of the participating provinces having in total not less than two thirds of the population of all of the participating provinces has approved the Regulations;
 
