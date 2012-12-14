@@ -8,7 +8,7 @@ Registration 2012-10-05
 
 Pooled Registered Pension Plans Regulations
 
-P.C. 2012-1347 2012-10-4
+P.C. 2012-1347 2012-10-04
 
 [Repealed, SOR/2012-294, s. 50]
 
