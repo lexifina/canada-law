@@ -8,7 +8,7 @@ Registration 2002-06-11
 
 Refugee Protection Division Rules
 
-P.C. 2002-998 2002-6-11
+P.C. 2002-998 2002-06-11
 
 [Repealed, SOR/2012-256, s. 73]
 
