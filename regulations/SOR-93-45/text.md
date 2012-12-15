@@ -8,7 +8,7 @@ Registration 1993-01-28
 
 Rules Governing the Activities of, and the Practice and Procedure in, the Convention Refugee Determination Division of the Immigration and Refugee Board
 
-P.C. 1993-158 1993-1-28
+P.C. 1993-158 1993-01-28
 
 [Repealed, SOR/2012-256, s. 72]
 
