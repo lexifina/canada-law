@@ -8,7 +8,7 @@ Registration 2002-06-11
 
 Oath or Solemn Affirmation of Office Rules (Immigration and Refugee Board)
 
-P.C. 2002-1001, 2002-6-11
+P.C. 2002-1001, 2002-06-11
 
 [Repealed, SOR/2012-255, s. 2]
 
