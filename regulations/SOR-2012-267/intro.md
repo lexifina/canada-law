@@ -8,7 +8,7 @@ Registration 2012-12-07
 
 Disclosure on Continuance Regulations (Federal Credit Unions)
 
-P.C. 2012-1626 2012-12-6
+P.C. 2012-1626 2012-12-06
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 35.1(3)a of the Bank Actb, makes the annexed Disclosure on Continuance Regulations (Federal Credit Unions).
 
