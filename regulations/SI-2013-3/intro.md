@@ -8,7 +8,7 @@ Registration 2013-02-13
 
 Proclamation Giving Notice that the Protocol Amending the Convention between the Government of Canada and the Government of the Republic of Singapore for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with respect to Taxes on Income Came into Force on August 31, 2012
 
-P.C. 2012-1638 2012-12-6
+P.C. 2012-1638 2012-12-06
 
 DAVID JOHNSTON
 
