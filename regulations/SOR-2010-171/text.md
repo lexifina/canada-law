@@ -8,7 +8,7 @@ Registration 2010-08-04
 
 Natural Health Products (Unprocessed Product Licence Applications) Regulations
 
-P.C. 2010-958 2010-8-4
+P.C. 2010-958 2010-08-04
 
 [Repealed, SOR/2010-171, s. 8]
 
