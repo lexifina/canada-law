@@ -8,7 +8,7 @@ Registration 2005-10-04
 
 Department of Social Development Regulations
 
-P.C. 2005-1747 2005-10-4
+P.C. 2005-1747 2005-10-04
 
 [Repealed, SOR/2013-20, s. 8]
 
