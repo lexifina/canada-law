@@ -8,7 +8,7 @@ Registration 2013-03-27
 
 List of Wildlife Species at Risk (referral back to COSEWIC) Order
 
-P.C. 2013-277 2013-3-7
+P.C. 2013-277 2013-03-07
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of the Environment, pursuant to subsections 27(1.1) and (1.2) of the Species at Risk Acta
 
