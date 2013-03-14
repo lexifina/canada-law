@@ -8,7 +8,7 @@ Registration 2005-02-15
 
 Prohibition of Certain Toxic Substances Regulations, 2005
 
-P.C. 2005-187 2005-2-15
+P.C. 2005-187 2005-02-15
 
 [Repealed, SOR/2012-285, s. 17]
 
