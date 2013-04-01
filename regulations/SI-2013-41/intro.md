@@ -8,7 +8,7 @@ Registration 2013-04-10
 
 Order Transferring to the Minister of Health the powers, duties and functions of the Minister of Agriculture and Agri-Food and from the Canadian Food Inspection Agency to the Public Health Agency of Canada the control and supervision of that portion of the Federal Public Administration known as the Domestic Terrestrial Animal Pathogen Unit
 
-P.C. 2013-343 2013-3-27
+P.C. 2013-343 2013-03-27
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, transfers
 
