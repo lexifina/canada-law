@@ -8,6 +8,6 @@ Registration 2006-10-05
 
 Statistical Data Disclosure Regulations
 
-P.C. 2006-1081 2006-10-5
+P.C. 2006-1081 2006-10-05
 
 [Repealed by operation of law, 2012, c. 19, s. 660]
