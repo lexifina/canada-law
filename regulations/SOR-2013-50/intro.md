@@ -8,7 +8,7 @@ Registration 2013-03-21
 
 CPAFTA Rules of Origin Regulations
 
-P.C. 2013-309 2013-3-21
+P.C. 2013-309 2013-03-21
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 16(2)a of the Customs Tariffb, makes the annexed CPAFTA Rules of Origin Regulations.
 
