@@ -8,7 +8,7 @@ Registration 2012-05-04
 
 Pond Inlet Airport Zoning Regulations
 
-P.C. 2012-605 2012-5-3
+P.C. 2012-605 2012-05-03
 
 Whereas, pursuant to subsection 5.5(1)a of the Aeronautics Actb, a notice of the proposed Pond Inlet Airport Zoning Regulations was published in two successive issues of the Nunatsiaq News on February 10 and February 17, 2012, a copy of the proposed Regulations, substantially in the annexed form, was published in two successive issues of the Canada Gazette, Part I, on March 19 and March 26, 2011, and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of Transport with respect to the proposed Regulations;
 
