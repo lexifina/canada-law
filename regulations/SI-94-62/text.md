@@ -8,7 +8,7 @@ Registration 1994-05-18
 
 Order Respecting the Canadian Volunteer Service Medal
 
-P.C. 1994-701 1994-4-28
+P.C. 1994-701 1994-04-28
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, is pleased hereby to revoke Order in Council re Canadian Volunteer Service Medal, P.C. 8160 of October 22, 1943, and to make the annexed Order respecting the Canadian Volunteer Service Medal in substitution therefor.
 
