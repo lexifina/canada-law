@@ -8,7 +8,7 @@ Registration 2013-04-18
 
 Nunavut Waters Regulations
 
-P.C. 2013-375 2013-4-18
+P.C. 2013-375 2013-04-18
 
 Whereas the Minister of Indian Affairs and Northern Development has consulted with the Nunavut Water Board in accordance with paragraph 82(1)(f) of the Nunavut Waters and Nunavut Surface Rights Tribunal Acta;
 

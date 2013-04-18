@@ -1,5 +1,7 @@
 ## SCHEDULE 4 (Subsection 17(1)) Water Management Areas
 
+[Image: Map displaying watershed boundaries]
+
 - 1
 
 - Seal Watershed
