@@ -8,7 +8,7 @@ Registration 2013-05-08
 
 Order Renaming the Canadian Armed Forces Naval Jack as the Canadian Naval Ensign and Approving its use by the Canadian Forces
 
-P.C. 2013-436 2013-4-25
+P.C. 2013-436 2013-04-25
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of National Defence
 
