@@ -8,7 +8,7 @@ Registration 2011-07-06
 
 Withdrawal from Disposal of Certain Tracts of Territorial Lands in the Northwest Territories (Tuktut Nogait National Park) Order
 
-P.C. 2011-743 2011-6-23
+P.C. 2011-743 2011-06-23
 
 [Repealed, SI/2013-53, s. 5]
 
