@@ -8,7 +8,7 @@ Registration 2002-08-16
 
 Export of Substances Under the Rotterdam Convention Regulations
 
-P.C. 2002-1467 2002-8-16
+P.C. 2002-1467 2002-08-16
 
 [Repealed, SOR/2013-88, s. 25]
 
