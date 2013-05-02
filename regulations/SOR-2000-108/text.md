@@ -8,7 +8,7 @@ Registration 2000-03-23
 
 Export Control List Notification Regulations
 
-P.C. 2000-349 2000-3-23
+P.C. 2000-349 2000-03-23
 
 [Repealed, SOR/2013-88, s. 24]
 
