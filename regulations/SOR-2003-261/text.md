@@ -8,7 +8,7 @@ Registration 2003-07-08
 
 Marihuana Exemption (Food and Drugs Act) Regulations
 
-P.C. 2003-1047 2003-7-8
+P.C. 2003-1047 2003-07-08
 
 [Repealed, SOR/2013-120, s. 6]
 
