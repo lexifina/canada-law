@@ -8,7 +8,7 @@ Registration 2013-06-07
 
 Customs Controlled Areas Regulations
 
-P.C. 2013-669 2013-6-6
+P.C. 2013-669 2013-06-06
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Public Safety and Emergency Preparedness, pursuant to sections 11.5a and 99.4b of the Customs Actc makes the annexed Customs Controlled Areas Regulations.
 
