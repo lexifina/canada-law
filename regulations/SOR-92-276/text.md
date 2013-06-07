@@ -8,7 +8,7 @@ Registration 1992-05-14
 
 Regulations Prescribing the Value of Assets to be Vested in Trust by a Body Corporate Incorporated Elsewhere than in Canada
 
-P.C. 1992-1031 1992-5-14
+P.C. 1992-1031 1992-05-14
 
 [Repealed, SOR/2013-124, s. 1]
 
