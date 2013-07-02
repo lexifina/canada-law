@@ -8,7 +8,7 @@ Registration 2013-05-22
 
 Order Transferring the Control and Supervision of Certain Portions of the Federal Public Administration in Passport Canada from the Department of Foreign Affairs and International Trade to the Department of Citizenship and Immigration and to the Department of Human Resources and Skills Development
 
-P.C. 2013-540 2013-5-7
+P.C. 2013-540 2013-05-07
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, effective July 2, 2013,
 
