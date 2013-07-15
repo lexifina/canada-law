@@ -8,7 +8,7 @@ Registration 2013-07-31
 
 Order Transferring from the Minister of Health to the Minister of the Canadian Northern Economic Development Agency the Control and Supervision of the portion of the federal public administration known as the Canadian Northern Economic Development Agency and Ordering the Minister of the Canadian Northern Economic Development Agency to Preside over the Agency
 
-P.C. 2013-872 2013-7-15
+P.C. 2013-872 2013-07-15
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, effective July 15, 2013,
 
