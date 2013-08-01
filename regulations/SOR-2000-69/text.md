@@ -8,7 +8,7 @@ Registration 2000-02-24
 
 Canadian Wheat Board Contingency Fund Regulations
 
-P.C. 2000-214 2000-2-24
+P.C. 2000-214 2000-02-24
 
 [Repealed, SOR/2013-19, s. 6]
 
