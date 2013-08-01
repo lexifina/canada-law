@@ -8,7 +8,7 @@ Registration 1998-08-25
 
 Regulations Respecting the Election of Directors of The Canadian Wheat Board
 
-P.C. 1998-1374 1998-8-25
+P.C. 1998-1374 1998-08-25
 
 [Repealed, SOR/2013-19, s. 6]
 
