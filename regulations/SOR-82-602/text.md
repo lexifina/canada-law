@@ -8,7 +8,7 @@ Registration 1982-06-10
 
 Regulations Respecting the Election of the Members of the Advisory Committee of the Canadian Wheat Board
 
-P.C. 1982-1759 1982-6-10
+P.C. 1982-1759 1982-06-10
 
 [Repealed, SOR/2013-19, s. 6]
 
