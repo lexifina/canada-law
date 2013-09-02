@@ -8,7 +8,7 @@ Registration 2001-10-04
 
 Complaint Information (Authorized Foreign Banks) Regulations
 
-P.C. 2001-1741 2001-10-4
+P.C. 2001-1741 2001-10-04
 
 [Repealed, SOR/2013-48, s. 12]
 
