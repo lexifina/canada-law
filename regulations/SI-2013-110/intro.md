@@ -8,7 +8,7 @@ Registration 2013-10-23
 
 Order Repealing Order in Council P.C. 2008-12 and Designating the Minister of Health as the appropriate Minister with respect to the Canadian Food Inspection Agency for the purposes of the Act
 
-P.C. 2013-1053 2013-10-4
+P.C. 2013-1053 2013-10-04
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph (c.1)a of the definition appropriate Minister in section 2 of the Financial Administration Actb,
 
