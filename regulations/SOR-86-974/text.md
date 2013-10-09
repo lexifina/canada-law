@@ -8,7 +8,7 @@ Registration 1986-09-11
 
 By-Law Respecting a Tariff on Vessels and Goods for the Thunder Bay Harbour Commission (Ontario)
 
-P.C. 1986-2098 1986-9-11
+P.C. 1986-2098 1986-09-11
 
 [Repealed, 1998, c. 10, s. 201, see SI/2013-107]
 
