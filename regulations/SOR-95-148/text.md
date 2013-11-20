@@ -8,7 +8,7 @@ Registration 1995-03-21
 
 Regulations Respecting Safety for Motor Vehicle Tires
 
-P.C. 1995-461 1995-3-21
+P.C. 1995-461 1995-03-21
 
 [Repealed, SOR/2013-198, s. 16]
 
