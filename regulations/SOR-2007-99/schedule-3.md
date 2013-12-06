@@ -47,3 +47,7 @@
 ### Details of Marking
 
 - 5 All load line marks shall be permanently marked on both sides of the vessel in white or yellow on a dark background or in black on a light background.
+
+- [Image: Figure 1 Diagram with arrows and measurements showing the Upper Surface of Freeboard Deck.]
+
+- [Image: Figure 2 Diagram with arrows and measurements showing the Assigned Summer Freshwater Freeboard.]
