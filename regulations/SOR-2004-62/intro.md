@@ -8,7 +8,7 @@ Registration 2004-03-30
 
 Canada Health Transfer, Canada Social Transfer and Wait Times Reduction Transfer Regulations
 
-P.C. 2004-331 2004-3-30
+P.C. 2004-331 2004-03-30
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 40a, of the Federal-Provincial Fiscal Arrangements Actb, hereby makes the annexed Canada Health Transfer and Canada Social Transfer Regulations.
 
