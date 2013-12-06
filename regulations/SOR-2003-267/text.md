@@ -8,7 +8,7 @@ Registration 2003-07-24
 
 Health Reform Transfer Regulations
 
-P.C. 2003-1111 2003-7-24
+P.C. 2003-1111 2003-07-24
 
 [Repealed, SOR/2013-226, s. 1]
 
