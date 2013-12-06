@@ -8,7 +8,7 @@ Registration 2010-04-22
 
 Fire and Boat Drills Regulations
 
-P.C. 2010-478 2010-4-22
+P.C. 2010-478 2010-04-22
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Transport, Infrastructure and Communities, pursuant to paragraph 35(1)(e)a and subsection 120(1) of the Canada Shipping Act, 2001b, hereby makes the annexed Fire and Boat Drills Regulations.
 
