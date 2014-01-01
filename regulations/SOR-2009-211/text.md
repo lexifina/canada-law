@@ -8,7 +8,7 @@ Registration 2009-07-24
 
 Air Canada Pension Plan Funding Regulations, 2009
 
-P.C. 2009-1188 2009-7-24
+P.C. 2009-1188 2009-07-24
 
 [Repealed, SOR/2013-244, s. 15]
 
