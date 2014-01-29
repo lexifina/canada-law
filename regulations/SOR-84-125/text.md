@@ -8,7 +8,7 @@ Registration 1984-01-26
 
 Regulations Respecting the Corporations and Labour Unions Returns Act
 
-P.C. 1984-277 1984-1-26
+P.C. 1984-277 1984-01-26
 
 [Repealed, SOR/2014-13, s. 8]
 
