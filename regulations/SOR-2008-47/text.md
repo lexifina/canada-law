@@ -8,7 +8,7 @@ Registration 2008-02-28
 
 Restricted Components Regulations
 
-P.C. 2008-407 2008-2-28
+P.C. 2008-407 2008-02-28
 
 [Repealed, SOR/2013-211, par. 509(b)]
 
