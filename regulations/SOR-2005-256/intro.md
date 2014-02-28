@@ -8,7 +8,7 @@ Registration 2005-08-31
 
 Tariff Classification Advance Rulings Regulations
 
-P.C. 2005-1497 2005-8-31
+P.C. 2005-1497 2005-08-31
 
 Whereas, pursuant to paragraph 167.1(b)a of the Customs Actb, the annexed Regulations give effect to a public announcement made on March 31, 2003 known as Customs Notice N-505;
 
