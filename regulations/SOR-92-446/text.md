@@ -8,7 +8,7 @@ Registration 1992-07-20
 
 Regulations Respecting the Canadian Transportation Accident Investigation and Safety Board
 
-P.C. 1992-1558 1992-7-16
+P.C. 1992-1558 1992-07-16
 
 [Repealed, SOR/2014-37, s. 23]
 
