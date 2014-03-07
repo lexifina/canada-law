@@ -8,7 +8,7 @@ Registration 2014-03-07
 
 Order Imposing Measures to Address the Extraordinary Disruption to the National Transportation System in Relation to Grain Movement
 
-P.C. 2014-274 2014-3-7
+P.C. 2014-274 2014-03-07
 
 Whereas the Governor in Council is of the opinion that an extraordinary disruption to the effective continued operation of the national transportation system, other than a labour disruption, exists;
 
