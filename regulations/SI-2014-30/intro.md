@@ -8,7 +8,7 @@ Registration 2014-04-09
 
 Arctic Star Order
 
-P.C. 2014-299 2014-3-24
+P.C. 2014-299 2014-03-24
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister,
 
