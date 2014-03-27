@@ -8,7 +8,7 @@ Registration 2010-03-17
 
 Withdrawal from Disposal, Setting Apart and Appropriation of Certain Tracts of Territorial Lands in the Northwest Territories (Reindeer Grazing Reserve) Order
 
-P.C. 2010-219 2010-2-23
+P.C. 2010-219 2010-02-23
 
 [Repealed, SI/2014-38, s. 5]
 
