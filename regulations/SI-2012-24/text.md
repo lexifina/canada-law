@@ -8,7 +8,7 @@ Registration 2012-04-25
 
 Withdrawal from Disposal of Certain Tracts of Territorial Lands in the Northwest Territories (South Slave / North Slave Regions) Order
 
-P.C. 2012-410 2012-4-5
+P.C. 2012-410 2012-04-05
 
 [Repealed, SI/2014-35, s. 5]
 
