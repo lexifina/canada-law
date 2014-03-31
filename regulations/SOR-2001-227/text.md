@@ -8,7 +8,7 @@ Registration 2001-06-14
 
 Marihuana Medical Access Regulations
 
-P.C. 2001-1146 2001-6-14
+P.C. 2001-1146 2001-06-14
 
 [Repealed, SOR/2013-119, s. 267]
 
