@@ -8,7 +8,7 @@ Registration 2001-06-14
 
 Northwest Territories Archaeological Sites Regulations
 
-P.C. 2001-1110 2001-6-14
+P.C. 2001-1110 2001-06-14
 
 [Repealed, 2014, c. 2, s. 72]
 
