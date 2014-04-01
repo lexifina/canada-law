@@ -8,7 +8,7 @@ Registration 2014-03-28
 
 Royal Canadian Mounted Police (Dependants) Pension Fund Increase in Benefits Order
 
-P.C. 2014-308 2014-3-27
+P.C. 2014-308 2014-03-27
 
 Whereas it appears from a report made under section 56 of the Royal Canadian Mounted Police Pension Continuation Acta that the Royal Canadian Mounted Police (Dependants) Pension Fund is substantially in excess of the amount required to make adequate provision for the prospective payments out of it;
 
