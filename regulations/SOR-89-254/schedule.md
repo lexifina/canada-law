@@ -44,6 +44,12 @@
 
     - The 40 dB line is the reference line for an effective radiated power (ERP) of 1 kW.
 
+  - [Image: Table I Estimated field strength exceeded at 50 % of the potential receiver locations for at least 50 % of the time at a receiving antenna height of 9.1 metres for channels 2-6 and FM.]
+
+  - [Image: Table II Estimated field strength exceeded at 50 % of the potential receiver locations for at least 50 % of the time at a receiving antenna height of 9.1 metres for channels 7-13.]
+
+  - [Image: Table III Estimated field strength exceeded at 50 % of the potential receiver locations for at least 50 % of the time at a receiving antenna height of 9.1 metres for channels 14-69.]
+
 History:
 
 - SOR/2004-33, s. 3
