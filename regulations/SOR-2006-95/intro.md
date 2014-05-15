@@ -8,7 +8,7 @@ Registration 2006-05-17
 
 Order Declaring an Amnesty Period (2006)
 
-P.C. 2006-385 2006-5-17
+P.C. 2006-385 2006-05-17
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Justice, pursuant to subsection 117.14(1)a of the Criminal Code, hereby makes the annexed Order Declaring an Amnesty Period (2006).
 
