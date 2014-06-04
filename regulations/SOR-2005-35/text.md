@@ -8,7 +8,7 @@ Registration 2005-02-08
 
 Canadian Transportation Agency General Rules
 
-P.C. 2005-144 2005-2-8
+P.C. 2005-144 2005-02-08
 
 [Repealed, SOR/2014-104, s. 44]
 
