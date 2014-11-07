@@ -8,7 +8,7 @@ Registration 1983-09-29
 
 Regulations Respecting the Delivery of Mail to and the Collection of Mail from Certain Mail Receiving and Dispatching Facilities
 
-P.C. 1983-3017 1983-9-29
+P.C. 1983-3017 1983-09-29
 
 Whereas a copy of the proposed Mail Receptacles Regulations, substantially in the form set out in the schedule hereto, was published in the Canada Gazette Part I on Saturday, July 9, 1983 and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister with respect thereto.
 
