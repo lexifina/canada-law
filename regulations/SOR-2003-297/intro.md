@@ -8,7 +8,7 @@ Registration 2003-08-13
 
 Disclosure of Charges (Retail Associations) Regulations
 
-P.C. 2003-1219 2003-8-13
+P.C. 2003-1219 2003-08-13
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 385.09a, 385.28a and 463b of the Cooperative Credit Associations Actc, hereby makes the annexed Disclosure of Charges (Retail Associations) Regulations.
 
