@@ -8,7 +8,7 @@ Registration 1988-06-30
 
 Regulations Respecting the Organization, Training, Conduct, Performance of Duties, Discipline, Administrative Discharge of Members, Efficiency and Administration and Good Government of the Royal Canadian Mounted Police
 
-P.C. 1988-1338 1988-6-30
+P.C. 1988-1338 1988-06-30
 
 [Repealed, SOR/2014-281, s. 58]
 
