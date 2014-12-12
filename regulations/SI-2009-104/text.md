@@ -8,7 +8,7 @@ Registration 2009-10-14
 
 Withdrawal from Disposal of Certain Tracts of Territorial Lands in Nunavut (Northern Bathurst Island National Park) Order
 
-P.C. 2009-1640 2009-10-1
+P.C. 2009-1640 2009-10-01
 
 [Repealed, SI/2014-109, s. 5]
 
