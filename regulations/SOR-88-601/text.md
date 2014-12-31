@@ -8,7 +8,7 @@ Registration 1988-12-07
 
 Regulations Respecting the Safety of Diving Operations Conducted in the Newfoundland Offshore Area in Connection with the Exploration or Drilling for or the Production, Conservation, Processing or Transportation of Petroleum
 
-P.C. 1988-2610 1988-12-7
+P.C. 1988-2610 1988-12-07
 
 [Repealed, 2014, c. 13, s. 53]
 
