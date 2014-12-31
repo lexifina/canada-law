@@ -8,7 +8,7 @@ Registration 1995-04-11
 
 Regulations Respecting the Safety of Diving Operations Conducted in the Nova Scotia Offshore Area in Connection with the Exploration or Drilling for or the Production, Conservation, Processing or Transportation of Petroleum
 
-P.C. 1995-604 1995-4-4
+P.C. 1995-604 1995-04-04
 
 [Repealed, 2014, c. 13, s. 92]
 
