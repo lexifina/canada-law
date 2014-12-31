@@ -8,7 +8,7 @@ Registration 2003-05-29
 
 Newfoundland and Labrador Offshore Area Line Regulations
 
-P.C. 2003-791 2003-5-29
+P.C. 2003-791 2003-05-29
 
 Whereas the province of Nova Scotia is a party to an agreement within the meaning of subsection 6(1) of the Canada–Newfoundland Atlantic Accord Implementation Acta;
 
