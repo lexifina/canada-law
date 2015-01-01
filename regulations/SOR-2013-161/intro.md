@@ -8,7 +8,7 @@ Registration 2013-09-30
 
 General Preferential Tariff Withdrawal Order (2013 GPT Review)
 
-P.C. 2013-967 2013-9-27
+P.C. 2013-967 2013-09-27
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 34a of the Customs Tariffb, makes the annexed General Preferential Tariff Withdrawal Order (2013 GPT Review).
 
