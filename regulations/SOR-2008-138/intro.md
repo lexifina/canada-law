@@ -8,7 +8,7 @@ Registration 2008-05-01
 
 Outward Processing Remission Order (Textiles and Apparel)
 
-P.C. 2008-815 2008-5-1
+P.C. 2008-815 2008-05-01
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 115a of the Customs Tariffb, hereby makes the annexed Outward Processing Remission Order (Textiles and Apparel).
 
