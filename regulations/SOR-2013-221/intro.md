@@ -8,7 +8,7 @@ Registration 2013-12-04
 
 Electronic Commerce Protection Regulations
 
-P.C. 2013-1324 2013-12-3
+P.C. 2013-1324 2013-12-03
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Industry, pursuant to subsection 64(1) of An Act to promote the efficiency and adaptability of the Canadian economy by regulating certain activities that discourage reliance on electronic means of carrying out commercial activities, and to amend the Canadian Radio-television and Telecommunications Commission Act, the Competition Act, the Personal Information Protection and Electronic Documents Act and the Telecommunications Acta, makes the annexed Electronic Commerce Protection Regulations.
 
