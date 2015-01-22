@@ -8,7 +8,7 @@ Registration 2015-02-11
 
 Order Designating the Minister for International Development as the Minister for the purposes of the Act
 
-P.C. 2015-22 2015-1-22
+P.C. 2015-22 2015-01-22
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to the definition Minister in section 2a of the International Development Research Centre Actb,
 
