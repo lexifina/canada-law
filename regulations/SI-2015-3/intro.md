@@ -8,7 +8,7 @@ Registration 2015-02-11
 
 Order Designating the Minister of Transport as the appropriate Minister for The Federal Bridge Corporation Limited for purposes of the Act
 
-P.C. 2015-32 2015-1-26
+P.C. 2015-32 2015-01-26
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph (d) of the definition appropriate Minister in section 2 of the Financial Administration Acta and subparagraph (a)(ii) of the definition appropriate Minister in subsection 83(1) of that Act,
 
