@@ -8,7 +8,7 @@ Registration 1987-01-22
 
 Regulations Respecting the Establishment, Operation and Administration of Pilotage Services within the Non-Compulsory Waters of the Laurentian Pilotage Authority Region
 
-P.C. 1987-71 1987-1-22
+P.C. 1987-71 1987-01-22
 
 [Repealed, SOR/2015-35, s. 1]
 
