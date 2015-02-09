@@ -8,7 +8,7 @@ Registration 2011-06-08
 
 Order Designating the Minister of Foreign Affairs for the Purposes of the National Capital Act
 
-P.C. 2011-583 2011-5-18
+P.C. 2011-583 2011-05-18
 
 [Repealed, SI/2015-13]
 
