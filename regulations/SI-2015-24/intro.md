@@ -8,7 +8,7 @@ Registration 2015-03-25
 
 Order Accepting the Recommendation of the Minister of Public Safety and Emergency Preparedness Concerning the Two-Year Review of the List set out in the Regulations Establishing a List of Entities
 
-P.C. 2015-331 2015-3-12
+P.C. 2015-331 2015-03-12
 
 Whereas, on July 23, 2014, 12 years had elapsed since the establishment of a list by the Regulations Establishing a List of Entitiesa pursuant to subsection 83.05(1)b of the Criminal Codec;
 
