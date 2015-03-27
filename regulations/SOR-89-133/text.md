@@ -8,7 +8,7 @@ Registration 1989-03-02
 
 Regulations Respecting the Stabilization of the Price of Barley for the 1987 Period
 
-P.C. 1989-319 1989-3-2
+P.C. 1989-319 1989-03-02
 
 [Repealed, SOR/2015-72, s. 1]
 
