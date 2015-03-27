@@ -8,7 +8,7 @@ Registration 1978-02-24
 
 Regulations Respecting the Stabilization of the Price of Apricots Grown and Marketed in 1977
 
-P.C. 1978-481 1978-2-23
+P.C. 1978-481 1978-02-23
 
 [Repealed, SOR/2015-72, s. 1]
 
