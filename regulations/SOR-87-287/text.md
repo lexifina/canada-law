@@ -8,7 +8,7 @@ Registration 1987-05-21
 
 Regulations Respecting the Stabilization of the Price of Apples Produced in 1983 and 1984
 
-P.C. 1987-1025 1987-5-21
+P.C. 1987-1025 1987-05-21
 
 [Repealed, SOR/2015-72, s. 1]
 
