@@ -8,7 +8,7 @@ Registration 1978-03-03
 
 Regulations Respecting Stabilization of the Price of Beef Calves for 1977
 
-P.C. 1978-576 1978-3-2
+P.C. 1978-576 1978-03-02
 
 [Repealed, SOR/2015-72, s. 1]
 
