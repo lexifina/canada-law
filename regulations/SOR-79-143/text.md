@@ -8,7 +8,7 @@ Registration 1979-02-12
 
 Regulations Respecting the Stabilization of the Price of Apples Grown in Canada in 1977
 
-P.C. 1979-286 1979-2-8
+P.C. 1979-286 1979-02-08
 
 [Repealed, SOR/2015-72, s. 1]
 
