@@ -8,7 +8,7 @@ Registration 1979-07-26
 
 Regulations Respecting the Stabilization of the Price of Barley for 1977-78
 
-P.C. 1979-1961 1979-7-26
+P.C. 1979-1961 1979-07-26
 
 [Repealed, SOR/2015-72, s. 1]
 
