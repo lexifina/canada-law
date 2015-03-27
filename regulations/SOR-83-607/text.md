@@ -8,7 +8,7 @@ Registration 1983-07-28
 
 Regulations Respecting the Stabilization of the Price of Apricots Marketed in 1982
 
-P.C. 1983-2320 1983-7-27
+P.C. 1983-2320 1983-07-27
 
 [Repealed, SOR/2015-72, s. 1]
 
