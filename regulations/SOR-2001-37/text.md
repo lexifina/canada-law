@@ -8,7 +8,7 @@ Registration 2001-01-09
 
 Railway Safety Management System Regulations
 
-P.C. 2001-24 2001-1-9
+P.C. 2001-24 2001-01-09
 
 [Repealed, SOR/2015-26, s. 89]
 
