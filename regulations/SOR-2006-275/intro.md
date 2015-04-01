@@ -8,7 +8,7 @@ Registration 2006-11-07
 
 Solvency Funding Relief Regulations
 
-P.C. 2006-1290 2006-11-7
+P.C. 2006-1290 2006-11-07
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to the definition surplusa in subsection 2(1), to subsection 9(1), to paragraph 10.1(2)(b)b, to subsection 12(3), to paragraph 28(1)(b)c and to section 39d of the Pension Benefits Standards Act, 1985e, hereby makes the annexed Solvency Funding Relief Regulations.
 
