@@ -8,7 +8,7 @@ Registration 2011-06-09
 
 British Columbia HST Regulations
 
-P.C. 2011-614 2011-6-9
+P.C. 2011-614 2011-06-09
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 277a and 277.1b of the Excise Tax Actc, hereby makes the annexed British Columbia HST Regulations.
 
