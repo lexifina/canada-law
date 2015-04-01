@@ -8,7 +8,7 @@ Registration 2015-02-06
 
 Railway Safety Management System Regulations, 2015
 
-P.C. 2015-91 2015-2-5
+P.C. 2015-91 2015-02-05
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Transport, pursuant to sections 37a, 47 and 47.1b of the Railway Safety Actc, makes the annexed Railway Safety Management System Regulations, 2015.
 
