@@ -8,7 +8,7 @@ Registration 2015-05-01
 
 Exemption Regulations (Consumer Products)
 
-P.C. 2015-470 2015-4-30
+P.C. 2015-470 2015-04-30
 
 Whereas, pursuant to section 38 of the Canada Consumer Product Safety Acta, the Minister of Health caused the proposed Exemption Regulations (Consumer Products), substantially in the annexed form, to be laid before the House of Commons on March 31, 2014 and the Senate on April 1, 2014 and no appropriate committee of either House of Parliament made a report with respect to the proposed Regulations;
 
