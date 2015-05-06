@@ -8,7 +8,7 @@ Registration 2003-09-25
 
 Presentation of Persons (2003) Regulations
 
-P.C. 2003-1418 2003-9-25
+P.C. 2003-1418 2003-09-25
 
 Whereas the annexed Presentation of Persons (2003) Regulations give effect, in part, to a public announcement made on December 3, 2001;
 
