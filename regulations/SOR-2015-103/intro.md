@@ -8,7 +8,7 @@ Registration 2015-05-08
 
 Rules of the Review Tribunal (Canada Agricultural Review Tribunal)
 
-P.C. 2015-565 2015-5-7
+P.C. 2015-565 2015-05-07
 
 Pursuant to subsection 8(3)a of the Canada Agricultural Products Actb, the Review Tribunal, continued by subsection 4.1(1)c of that Act, makes the annexed Rules of the Review Tribunal (Canada Agricultural Review Tribunal).
 
