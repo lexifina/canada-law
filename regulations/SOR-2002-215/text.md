@@ -8,7 +8,7 @@ Registration 2002-06-06
 
 Canadian Payments Association Election of Directors Regulations
 
-P.C. 2002-974 2002-6-6
+P.C. 2002-974 2002-06-06
 
 [Repealed, SOR/2015-131, s. 6]
 
