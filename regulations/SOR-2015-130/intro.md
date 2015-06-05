@@ -8,7 +8,7 @@ Registration 2015-06-05
 
 Canadian Payments Association Reporting Requirements Regulations
 
-P.C. 2015-757 2015-6-4
+P.C. 2015-757 2015-06-04
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 35(1)a of the Canadian Payments Actb, makes the annexed Canadian Payments Association Reporting Requirements Regulations.
 
