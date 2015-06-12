@@ -8,7 +8,7 @@ Registration 2000-05-31
 
 Packaging and Transport of Nuclear Substances Regulations
 
-P.C. 2000-788 2000-5-31
+P.C. 2000-788 2000-05-31
 
 [Repealed, SOR/2015-145, s. 51]
 
