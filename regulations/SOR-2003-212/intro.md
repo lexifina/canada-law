@@ -8,7 +8,7 @@ Registration 2003-06-05
 
 Canadian Nuclear Safety Commission Cost Recovery Fees Regulations
 
-P.C. 2003-869 2003-6-5
+P.C. 2003-869 2003-06-05
 
 The Canadian Nuclear Safety Commission, with the approval of the Governor in Council, pursuant to subsection 44(1)a of the Nuclear Safety and Control Actb, hereby makes the annexed Canadian Nuclear Safety Commission Cost Recovery Fees Regulations.
 
