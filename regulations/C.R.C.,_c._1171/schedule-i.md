@@ -2290,7 +2290,11 @@
 
 - 349 Same as specified in sections 36, 37 and 38 of this Schedule.
 
-### Caboose Cars with Platforms Built New or Rebuilt After January 1, 1967, and Caboose Cars with Platforms in Service After December 31, 1982 SOR/80-751, s. 4
+### Caboose Cars with Platforms Built New or Rebuilt After January 1, 1967, and Caboose Cars with Platforms in Service After December 31, 1982
+
+History:
+
+- SOR/80-751, s. 4
 
 #### Hand Brakes
 

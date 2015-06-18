@@ -2,8 +2,12 @@
 
 Plate A
 
+[Image: Illustration, measurements and specifications for Plate A]
+
 (Any efficient arrangement of ratchet-wheel and pawl may be used.)
 
 Plate B
+
+[Image: Illustration, measurements and specifications for Plate B]
 
 Application to outside endsill cars.
