@@ -8,7 +8,7 @@ Registration 1986-03-13
 
 Regulations Respecting Safety and Health Committees and Safety and Health Representatives
 
-P.C. 1986-617 1986-3-13
+P.C. 1986-617 1986-03-13
 
 [Repealed, SOR/2015-164, s. 15]
 
