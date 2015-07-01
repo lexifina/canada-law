@@ -8,7 +8,7 @@ Registration 2015-07-01
 
 Ministerial Responsibilities Under the Immigration and Refugee Protection Act Order
 
-P.C. 2015-808 2015-6-11
+P.C. 2015-808 2015-06-11
 
 Whereas subsections 4(1)a and (2)b of the Immigration and Refugee Protection Actc provide that both the Minister of Citizenship and Immigration and the Minister of Public Safety and Emergency Preparedness have responsibility for the administration of the Act;
 
