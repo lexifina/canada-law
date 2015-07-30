@@ -8,7 +8,7 @@ Registration 2013-02-14
 
 Canadian Wheat Board (Interim Operations) Regulations
 
-P.C. 2013-141 2013-2-14
+P.C. 2013-141 2013-02-14
 
 [Repealed by operation of law, 2011, c. 25, s. 64]
 
