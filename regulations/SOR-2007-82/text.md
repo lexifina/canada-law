@@ -8,7 +8,7 @@ Registration 2007-04-26
 
 Identity Screening Regulations
 
-P.C. 2007-602 2007-4-26
+P.C. 2007-602 2007-04-26
 
 [Repealed, SOR/2015-182, s. 2]
 
