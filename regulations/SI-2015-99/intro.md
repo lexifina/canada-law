@@ -8,7 +8,7 @@ Registration 2015-11-18
 
 Order Designating the Minister of Infrastructure, Communities and Intergovernmental Affairs to be the Minister for the purposes of the Act
 
-P.C. 2015-1242 2015-11-4
+P.C. 2015-1242 2015-11-04
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to section 3 of the New Bridge for the St. Lawrence Acta, effective November 4, 2015,
 
