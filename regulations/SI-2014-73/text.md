@@ -8,7 +8,7 @@ Registration 2014-08-27
 
 Order Designating the Minister of Canadian Heritage to be the Minister referred to in the Act
 
-P.C. 2014-912 2014-8-15
+P.C. 2014-912 2014-08-15
 
 [Repealed, SI/2015-102]
 
