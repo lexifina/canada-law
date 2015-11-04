@@ -8,7 +8,7 @@ Registration 2015-11-18
 
 Transfer of Duties Order
 
-P.C. 2015-1238 2015-11-4
+P.C. 2015-1238 2015-11-04
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, transfers from the Minister of Transport to the Minister of Infrastructure, Communities and Intergovernmental Affairs the powers, duties and functions under the Bridge To Strengthen Trade Actc, effective November 4, 2015.
 
