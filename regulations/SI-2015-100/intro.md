@@ -8,7 +8,7 @@ Registration 2015-11-18
 
 Order Designating the Minister of Public Works and Government Services as the Minister for the purposes of the Act
 
-P.C. 2015-1243 2015-11-4
+P.C. 2015-1243 2015-11-04
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to the definition Minister in subsection 2(1) of the Canada Post Corporation Acta, effective November 4, 2015,
 
