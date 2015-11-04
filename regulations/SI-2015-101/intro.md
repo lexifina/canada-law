@@ -8,7 +8,7 @@ Registration 2015-11-18
 
 Transfer of Duties Order
 
-P.C. 2015-1244 2015-11-4
+P.C. 2015-1244 2015-11-04
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, transfers from the Minister of Transport to the Minister of Public Works and Government Services the control and supervision of that portion of the federal public administration in the Department of Transport known as the Canada Post Corporation Strategic Review Secretariat, effective November 4, 2015.
 
