@@ -8,7 +8,7 @@ Registration 2015-11-18
 
 Order Designating the Minister of Industry as the Minister for the purposes of the Act
 
-P.C. 2015-1258 2015-11-4
+P.C. 2015-1258 2015-11-04
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to the definition Minister in section 2 of the Canada Foundation for Sustainable Development Technology Acta, effective November 4, 2015,
 
