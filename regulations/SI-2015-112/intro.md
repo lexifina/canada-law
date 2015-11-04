@@ -8,7 +8,7 @@ Registration 2015-11-18
 
 Order Designating Ministers under Certain Federal Acts
 
-P.C. 2015-1260 2015-11-4
+P.C. 2015-1260 2015-11-04
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister,
 
