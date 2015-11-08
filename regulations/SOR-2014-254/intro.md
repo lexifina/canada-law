@@ -8,7 +8,7 @@ Registration 2014-11-07
 
 Products Containing Mercury Regulations
 
-P.C. 2014-1244 2014-11-6
+P.C. 2014-1244 2014-11-06
 
 Whereas, pursuant to subsection 332(1)a of the Canadian Environmental Protection Act, 1999b, the Minister of the Environment published in the Canada Gazette, Part I, on February 26, 2011, a copy of the proposed Products Containing Mercury Regulations, substantially in the annexed form, under the title Regulations Respecting Products Containing Certain Substances Listed in Schedule 1 to the Canadian Environmental Protection Act, 1999, and persons were given an opportunity to file comments with respect to the proposed Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
