@@ -8,7 +8,7 @@ Registration 1994-08-16
 
 Regulations Respecting the Importation of Human Pathogens and Their Transfer
 
-P.C. 1994-1359 1994-8-16
+P.C. 1994-1359 1994-08-16
 
 [Repealed, SOR/2015-43, s. 1]
 
