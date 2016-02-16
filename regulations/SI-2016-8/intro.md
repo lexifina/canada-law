@@ -8,7 +8,7 @@ Registration 2016-03-09
 
 Order Designating the Minister of Transport as the Minister for the purposes of the Act
 
-P.C. 2016-62 2016-2-16
+P.C. 2016-62 2016-02-16
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to the definition Minister in subsection 2(1) of the Air Canada Public Participation Acta,
 
