@@ -8,7 +8,7 @@ Registration 1988-05-05
 
 Regulations Respecting the Administration and Registration of Interests and Instruments in Relation to the Newfoundland Offshore Area and Prescribing Fees to Be Paid in Respect of Such Interests and Instruments
 
-P.C. 1988-828 1988-5-5
+P.C. 1988-828 1988-05-05
 
 Whereas, pursuant to subsection 150(1) of the Canada-Newfoundland Atlantic Accord Implementation Act*, a copy of proposed Regulations respecting the administration and registration of interests and instruments in relation to the Newfoundland offshore area and prescribing fees to be paid in respect of such interests and instruments, substantially in the form annexed hereto, was published in the Canada Gazette Part I on January 23, 1988 and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of Energy, Mines and Resources with respect thereto;
 
