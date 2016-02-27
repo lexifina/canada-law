@@ -8,7 +8,7 @@ Registration 1995-02-28
 
 Regulations Prescribing the Limit of Liability in Respect of a Spill or Debris from Oil or Gas Exploration or Production Activity in the Nova Scotia Offshore Area
 
-P.C. 1995-307 1995-2-28
+P.C. 1995-307 1995-02-28
 
 [Repealed, SOR/2016-24, s. 6]
 
