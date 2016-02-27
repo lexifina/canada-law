@@ -8,7 +8,7 @@ Registration 2016-02-19
 
 Canada-Nova Scotia Offshore Petroleum Financial Requirements Regulations
 
-P.C. 2016-72 2016-2-19
+P.C. 2016-72 2016-02-19
 
 Whereas, pursuant to subsection 154(1) of the Canada-Nova Scotia Offshore Petroleum Resources Accord Implementation Acta, a copy of the proposed Canada-Nova Scotia Offshore Petroleum Financial Requirements Regulations, substantially in the annexed form, was published in the Canada Gazette, Part I, on July 11, 2015 and a reasonable opportunity was afforded to interested persons to make representations to the Minister of Natural Resources with respect to the proposed Regulations;
 
