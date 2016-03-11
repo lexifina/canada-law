@@ -8,7 +8,7 @@ Registration 2003-06-12
 
 Passenger Information (Customs) Regulations
 
-P.C. 2003-908 2003-6-12
+P.C. 2003-908 2003-06-12
 
 Whereas the annexed Passenger Information (Customs) Regulations give effect to a public announcement made on October 4, 2002;
 
