@@ -8,7 +8,7 @@ Registration 2016-03-11
 
 Order Extending the Application of the Freezing Assets of Corrupt Foreign Officials (Tunisia) Regulations
 
-P.C. 2016-125 2016-3-11
+P.C. 2016-125 2016-03-11
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Foreign Affairs, pursuant to section 6 of the Freezing Assets of Corrupt Foreign Officials Acta, extends the application of the Freezing Assets of Corrupt Foreign Officials (Tunisia) Regulationsb for a period of five years beginning on March 24, 2016.
 
