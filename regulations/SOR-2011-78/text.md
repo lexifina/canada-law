@@ -8,7 +8,7 @@ Registration 2011-03-23
 
 Freezing Assets of Corrupt Foreign Officials (Tunisia) Regulations
 
-P.C. 2011-427 2011-3-23
+P.C. 2011-427 2011-03-23
 
 Whereas Tunisia and Egypt have asserted to the Government of Canada, in writing, that each of the persons listed in the annexed Freezing Assets of Corrupt Foreign Officials (Tunisia and Egypt) Regulations have misappropriated property of Tunisia or of Egypt, as the case may be, or have acquired property inappropriately by virtue of their office or a personal or business relationship and have asked the Government of Canada to freeze the property of those persons;
 
