@@ -8,7 +8,7 @@ Registration 2007-11-01
 
 First Nations Rates and Expenditure Laws Timing Regulations
 
-P.C. 2007-1669 2007-11-1
+P.C. 2007-1669 2007-11-01
 
 [Repealed, SOR/2016-29, s. 23]
 
