@@ -8,7 +8,7 @@ Registration 2005-03-23
 
 Order Designating the Minister of Canadian Heritage as Minister for Purposes of the Act
 
-P.C. 2005-278 2005-3-4
+P.C. 2005-278 2005-03-04
 
 [Repealed, SI/2016-19]
 
