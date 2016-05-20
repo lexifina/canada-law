@@ -8,7 +8,7 @@ Registration 2013-06-19
 
 Withdrawal from Disposal of Certain Tracts of Territorial Lands in Nunavut (Kivalliq area) Order
 
-P.C. 2013-625 2013-5-30
+P.C. 2013-625 2013-05-30
 
 [Repealed, SI/2016-29, s. 5]
 
