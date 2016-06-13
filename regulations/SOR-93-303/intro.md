@@ -8,7 +8,7 @@ Registration 1993-06-08
 
 Mackenzie Valley Federal Areas Waters Regulations
 
-P.C. 1993-1213 1993-6-8
+P.C. 1993-1213 1993-06-08
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Indian Affairs and Northern Development, the Treasury Board, the Northwest Territories Water Board and the Yukon Territory Water Board, is pleased hereby
 
