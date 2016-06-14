@@ -8,7 +8,7 @@ Registration 2010-03-25
 
 Mortgage Insurance Business (Banks, Authorized Foreign Banks, Trust and Loan Companies, Retail Associations, Canadian Insurance Companies and Canadian Societies) Regulations
 
-P.C. 2010-388 2010-3-25
+P.C. 2010-388 2010-03-25
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, hereby makes the annexed Mortgage Insurance Business (Banks, Authorized Foreign Banks, Trust and Loan Companies, Retail Associations, Canadian Insurance Companies and Canadian Societies) Regulations pursuant to
 
