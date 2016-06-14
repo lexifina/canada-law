@@ -8,7 +8,7 @@ Registration 2002-02-28
 
 Notice of Branch Closure (Cooperative Credit Associations) Regulations
 
-P.C. 2002-276 2002-2-28
+P.C. 2002-276 2002-02-28
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 385.27(5)a of the Cooperative Credit Associations Actb, hereby makes the annexed Notice of Branch Closure (Cooperative Credit Associations) Regulations.
 
