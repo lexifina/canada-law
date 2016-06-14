@@ -8,7 +8,7 @@ Registration 2016-06-14
 
 CPAFTA Verification of Origin Regulations
 
-P.C. 2016-515 2016-6-14
+P.C. 2016-515 2016-06-14
 
 Whereas, the annexed Regulations give effect, in part, to a public announcement made on March 22, 2013, known as Customs Notice 13-006;
 
