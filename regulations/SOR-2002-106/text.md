@@ -8,7 +8,7 @@ Registration 2002-02-28
 
 Notice of Branch Closure (Trust and Loan Companies) Regulations
 
-P.C. 2002-277 2002-2-28
+P.C. 2002-277 2002-02-28
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 444.1(5)a of the Trust and Loan Companies Actb, hereby makes the annexed Notice of Branch Closure (Trust and Loan Companies) Regulations.
 
