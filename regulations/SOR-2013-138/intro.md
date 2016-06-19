@@ -1,4 +1,4 @@
-Administrative Monetary Penalties Regulations (Canadian Energy Regulator)
+Administrative Monetary Penalties Regulations (National Energy Board)
 
 SOR/2013-138
 
@@ -6,9 +6,9 @@ NATIONAL ENERGY BOARD ACT
 
 Registration 2013-06-18
 
-Administrative Monetary Penalties Regulations (Canadian Energy Regulator)
+Administrative Monetary Penalties Regulations (National Energy Board)
 
-P.C. 2013-825 2013-6-18
+P.C. 2013-825 2013-06-18
 
 The National Energy Board, pursuant to section 134a of the National Energy Board Actb, makes the annexed Administrative Monetary Penalties Regulations (National Energy Board).
 
