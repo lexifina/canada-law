@@ -8,7 +8,7 @@ Registration 1984-03-30
 
 Regulations Respecting the Advertising, Sale and Importation of Infant Feeding Bottle Nipples
 
-P.C. 1984-1098 1984-3-29
+P.C. 1984-1098 1984-03-29
 
 [Repealed, SOR/2016-180, s. 3]
 
