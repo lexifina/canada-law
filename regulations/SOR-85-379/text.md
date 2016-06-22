@@ -8,7 +8,7 @@ Registration 1985-04-25
 
 Regulations Respecting the Advertising, Sale and Importation of Carriages and Strollers for Infants and Children
 
-P.C. 1985-1387 1985-4-25
+P.C. 1985-1387 1985-04-25
 
 [Repealed, SOR/2016-167, s. 16]
 
