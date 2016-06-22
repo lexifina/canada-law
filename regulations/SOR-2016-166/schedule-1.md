@@ -43,3 +43,5 @@
   - (i) if the container shatters, note whether any piece or part of the container has perforated the plastic sheets above the horizontal plane of the support surface.
 
 Figure — Test Apparatus
+
+[Image: The test apparatus is a square frame that is made of four corner posts connected by four straight rods. Each side of the square frame has a length of 80 cm and each corner post has a diameter of 16 mm. A carbonated beverage glass container is placed upright in the middle of the apparatus and against two support points. The two support points are situated on the side of the container opposite the drill probe and 17 mm to either side of the vertical centreline of the container. The glass drill is positioned in front of the container and perpendicular to its side. The top and each side of the test apparatus are covered in plastic sheets. The drill is moved at a fixed speed towards the container until it pierces the container.]

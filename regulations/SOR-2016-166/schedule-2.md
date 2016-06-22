@@ -29,3 +29,5 @@
   - (h) calculate the dry weight of the container by adding the weights obtained in subparagraphs (g)(i) and (ii).
 
 Figure — Test Apparatus
+
+[Image: The test apparatus consists of a rigid cylinder, with an inside diameter of 2 m and a height of 20 cm, placed vertically on a flat and horizontal concrete base. Inside this cylinder is a block of concrete that is 50 cm long, 40 cm wide and 20 cm high. Two horizontal support bars are positioned 75 cm above the block and 4 cm apart, supporting a container that is dropped during the test.]
