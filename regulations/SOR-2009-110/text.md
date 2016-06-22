@@ -8,7 +8,7 @@ Registration 2009-04-02
 
 Glass Doors and Enclosures Regulations
 
-P.C. 2009-497 2009-4-2
+P.C. 2009-497 2009-04-02
 
 [Repealed, SOR/2016-174, s. 4]
 
