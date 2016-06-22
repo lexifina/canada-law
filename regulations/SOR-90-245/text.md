@@ -8,7 +8,7 @@ Registration 1990-04-26
 
 Regulations Respecting the Advertising, Sale and Importation of Tents
 
-P.C. 1990-738 1990-4-26
+P.C. 1990-738 1990-04-26
 
 [Repealed, SOR/2016-185, s. 5]
 
