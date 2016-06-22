@@ -13,3 +13,5 @@
   - (c) record the maximum force registered on the scale required to break the splint.
 
 Figure
+
+[Image: Illustration depicting specifications of the apparatus used to test for the breaking resistance of splints. The screw and pinion arrangement for lowering the holding clamp is shown. The moment arm where the matches are tested is perpendicular to the knife edge.]
