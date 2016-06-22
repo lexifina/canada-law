@@ -8,7 +8,7 @@ Registration 2008-07-28
 
 Lighters Regulations
 
-P.C. 2008-1339 2008-7-28
+P.C. 2008-1339 2008-07-28
 
 [Repealed, SOR/2016-187, s. 17]
 
