@@ -8,7 +8,7 @@ Registration 2011-02-04
 
 Children’s Jewellery Regulations
 
-P.C. 2011-55 2011-2-3
+P.C. 2011-55 2011-02-03
 
 [Repealed, SOR/2016-168, s. 3]
 
