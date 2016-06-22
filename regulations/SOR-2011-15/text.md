@@ -8,7 +8,7 @@ Registration 2011-02-04
 
 Children’s Sleepwear Regulations
 
-P.C. 2011-51 2011-2-3
+P.C. 2011-51 2011-02-03
 
 [Repealed, SOR/2016-169, s. 5]
 
