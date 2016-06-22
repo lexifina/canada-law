@@ -8,7 +8,7 @@ Registration 2009-06-18
 
 Residential Detectors Regulations
 
-P.C. 2009-999 2009-6-18
+P.C. 2009-999 2009-06-18
 
 [Repealed, SOR/2016-190, s. 4]
 
