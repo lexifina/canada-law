@@ -8,7 +8,7 @@ Registration 2011-02-04
 
 Face Protectors for Ice Hockey and Box Lacrosse Players Regulations
 
-P.C. 2011-56 2011-2-3
+P.C. 2011-56 2011-02-03
 
 [Repealed, SOR/2016-173, s. 2]
 
