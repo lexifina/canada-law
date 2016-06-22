@@ -8,7 +8,7 @@ Registration 2011-02-04
 
 Restraint Systems and Booster Seats for Motor Vehicles Regulations
 
-P.C. 2011-52 2011-2-3
+P.C. 2011-52 2011-02-03
 
 [Repealed, SOR/2016-191, s. 2]
 
