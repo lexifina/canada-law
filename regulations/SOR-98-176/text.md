@@ -8,7 +8,7 @@ Registration 1998-03-19
 
 Glazed Ceramics and Glassware Regulations
 
-P.C. 1998-400 1998-3-19
+P.C. 1998-400 1998-03-19
 
 [Repealed, SOR/2016-175, s. 5]
 
