@@ -8,7 +8,7 @@ Registration 2011-02-04
 
 Textile Flammability Regulations
 
-P.C. 2011-58 2011-2-3
+P.C. 2011-58 2011-02-03
 
 [Repealed, SOR/2016-194, s. 6]
 
