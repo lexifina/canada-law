@@ -8,7 +8,7 @@ Registration 2010-12-10
 
 Phthalates Regulations
 
-P.C. 2010-1577 2010-12-9
+P.C. 2010-1577 2010-12-09
 
 [Repealed, SOR/2016-188, s. 4]
 
