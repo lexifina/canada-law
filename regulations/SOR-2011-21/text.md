@@ -8,7 +8,7 @@ Registration 2011-02-04
 
 Ice Hockey Helmet Regulations
 
-P.C. 2011-57 2011-2-3
+P.C. 2011-57 2011-02-03
 
 [Repealed, SOR/2016-186, s. 2]
 
