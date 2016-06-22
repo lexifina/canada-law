@@ -8,7 +8,7 @@ Registration 2009-04-02
 
 Corded Window Covering Products Regulations
 
-P.C. 2009-499 2009-4-2
+P.C. 2009-499 2009-04-02
 
 [Repealed, SOR/2016-172, s. 6]
 
