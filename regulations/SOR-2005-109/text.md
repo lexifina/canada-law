@@ -8,7 +8,7 @@ Registration 2005-04-19
 
 Surface Coating Materials Regulations
 
-P.C. 2005-621 2005-4-19
+P.C. 2005-621 2005-04-19
 
 [Repealed, SOR/2016-193, s. 7]
 
