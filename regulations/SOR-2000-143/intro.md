@@ -8,7 +8,7 @@ Registration 2000-04-07
 
 Withdrawal of Entities Regulations
 
-T.B. 828066 2000-4-6
+T.B. 828066 2000-04-06
 
 The Treasury Board, on the recommendation of the President of the Treasury Board, pursuant to paragraph 42.1(1)(v.7)a of the Public Service Superannuation Act and paragraph 7(2)(a) of the Financial Administration Act, hereby makes the annexed Withdrawal of Entities Regulations.
 
