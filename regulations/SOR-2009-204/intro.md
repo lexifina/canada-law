@@ -8,7 +8,7 @@ Registration 2009-06-25
 
 The Micronutrient Initiative Divestiture Regulations
 
-T.B. 835148 2009-6-18
+T.B. 835148 2009-06-18
 
 The Treasury Board, on the recommendation of the President of the Treasury Board, pursuant to paragraph 42.1(1)(u)a of the Public Service Superannuation Actb and paragraph 7(2)(a) of the Financial Administration Actc, hereby makes the annexed The Micronutrient Initiative Divestiture Regulations.
 
