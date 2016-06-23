@@ -8,7 +8,7 @@ Registration 2010-12-03
 
 Portions of the Department of Agriculture and Agri-Food Divestiture Regulations
 
-T.B. 835917 2010-12-3
+T.B. 835917 2010-12-03
 
 The Treasury Board, on the recommendation of the President of the Treasury Board, pursuant to paragraph 42.1(1)(u)a and subsection 42.1(2)b of the Public Service Superannuation Actc and paragraph 7(2)(a) of the Financial Administration Actd, hereby makes the annexed Portions of the Department of Agriculture and Agri-Food Divestiture Regulations.
 
