@@ -8,6 +8,6 @@ Registration 2016-06-14
 
 North American Leaders’ Summit 2016 — Privileges and Immunities Order
 
-P.C. 2016-517 2016-6-14
+P.C. 2016-517 2016-06-14
 
 [Repealed by operation of law, 1991, c. 41, s. 5]
