@@ -8,7 +8,7 @@ Registration 2016-07-13
 
 Order Designating the President of the Queen’s Privy Council for Canada as the appropriate Minister for the purposes of the Act
 
-P.C. 2016-656 2016-6-30
+P.C. 2016-656 2016-06-30
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph (c.1)a of the definition appropriate Minister in section 2 of the Financial Administration Actb,
 
