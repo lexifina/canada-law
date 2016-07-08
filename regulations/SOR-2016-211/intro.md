@@ -8,7 +8,7 @@ Registration 2016-07-08
 
 Emergency Order for the Protection of the Western Chorus Frog (Great Lakes / St. Lawrence — Canadian Shield Population)
 
-P.C. 2016-682 2016-7-8
+P.C. 2016-682 2016-07-08
 
 Whereas the Minister of the Environment is of the opinion that the Western Chorus Frog (Great Lakes / St. Lawrence — Canadian Shield population) faces imminent threats to its recovery;
 
