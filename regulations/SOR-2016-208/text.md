@@ -8,7 +8,7 @@ Registration 2016-06-30
 
 Emergency Order for the Protection of the Western Chorus Frog (Great Lakes / St. Lawrence — Canadian Shield Population)
 
-P.C. 2016-583 2016-6-17
+P.C. 2016-583 2016-06-17
 
 [Repealed, SOR/2016-211, s. 4]
 
@@ -40,7 +40,7 @@ The following provision is not in force.
 
 The following schedule is not in force.
 
-SCHEDULE(Section 1 and subsection 2(1))Habitat Necessary for the Recovery of the Western Chorus Frog
+SCHEDULE (Section 1 and subsection 2(1)) Habitat Necessary for the Recovery of the Western Chorus Frog
 
 [Repealed, SOR/2016-211, s. 4]
 
