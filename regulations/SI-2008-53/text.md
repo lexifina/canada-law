@@ -8,7 +8,7 @@ Registration 2008-05-28
 
 Order Declaring that all Provisions of Part X of the Financial Administration Act, Other Than Section 90, Apply to PPP Canada Inc.
 
-P.C. 2008-855 2008-5-8
+P.C. 2008-855 2008-05-08
 
 [Repealed, SI/2016-47]
 
