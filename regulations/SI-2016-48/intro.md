@@ -8,7 +8,7 @@ Registration 2016-08-24
 
 Order Designating the National Inquiry into Missing and Murdered Indigenous Women and Girls Commission as a Department and Designating the Prime Minister as the appropriate Minister with respect to the Commission
 
-P.C. 2016-737 2016-8-2
+P.C. 2016-737 2016-08-02
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister,
 
