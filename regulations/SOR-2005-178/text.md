@@ -8,7 +8,7 @@ Registration 2005-06-07
 
 Cigarette Ignition Propensity Regulations
 
-P.C. 2005-1125 2005-6-7
+P.C. 2005-1125 2005-06-07
 
 [Repealed, SOR/2016-102, s. 1]
 
