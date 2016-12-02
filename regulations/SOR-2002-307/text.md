@@ -8,7 +8,7 @@ Registration 2002-08-08
 
 Marine Liability Regulations
 
-P.C. 2002-1405 2002-8-8
+P.C. 2002-1405 2002-08-08
 
 [Repealed, SOR/2016-307, s. 5]
 
