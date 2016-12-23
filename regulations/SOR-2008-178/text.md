@@ -8,7 +8,7 @@ Registration 2008-05-29
 
 Perfluorooctane Sulfonate and its Salts and Certain Other Compounds Regulations
 
-P.C. 2008-974 2008-5-29
+P.C. 2008-974 2008-05-29
 
 [Repealed, SOR/2016-252, s. 27]
 
