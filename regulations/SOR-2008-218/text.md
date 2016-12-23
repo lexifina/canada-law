@@ -8,7 +8,7 @@ Registration 2008-06-19
 
 Polybrominated Diphenyl Ethers Regulations
 
-P.C. 2008-1271 2008-6-19
+P.C. 2008-1271 2008-06-19
 
 [Repealed, SOR/2016-252, s. 27]
 
