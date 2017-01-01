@@ -8,7 +8,7 @@ Registration 2002-02-20
 
 Marine Activities in the Saguenay-St. Lawrence Marine Park Regulations
 
-P.C. 2002-201 2002-2- 20
+P.C. 2002-201 2002-02-20
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Canadian Heritage, pursuant to section 17 of the Saguenay-St. Lawrence Marine Park Acta, hereby makes the annexed Marine Activities in the Saguenay-St. Lawrence Marine Park Regulations.
 
