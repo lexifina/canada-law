@@ -8,7 +8,7 @@ Registration 2003-05-15
 
 Canadian Payments Association By-Law No. 2 — Finance
 
-P.C. 2003-688 2003-5-15
+P.C. 2003-688 2003-05-15
 
 [Repealed, SOR/2016-283, s. 12]
 
