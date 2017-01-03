@@ -8,7 +8,7 @@ Registration 2003-05-15
 
 Canadian Payments Association By-law No. 1 — General
 
-P.C. 2003-687 2003-5-15
+P.C. 2003-687 2003-05-15
 
 [Repealed, SOR/2017-1, s. 25]
 
