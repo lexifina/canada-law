@@ -8,7 +8,7 @@ Registration 2017-02-22
 
 Transfer of Duties Order
 
-P.C. 2017-76 2017-2-1
+P.C. 2017-76 2017-02-01
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, transfers from the Minister of Industry to the Minister of State styled the Minister of Science the powers, duties and functions of the Minister of Industry under Part I of the Budget Implementation Act, 1997c.
 
