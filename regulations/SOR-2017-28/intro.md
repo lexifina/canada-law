@@ -8,7 +8,7 @@ Registration 2017-02-24
 
 Gypsum Board Products Anti-dumping Duty Remission Order, 2017
 
-P.C. 2017-175 2017-2-24
+P.C. 2017-175 2017-02-24
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 115a of the Customs Tariffb, makes the annexed Gypsum Board Products Anti-dumping Duty Remission Order, 2017.
 
