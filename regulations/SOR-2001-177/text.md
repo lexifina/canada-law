@@ -8,7 +8,7 @@ Registration 2001-05-17
 
 Assessment of Financial Institutions Regulations, 2001
 
-P.C. 2001-891 2001-5-17
+P.C. 2001-891 2001-05-17
 
 [Repealed, SOR/2016-297, s. 12]
 
