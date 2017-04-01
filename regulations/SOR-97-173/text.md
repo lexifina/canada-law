@@ -8,7 +8,7 @@ Registration 1997-04-08
 
 Regulations Prescribing the Fees to be Paid for a Pest Control Product Application Examination Service Provided by or on behalf of Her Majesty in Right of Canada, for a Right or Privilege to Manufacture or Sell a Pest Control Product in Canada and for Establishing a Maximum Residue Limit in Relation to a Pest Control Product
 
-P.C. 1997-467 1997-4-8
+P.C. 1997-467 1997-04-08
 
 [Repealed, SOR/2017-9, s. 10]
 
