@@ -8,7 +8,7 @@ Registration 2005-05-03
 
 United Nations Côte d’Ivoire Regulations
 
-P.C. 2005-699 2005-5-3
+P.C. 2005-699 2005-05-03
 
 [Repealed, SOR/2017-54, s. 1]
 
