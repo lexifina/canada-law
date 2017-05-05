@@ -8,7 +8,7 @@ Registration 1983-02-25
 
 Regulations Respecting the Stabilization of the Price of Greenhouse Tomatoes Marketed in 1981
 
-P.C. 1983-525 1983-2-24
+P.C. 1983-525 1983-02-24
 
 [Repealed, SOR/2017-84, s. 1]
 
