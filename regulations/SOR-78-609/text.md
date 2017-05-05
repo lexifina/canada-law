@@ -8,7 +8,7 @@ Registration 1978-07-28
 
 Regulations Respecting the Stabilization of the Price of White Pea Beans Grown in Canada in 1977
 
-P.C. 1978-2426 1978-7-26
+P.C. 1978-2426 1978-07-26
 
 [Repealed, SOR/2017-84, s. 1]
 
