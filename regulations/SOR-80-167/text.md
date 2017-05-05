@@ -8,7 +8,7 @@ Registration 1980-02-21
 
 Regulations Respecting the Stabilization of the Price of Yellow Seed Onions Grown in Canada In 1978
 
-P.C. 1980-524 1980-2-20
+P.C. 1980-524 1980-02-20
 
 [Repealed, SOR/2017-84, s. 1]
 
