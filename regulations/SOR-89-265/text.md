@@ -8,7 +8,7 @@ Registration 1989-05-12
 
 Regulations Respecting the Stabilization of the Price of Industrial Milk and Industrial Cream Delivered for Marketing for the 1989 Period
 
-P.C. 1989-866 1989-5-12
+P.C. 1989-866 1989-05-12
 
 [Repealed, SOR/2017-84, s. 1]
 
