@@ -8,7 +8,7 @@ Registration 1980-01-14
 
 Regulations Respecting the Stabilization of the Price of White Pea Beans Grown in Canada in 1978
 
-P.C. 1980-201 1980-1-14
+P.C. 1980-201 1980-01-14
 
 [Repealed, SOR/2017-84, s. 1]
 
