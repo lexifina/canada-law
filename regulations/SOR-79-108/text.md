@@ -8,7 +8,7 @@ Registration 1979-01-26
 
 Regulations Respecting the Stabilization of the Price of Wheat Produced in Canada in 1977 Other than Wheat Produced in the Designated Area as Defined in the Canadian Wheat Board Act
 
-P.C. 1979-137 1979-1-25
+P.C. 1979-137 1979-01-25
 
 [Repealed, SOR/2017-84, s. 1]
 
