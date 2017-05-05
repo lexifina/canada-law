@@ -8,7 +8,7 @@ Registration 1980-07-24
 
 Regulations Respecting the Stabilization of the Price of Greenhouse Cucumbers Marketed During the Period Commencing on January 1, 1979 and Ending on August 31, 1979
 
-P.C. 1980-1970 1980-7-24
+P.C. 1980-1970 1980-07-24
 
 [Repealed, SOR/2017-84, s. 1]
 
