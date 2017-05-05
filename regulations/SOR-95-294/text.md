@@ -8,7 +8,7 @@ Registration 1995-06-23
 
 Regulations Respecting Protection for the Income of Milk Producers for the Period Beginning on April 1, 1995 and Ending on July 31, 1995
 
-P.C. 1995-1019 1995-6-23
+P.C. 1995-1019 1995-06-23
 
 [Repealed, SOR/2017-84, s. 1]
 
