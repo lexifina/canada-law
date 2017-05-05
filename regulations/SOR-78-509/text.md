@@ -8,7 +8,7 @@ Registration 1978-06-13
 
 Regulations Respecting the Stabilization of the Price of Industrial Milk and Industrial Cream Delivered for Marketing in the 1978-79 Dairy Year
 
-P.C. 1978-1911 1978-6-13
+P.C. 1978-1911 1978-06-13
 
 [Repealed, SOR/2017-84, s. 1]
 
