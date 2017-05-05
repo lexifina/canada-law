@@ -8,7 +8,7 @@ Registration 1983-07-11
 
 Regulations Respecting the Stabilization of the Price of Industrial Milk and Industrial Cream Delivered for Marketing During the Period Commencing on April 1, 1983 and Ending on March 31, 1984
 
-P.C. 1983-2060 1983-7-7
+P.C. 1983-2060 1983-07-07
 
 [Repealed, SOR/2017-84, s. 1]
 
