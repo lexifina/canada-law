@@ -8,7 +8,7 @@ Registration 1981-04-03
 
 Regulations Respecting Stabilization of the Price of Potatoes In Eastern Canada In 1979
 
-P.C. 1981-929 1981-4-2
+P.C. 1981-929 1981-04-02
 
 [Repealed, SOR/2017-84, s. 1]
 
