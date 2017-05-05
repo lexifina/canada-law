@@ -8,7 +8,7 @@ Registration 1987-05-14
 
 Regulations Respecting the Stabilization of the Price of Sugar Beets Marketed in 1986
 
-P.C. 1987-987 1987-5-14
+P.C. 1987-987 1987-05-14
 
 [Repealed, SOR/2017-84, s. 1]
 
