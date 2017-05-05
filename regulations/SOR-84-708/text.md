@@ -8,7 +8,7 @@ Registration 1984-08-31
 
 Regulations Respecting the Stabilization of the Price of Coloured Beans Marketed in 1982-83
 
-P.C. 1984-2969 1984-8-31
+P.C. 1984-2969 1984-08-31
 
 [Repealed, SOR/2017-84, s. 1]
 
