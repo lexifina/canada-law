@@ -8,7 +8,7 @@ Registration 1991-03-27
 
 Regulations Respecting the Stabilization of the Price of Canola for the 1989 Period
 
-P.C. 1991-603 1991-3-27
+P.C. 1991-603 1991-03-27
 
 [Repealed, SOR/2017-84, s. 1]
 
