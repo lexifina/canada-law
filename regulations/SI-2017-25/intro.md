@@ -8,7 +8,7 @@ Registration 2017-05-17
 
 Office of the Governor General’s Secretary Exclusion Approval Order
 
-P.C. 2017-458 2017-5-5
+P.C. 2017-458 2017-05-05
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Public Works and Government Services, pursuant to section 20 of the Public Service Employment Acta, approves
 
