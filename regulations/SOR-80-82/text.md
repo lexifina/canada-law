@@ -8,7 +8,7 @@ Registration 1980-01-21
 
 Regulations Respecting the Stabilization of the Price of Cheese Marketed During the Period August 1, 1979 to July 31, 1980
 
-P.C. 1980-203 1980-1-18
+P.C. 1980-203 1980-01-18
 
 [Repealed, SOR/2017-84, s. 1]
 
