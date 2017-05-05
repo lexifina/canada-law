@@ -8,7 +8,7 @@ Registration 1978-02-10
 
 Regulations Respecting the Stabilization of the Price of Winter Pears Grown and Marketed In 1976
 
-P.C. 1978-339 1978-2-9
+P.C. 1978-339 1978-02-09
 
 [Repealed, SOR/2017-84, s. 1]
 
