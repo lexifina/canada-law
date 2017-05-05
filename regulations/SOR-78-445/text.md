@@ -8,7 +8,7 @@ Registration 1978-05-12
 
 Regulations Respecting Stabilization of the Price of Potatoes in Canada in 1977
 
-P.C. 1978-1545 1978-5-11
+P.C. 1978-1545 1978-05-11
 
 [Repealed, SOR/2017-84, s. 1]
 
