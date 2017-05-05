@@ -8,7 +8,7 @@ Registration 1983-03-04
 
 Regulations Respecting the Stabilization of the Price of Sour Cherries Marketed in 1982
 
-P.C. 1983-660 1983-3-3
+P.C. 1983-660 1983-03-03
 
 [Repealed, SOR/2017-84, s. 1]
 
