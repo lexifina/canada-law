@@ -8,7 +8,7 @@ Registration 1984-08-31
 
 Regulations Respecting the Stabilization of the Price of Hogs Marketed in 1983-84
 
-P.C. 1984-2968 1984-8-31
+P.C. 1984-2968 1984-08-31
 
 [Repealed, SOR/2017-84, s. 1]
 
