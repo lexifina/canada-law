@@ -8,7 +8,7 @@ Registration 1996-06-13
 
 Protection for the Income of Milk Producers Regulations (1996)
 
-P.C. 1996-870 1996-6-13
+P.C. 1996-870 1996-06-13
 
 [Repealed, SOR/2017-84, s. 1]
 
