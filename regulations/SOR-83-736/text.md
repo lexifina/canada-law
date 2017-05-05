@@ -8,7 +8,7 @@ Registration 1983-09-29
 
 Regulations Respecting the Stabilization of the Price of Sugar Beets Marketed in 1981
 
-P.C. 1983-2979 1983-9-29
+P.C. 1983-2979 1983-09-29
 
 [Repealed, SOR/2017-84, s. 1]
 
