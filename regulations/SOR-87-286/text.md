@@ -8,7 +8,7 @@ Registration 1987-05-21
 
 Regulations Respecting the Stabilization of the Price of White Pea Beans Marketed During the Period Beginning September 1, 1985 and Ending August 31, 1986
 
-P.C. 1987-1024 1987-5-21
+P.C. 1987-1024 1987-05-21
 
 [Repealed, SOR/2017-84, s. 1]
 
