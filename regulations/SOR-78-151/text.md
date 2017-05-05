@@ -8,7 +8,7 @@ Registration 1978-02-20
 
 Regulations Respecting the Stabilization of the Price of Sweet Cherries Grown and Marketed in 1977
 
-P.C. 1978-408 1978-2-16
+P.C. 1978-408 1978-02-16
 
 [Repealed, SOR/2017-84, s. 1]
 
