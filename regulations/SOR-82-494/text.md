@@ -8,7 +8,7 @@ Registration 1982-05-13
 
 Regulations Respecting the Stabilization of the Price of Sheep Marketed in the Year Ending December 31, 1981
 
-P.C. 1982-1406 1982-5-13
+P.C. 1982-1406 1982-05-13
 
 [Repealed, SOR/2017-84, s. 1]
 
