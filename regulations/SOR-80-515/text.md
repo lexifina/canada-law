@@ -8,7 +8,7 @@ Registration 1980-07-07
 
 Regulations Respecting the Stabilization of the Price of Hogs Marketed in the Year Ending March 31, 1980
 
-P.C. 1980-1758 1980-7-3
+P.C. 1980-1758 1980-07-03
 
 [Repealed, SOR/2017-84, s. 1]
 
