@@ -8,7 +8,7 @@ Registration 1979-06-14
 
 Regulations Respecting the Stabilization of the Price of Corn for 1977-78
 
-P.C. 1979-1646 1979-6-13
+P.C. 1979-1646 1979-06-13
 
 [Repealed, SOR/2017-84, s. 1]
 
