@@ -8,7 +8,7 @@ Registration 1988-07-21
 
 Regulations Respecting the Stabilization of the Price of Sour Cherries Marketed in the Crop Year 1987
 
-P.C. 1988-1460 1988-7-21
+P.C. 1988-1460 1988-07-21
 
 [Repealed, SOR/2017-84, s. 1]
 
