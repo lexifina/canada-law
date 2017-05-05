@@ -8,7 +8,7 @@ Registration 1989-03-02
 
 Regulations Respecting the Stabilization of the Price of Corn for the 1987 Period
 
-P.C. 1989-317 1989-3-2
+P.C. 1989-317 1989-03-02
 
 [Repealed, SOR/2017-84, s. 1]
 
