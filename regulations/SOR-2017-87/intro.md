@@ -8,7 +8,7 @@ Registration 2017-05-12
 
 Order Declaring an Amnesty Period (2017)
 
-P.C. 2017-506 2017-5-12
+P.C. 2017-506 2017-05-12
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Justice, pursuant to subsection 117.14(1)a of the Criminal Codeb, makes the annexed Order Declaring an Amnesty Period (2017).
 
