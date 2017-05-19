@@ -8,7 +8,7 @@ Registration 2007-06-07
 
 Phytophthora Ramorum Compensation Regulations
 
-P.C. 2007-946 2007-6-7
+P.C. 2007-946 2007-06-07
 
 [Repealed, SOR/2017-94, s. 24]
 
