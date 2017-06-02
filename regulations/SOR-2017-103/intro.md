@@ -8,7 +8,7 @@ Registration 2017-06-02
 
 Order Prohibiting the Issuance of Interests in Public Lands in the Northwest Territories (Central and Eastern Portions of the South Slave Region)
 
-P.C. 2017-562 2017-6-2
+P.C. 2017-562 2017-06-02
 
 Whereas the Governor General in Council considers that the prohibition of the issuance under a law of the Legislature of the Northwest Territories of interests in public lands in the Northwest Territories specified in this Order (Central and Eastern Portions of the South Slave Region) is required for the purposes of the settlement of an Aboriginal land claim or the implementation of an Aboriginal land claim agreement or other treaty, a settlement agreement or a self-government agreement;
 
