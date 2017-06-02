@@ -8,7 +8,7 @@ Registration 2002-07-17
 
 Sulphur in Diesel Fuel Regulations
 
-P.C. 2002-1232 2002-7-17
+P.C. 2002-1232 2002-07-17
 
 Whereas, pursuant to subsection 332(1) of the Canadian Environmental Protection Act, 1999a, the Minister of the Environment published in the Canada Gazette, Part I, on December 22, 2001, a copy of the proposed Sulphur in Diesel Fuel Regulations, substantially in the form set out in the annexed Regulations, and persons were given an opportunity to file comments with respect to the proposed Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
