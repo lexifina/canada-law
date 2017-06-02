@@ -8,7 +8,7 @@ Registration 1990-04-26
 
 Gasoline Regulations
 
-P.C. 1990-740 1990-4-26
+P.C. 1990-740 1990-04-26
 
 Whereas, pursuant to subsection 48(1) of the Canadian Environmental Protection Act*, the Minister of the Environment published in the Canada GazettePart I on July 15, 1989 a copy of the annexed Regulations respecting concentrations of lead and phosphorus in gasoline, substantially in the form annexed hereto;
 
