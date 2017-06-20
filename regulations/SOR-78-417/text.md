@@ -8,7 +8,7 @@ Registration 1978-05-08
 
 Regulations Respecting the Deposit of Oil in Arctic Waters for Experimental Purposes by Norcor Engineering and Research Limited
 
-P.C. 1978-1498 1978-5-4
+P.C. 1978-1498 1978-05-04
 
 [Repealed, SOR/2017-135, s. 1]
 
