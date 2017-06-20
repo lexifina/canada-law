@@ -8,7 +8,7 @@ Registration 1998-08-26
 
 Mackenzie Valley Land Use Regulations
 
-P.C. 1998-1493 1998-8-26
+P.C. 1998-1493 1998-08-26
 
 Whereas the Minister of Indian Affairs and Northern Development has consulted with the first nations regarding the annexed regulations;
 
