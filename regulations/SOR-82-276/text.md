@@ -8,7 +8,7 @@ Registration 1982-02-26
 
 Regulations Respecting the Deposit of Oil in Arctic Waters for Experimental Purposes by Dome Petroleum Limited
 
-P.C. 1982-657 1982-2-25
+P.C. 1982-657 1982-02-25
 
 [Repealed, SOR/2017-135, s. 1]
 
