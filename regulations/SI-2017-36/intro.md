@@ -8,7 +8,7 @@ Registration 2017-07-12
 
 Remission Order in Respect of Fees for the Replacement of Passports, Permanent Resident Cards and Citizenship Certificates Whose Loss, Damage or Destruction Resulted From the Wildfires in Fort McMurray and Surrounding Areas in Alberta in May 2016
 
-P.C. 2017-798 2017-6-20
+P.C. 2017-798 2017-06-20
 
 His Excellency the Governor General in Council, considering that it is in the public interest to do so, on recommendation of the Minister of Citizenship and Immigration, the Minister of Foreign Affairs and the Treasury Board, pursuant to subsection 23(2.1)a of the Financial Administration Actb, makes the annexed Remission Order in Respect of Fees for the Replacement of Passports, Permanent Resident Cards and Citizenship Certificates Whose Loss, Damage or Destruction Resulted From the Wildfires in Fort McMurray and Surrounding Areas in Alberta in May 2016.
 
