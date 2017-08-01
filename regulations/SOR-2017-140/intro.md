@@ -8,7 +8,7 @@ Registration 2017-06-20
 
 CUFTA Rules of Origin for Casual Goods Regulations
 
-P.C. 2017-832 2017-6-20
+P.C. 2017-832 2017-06-20
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 16(2)a of the Customs Tariffb, makes the annexed CUFTA Rules of Origin for Casual Goods Regulations.
 
