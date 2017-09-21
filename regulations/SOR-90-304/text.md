@@ -8,7 +8,7 @@ Registration 1990-05-24
 
 Regulations Respecting the Reduction or Removal of Customs Duty on Certain Vessels
 
-P.C. 1990-939 1990-5-24
+P.C. 1990-939 1990-05-24
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to Supplementary Note No. 1* to chapter 89 of Schedule I to the Customs Tariff**, is pleased hereby to make the annexed Regulations respecting the reduction or removal of customs duties on certain vessels.
 
