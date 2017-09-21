@@ -8,7 +8,7 @@ Registration 2017-09-01
 
 CETA Tariff Preference Regulations
 
-P.C. 2017-1126 2017-8-31
+P.C. 2017-1126 2017-08-31
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 16(2)a of the Customs Tariffb, makes the annexed CETA Tariff Preference Regulations.
 
