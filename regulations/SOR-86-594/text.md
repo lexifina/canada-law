@@ -8,7 +8,7 @@ Registration 1986-05-29
 
 Transportation Appeal Tribunal of Canada Rules
 
-P.C. 1986-1265 1986-5-29
+P.C. 1986-1265 1986-05-29
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Transport, pursuant to subsection 29(3)* of the Aeronautics Act, is pleased hereby to approve effective June 1, 1986 the annexed Rules governing the practice and procedure in connection with matters dealt with by the Civil Aviation Tribunal, made by the Civil Aviation Tribunal.
 
