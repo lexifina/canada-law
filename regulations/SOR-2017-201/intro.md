@@ -8,7 +8,7 @@ Registration 2017-09-22
 
 Montréal–Pierre Elliott Trudeau International Airport Zoning Regulations
 
-P.C. 2017-1177 2017-9-22
+P.C. 2017-1177 2017-09-22
 
 Whereas, pursuant to subsection 5.5(1)a of the Aeronautics Actb, a notice of the proposed Montréal–Pierre Elliott Trudeau International Airport Zoning Regulations was published in The Suburban and the Courrier Bordeaux-Cartierville on March 16 and 30, 2016, the Messager Lachine & Dorval on March 17 and 31, 2016, and in La Presse, Journal de Montréal and the Montreal Gazette on March 16 and 30, 2016, a copy of the proposed Regulations, substantially in the annexed form, was published in two successive issues of the Canada Gazette, Part I, on February 27 and March 5, 2016, and a reasonable opportunity was afforded to interested persons to make representations to the Minister of Transport with respect to the proposed Regulations;
 
