@@ -8,7 +8,7 @@ Registration 2017-11-15
 
 Justice for Victims of Corrupt Foreign Officials Permit Authorization Order
 
-P.C. 2017-1348 2017-11-2
+P.C. 2017-1348 2017-11-02
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Foreign Affairs, pursuant to subsection 4(4) of the Justice for Victims of Corrupt Foreign Officials Act (Sergei Magnitsky Law)a, authorizes the Minister of Foreign Affairs to
 
