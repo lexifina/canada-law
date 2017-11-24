@@ -8,7 +8,7 @@ Registration 1995-03-21
 
 Regulations Respecting the Employment of Persons Appointed for a Specified Period on or after April 1, 1995 for the Purpose of Being Employed by Statistics Canada in the Clerical and Regulatory, Programme Administration, Administrative Services, Information Services and General Services Groups in Connection with Data Collection and Data Processing for the 1996 Census of Population, During the Period Beginning on April 1, 1995 and ending on March 31, 1997
 
-P.C. 1995-466 1995-3-21
+P.C. 1995-466 1995-03-21
 
 [Repealed, SOR/2017-252, s. 3]
 
