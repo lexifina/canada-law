@@ -8,7 +8,7 @@ Registration 2008-05-01
 
 Procurement Ombudsman Regulations
 
-P.C. 2008-831 2008-5-1
+P.C. 2008-831 2008-05-01
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Public Works and Government Services, pursuant to section 23.1a of the Department of Public Works and Government Services Actb, hereby makes the annexed Procurement Ombudsman Regulations.
 
