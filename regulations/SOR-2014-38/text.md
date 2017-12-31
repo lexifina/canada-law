@@ -8,7 +8,7 @@ Registration 2014-02-28
 
 Canada Post Corporation Pension Plan Funding Regulations
 
-P.C. 2014-168 2014-2-28
+P.C. 2014-168 2014-02-28
 
 [Repealed, SOR/2014-38, s. 8]
 
