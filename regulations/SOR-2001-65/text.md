@@ -8,7 +8,7 @@ Registration 2001-01-30
 
 Deduction for Provincial Rebate (GST/HST) Regulations
 
-P.C. 2001-151 2001-1- 30
+P.C. 2001-151 2001-01-30
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 234(3)a and section 277b of the Excise Tax Act, hereby makes the annexed Deduction for Provincial Rebate (GST/HST) Regulations.
 
