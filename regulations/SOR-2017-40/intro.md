@@ -8,7 +8,7 @@ Registration 2017-03-24
 
 Order Designating New Brunswick for the Purposes of the Criminal Interest Rate Provisions of the Criminal Code
 
-P.C. 2017-251 2017-3-24
+P.C. 2017-251 2017-03-24
 
 Whereas New Brunswick has legislative measures that protect recipients of payday loans and that provide for limits on the total cost of borrowing under a payday loan agreement;
 
