@@ -8,7 +8,7 @@ Registration 2018-02-21
 
 List of Wildlife Species at Risk (referral back to COSEWIC) Order
 
-P.C. 2018-53 2018-2-1
+P.C. 2018-53 2018-02-01
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of the Environment, pursuant to subsections 27(1.1) and (1.2) of the Species at Risk Acta
 
