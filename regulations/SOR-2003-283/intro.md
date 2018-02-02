@@ -8,7 +8,7 @@ Registration 2003-07-24
 
 Solvent Degreasing Regulations
 
-P.C. 2003-1145 2003-7-24
+P.C. 2003-1145 2003-07-24
 
 Whereas, pursuant to subsection 332(1) of the Canadian Environmental Protection Act, 1999a, the Minister of the Environment published in the Canada Gazette, Part I, on December 7, 2002, a copy of the proposed Solvent Degreasing Regulations, substantially in the form set out in the annexed Regulations, and persons were given an opportunity to file comments with respect to the proposed Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
