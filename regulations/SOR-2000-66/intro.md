@@ -8,7 +8,7 @@ Registration 2000-02-24
 
 Tributyltetradecylphosphonium Chloride Regulations
 
-P.C. 2000-209 2000-2-24
+P.C. 2000-209 2000-02-24
 
 Whereas, pursuant to subsection 48(1) of the Canadian Environmental Protection Acta, the Minister of the Environment published in the Canada Gazette, Part I, on May 15, 1999, a copy of the proposed Tributyltetradecylphosphonium Chloride Regulations, substantially in the annexed form, and persons were given an opportunity to file a notice of objection requesting that a board of review be established under section 89 of the Act and stating the reasons for the objection;
 
