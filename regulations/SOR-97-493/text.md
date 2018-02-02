@@ -8,7 +8,7 @@ Registration 1997-11-06
 
 Benzene in Gasoline Regulations
 
-P.C. 1997-1621 1997-11-6
+P.C. 1997-1621 1997-11-06
 
 Whereas, pursuant to subsection 48(1) of the Canadian Environmental Protection Acta, the Minister of the Environment published in the Canada Gazette, Part I, on May 3, 1997, a copy of the proposed Benzene in Gasoline Regulations, substantially in the annexed form, and an opportunity was given to persons to file a notice of objection to the proposed Regulations with the Minister of the Environment pursuant to subsection 48(2) of that Act;
 
