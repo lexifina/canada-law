@@ -25,3 +25,9 @@
 - 6 Additional information is set out in footnotes to each flowchart.
 
 - 7 The Minister of the Environment and the Minister of Health must assess the information within the same number of days as are afforded to the manufacturer or importer for provision of that information — see section 16 of the Regulations. For example, if a manufacturer or importer is required to provide information at least 30 days before the day on which a certain quantity is exceeded, then the Ministers must assess that information within 30 days after receiving it.
+
+[Image: Flowchart 1 Research and Development, Contained Site-Limited Intermediate or Contained Export-Only Substances]
+
+[Image: Flowchart 2 Chemicals / Biochemicals other than those in Flowchart 1]
+
+[Image: Flowchart 3 Polymers / Biopolymers other than those in Flowchart 1]
