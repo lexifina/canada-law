@@ -8,7 +8,7 @@ Registration 2018-03-07
 
 United Nations University International Network on Water, Environment and Health – Privileges and Immunities Order
 
-P.C. 2018-198 2018-3-6
+P.C. 2018-198 2018-03-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Foreign Affairs and the Minister of Finance, pursuant to subsections 5(1)a and (2)b and 13(3)c of the Foreign Missions and International Organizations Actd, makes the annexed United Nations University International Network on Water, Environment and Health – Privileges and Immunities Order.
 
