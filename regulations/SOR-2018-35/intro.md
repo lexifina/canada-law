@@ -8,7 +8,7 @@ Registration 2018-03-07
 
 Privileges and Immunities of the Asian Infrastructure Investment Bank Order
 
-P.C. 2018-197 2018-3-6
+P.C. 2018-197 2018-03-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 4 of the Asian Infrastructure Investment Bank Agreement Acta, makes the annexed Privileges and Immunities of the Asian Infrastructure Investment Bank Order.
 
