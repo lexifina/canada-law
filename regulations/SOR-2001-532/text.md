@@ -8,7 +8,7 @@ Registration 2001-12-06
 
 Telecommunications Apparatus Regulations
 
-P.C. 2001-2256 2001-12-6
+P.C. 2001-2256 2001-12-06
 
 [Repealed, SOR/2018-62, s. 1]
 
