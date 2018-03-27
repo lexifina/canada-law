@@ -8,7 +8,7 @@ Registration 2018-03-27
 
 Compensation Regulations
 
-P.C. 2018-338 2018-3-26
+P.C. 2018-338 2018-03-26
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 39.28(1)a of the Canada Deposit Insurance Corporation Actb, makes the annexed Compensation Regulations.
 
