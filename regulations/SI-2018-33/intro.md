@@ -8,7 +8,7 @@ Registration 2018-04-18
 
 Transfer of Duties Order
 
-P.C. 2018-381 2018-3-29
+P.C. 2018-381 2018-03-29
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, transfers from the Department of Health to the Department of Indigenous Services Canada the control and supervision of that portion of the federal public administration in the Department of Health known as the First Nations and Inuit Health Internal Services Unit, effective April 1, 2018.
 
