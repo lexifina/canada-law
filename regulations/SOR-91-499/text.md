@@ -8,7 +8,7 @@ Registration 1991-08-14
 
 Rules Governing the Proceedings, Practice and Procedures of the Canadian International Trade Tribunal
 
-P.C. 1991-1446 1991-8-13
+P.C. 1991-1446 1991-08-13
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 39(1)* of the Canadian International Trade Tribunal Act**, is pleased hereby to approve
 
