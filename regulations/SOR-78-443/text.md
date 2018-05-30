@@ -8,7 +8,7 @@ Registration 1978-05-12
 
 Newfoundland and Labrador Fishery Regulations
 
-P.C. 1978-1557 1978-5-11
+P.C. 1978-1557 1978-05-11
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Fisheries and the Environment, pursuant to section 34 of the Fisheries Act, is pleased hereby to revoke the Newfoundland Fishery Regulations made by Order in Council P.C. 1960-713 of 26th May, 19601, as amended2, and to make the annexed Regulations respecting fishing in the Island and Coastal Waters of the Province of Newfoundland, in substitution therefore.
 
@@ -1775,6 +1775,8 @@ History:
 [Repealed, SOR/86-23, s. 13]
 
 ## SCHEDULE VI / ANNEXE VI
+
+[Image: Berth Licence Newfoundland and Labrador form]
 
 History:
 
