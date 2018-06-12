@@ -8,7 +8,7 @@ Registration 2005-03-22
 
 Canada Production Insurance Regulations
 
-P.C. 2005-382 2005-3-22
+P.C. 2005-382 2005-03-22
 
 Whereas, pursuant to subsection 18(2) of the Farm Income Protection Acta, the Minister of Agriculture and Agri-Food has consulted with the provinces that are parties to the agreements entered into pursuant to subsections 4(1) and 12(5) of that Act concerning the annexed Canada Production Insurance Regulations;
 
