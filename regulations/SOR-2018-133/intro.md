@@ -8,7 +8,7 @@ Registration 2018-06-22
 
 Regulations Excluding Certain Vaping Products Regulated Under the Food and Drugs Act from the Application of the Tobacco and Vaping Products Act
 
-P.C. 2018-849 2018-6-21
+P.C. 2018-849 2018-06-21
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Health, pursuant to subsection 42.2(1)a of the Tobacco and Vaping Products Actb, makes the annexed Regulations Excluding Certain Vaping Products Regulated Under the Food and Drugs Act from the Application of the Tobacco and Vaping Products Act.
 
