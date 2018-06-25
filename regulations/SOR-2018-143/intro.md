@@ -8,7 +8,7 @@ Registration 2018-06-25
 
 Portions of the Public Service General Divestiture Regulations
 
-P.C. 2018-875 2018-6-22
+P.C. 2018-875 2018-06-22
 
 Her Excellency, the Governor General in Council, on the recommendation of the President of the Treasury Board, pursuant to paragraph 42.1(1)(u)a of the Public Service Superannuation Actb, makes the annexed Portions of the Public Service General Divestiture Regulations.
 
