@@ -8,7 +8,7 @@ Registration 2005-05-10
 
 Use of Patented Products for International Humanitarian Purposes Regulations
 
-P.C. 2005-861 2005-5-10
+P.C. 2005-861 2005-05-10
 
 Whereas, pursuant to subsection 21.08(2)a of the Patent Act, the Governor in Council has considered the humanitarian and non-commercial reasons underlying the issuance of authorizations under subsection 21.04(1)a of that Act;
 
