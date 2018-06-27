@@ -8,7 +8,7 @@ Registration 2018-06-12
 
 Scott Islands Protected Marine Area Regulations
 
-P.C. 2018-714 2018-6-11
+P.C. 2018-714 2018-06-11
 
 Whereas, pursuant to subsection 4.1(1)a of the Canada Wildlife Actb, the Governor in Council established the Scott Islands Protected Marine Area by order;
 
