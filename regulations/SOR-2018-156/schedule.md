@@ -18,13 +18,23 @@ Item | Location | Point 1 (NW) | Point 2 (NE) | Point 3 (SE) | Point 4 (SW)
 
 Map 1: Critical Habitat of the Lake Chubsucker Within the Old Ausable Channel
 
+[Image: Map 1 is a map of the portion of Lake Huron’s south-eastern shore that surrounds the Old Ausable Channel. The extent of the Lake Chubsucker’s critical habitat is illustrated and includes the length of the Old Ausable Channel from its mouth, denoted by the point P2, to its end at Grand Bend, denoted by the point P1. The map indicates Lake Chubsucker capture points (1982–2005) as well as Ontario fish distribution sampling sites (1846–2007). A smaller scale map including the area depicted by Map 1 and its surroundings is inset at the top left corner.]
+
 Map 2: Critical Habitat of the Lake Chubsucker in L Lake
+
+[Image: Map 2 is a map of a portion of Lake Huron’s south-eastern shore, inland to L Lake. Three points, namely, P1, P2 and P3, form a triangle on the map within which the extent of the Lake Chubsucker’s critical habitat is illustrated for L Lake. The map indicates Lake Chubsucker capture points (2007) as well as Ontario fish distribution sampling sites (1846–2007). A smaller scale map including the area depicted by Map 2 and its surroundings is inset at the top left corner.]
 
 Map 3: Critical Habitat of the Lake Chubsucker in Rondeau Bay
 
+[Image: Map 3 is a map of the portion Lake Erie’s north shore that surrounds Rondeau Bay and Rondeau Provincial Park. Four points, namely, P1, P2, P3 and P4, form a quadrangle on the map within which the extent of the Lake Chubsucker’s critical habitat is illustrated. The critical habitat is located within Rondeau Provincial Park and is bounded on the east side by Marsh Trail. The map indicates Lake Chubsucker capture points (1955–2005) as well as Ontario fish distribution sampling sites (1846–2007). A smaller scale map including the area depicted by Map 3 and its surroundings is inset at the top left corner.]
+
 Map 4: Critical Habitat of the Lake Chubsucker in Long Point Bay
 
+[Image: Map 4 is a map of the portion of Lake Erie’s north shore that abuts Long Point Bay, Long Point and Turkey Point. The extent of the Lake Chubsucker’s critical habitat is illustrated and includes waters and wetlands that extend along Lake Erie’s shoreline from Turkey Point, along Inner Long Point Bay and out to the tip of Long Point. Four points, namely, P1, P2, P3 and P4, provide markers delimiting the area within which the critical habitat is located. The map indicates Lake Chubsucker capture points (1953–2007; 1955 and 2005) as well as Ontario fish distribution sampling sites (1846–2007). A smaller scale map including the area depicted by Map 4 and its surroundings is inset at the top left corner.]
+
 Map 5: Critical Habitat of the Lake Chubsucker in Lyons Creek
+
+[Image: Map 5 is a map of Lyons Creek. The location of the Lake Chubsucker’s critical habitat is illustrated and extends from the Welland Canal, denoted by the point P2, to Montrose Road, denoted by the point P1. The map indicates Lake Chubsucker capture points (2004, 2008) as well as Ontario fish distribution sampling sites (1846–2008). A smaller scale map including the area depicted by Map 5 and its surroundings is inset at the top left corner.]
 
 TABLE 2
 
