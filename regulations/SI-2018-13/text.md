@@ -8,7 +8,7 @@ Registration 2018-02-07
 
 Order Designating the Honourable Kirsty Duncan to be “the Minister” for the purposes of the Act
 
-P.C. 2018-41 2018-1-29
+P.C. 2018-41 2018-01-29
 
 [Repealed, SI/2018-76]
 
