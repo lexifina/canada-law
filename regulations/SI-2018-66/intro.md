@@ -8,7 +8,7 @@ Registration 2018-08-08
 
 Order designating the Minister of Status of Women, a member of the Queen’s Privy Council for Canada, to co-ordinate policy with respect to the status of women and administer related programs
 
-P.C. 2018-1009 2018-7-18
+P.C. 2018-1009 2018-07-18
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to National Health and Welfare Vote No. 65 of the Schedule to Appropriation Act No. 3, 1976a,
 
