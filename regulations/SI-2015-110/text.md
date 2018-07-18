@@ -8,7 +8,7 @@ Registration 2015-11-18
 
 Order Designating the President of the Queen’s Privy Council for Canada as the responsible minister for the purposes of the Act
 
-P.C. 2015-1257 2015-11-4
+P.C. 2015-1257 2015-11-04
 
 [Repealed, SI/2018-77]
 
