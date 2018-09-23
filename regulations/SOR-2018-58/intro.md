@@ -8,7 +8,7 @@ Registration 2018-03-27
 
 Bank Recapitalization (Bail-in) Issuance Regulations
 
-P.C. 2018-337 2018-3-26
+P.C. 2018-337 2018-03-26
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 485(2)a, section 485.01b and subsection 978(1)c of the Bank Actd, makes the annexed Bank Recapitalization (Bail-in) Issuance Regulations.
 
