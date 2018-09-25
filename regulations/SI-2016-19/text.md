@@ -8,7 +8,7 @@ Registration 2016-05-04
 
 Order Designating the Minister of Public Works and Government Services as the Minister for the purposes of the Act
 
-P.C. 2016-222 2016-4-14
+P.C. 2016-222 2016-04-14
 
 [Repealed, SI/2018-89]
 
