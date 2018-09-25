@@ -8,7 +8,7 @@ Registration 2018-10-17
 
 Order Designating the President of the Queen’s Privy Council for Canada as the Minister for the purposes of section 23 of the Act
 
-P.C. 2018-1202 2018-9-25
+P.C. 2018-1202 2018-09-25
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to subsection 23(1) of the Public Service Employment Acta,
 
