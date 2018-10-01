@@ -8,7 +8,7 @@ Registration 2018-10-01
 
 Order Declaring that the Wastewater Systems Effluent Regulations Do Not Apply in Quebec
 
-P.C. 2018-1208 2018-9-28
+P.C. 2018-1208 2018-09-28
 
 Whereas the Minister of the Environment has caused to be published in the Canada Gazette, Part I, on March 21, 2015, a copy of the proposed Order Declaring that the Wastewater Systems Effluent Regulations Do Not Apply in Quebec, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the proposed Order;
 
