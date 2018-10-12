@@ -8,7 +8,7 @@ Registration 2017-09-22
 
 John C. Munro Hamilton International Airport Zoning Regulations
 
-P.C. 2017-1176 2017-9-22
+P.C. 2017-1176 2017-09-22
 
 Whereas, pursuant to subsection 5.5(1)a of the Aeronautics Actb, a notice of the proposed John C. Munro Hamilton International Airport Zoning Regulations was published in the Hamilton Spectator on March 16 and 23, 2016, the Brantford Expositor on March 16 and 23, 2016, the Brant News on March 17 and 24, 2016 and the Régional on March 16 and 23, 2016, a copy of the proposed Regulations, substantially in the annexed form, was published in two successive issues of the Canada Gazette, Part I, on March 5 and 12, 2016, and a reasonable opportunity was afforded to interested persons to make representations to the Minister of Transport with respect to the proposed Regulations;
 
