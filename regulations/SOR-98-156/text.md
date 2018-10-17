@@ -8,7 +8,7 @@ Registration 1998-03-12
 
 Industrial Hemp Regulations
 
-P.C. 1998-352 1998-3-12
+P.C. 1998-352 1998-03-12
 
 [Repealed, SOR/2018-147, s. 33]
 
