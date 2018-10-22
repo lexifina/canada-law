@@ -8,7 +8,7 @@ Registration 1998-04-29
 
 Canadian Orders, Decorations and Medals Directive, 1998
 
-P.C. 1998-591 1998-4-2
+P.C. 1998-591 1998-04-02
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, hereby makes the annexed Canadian Orders, Decorations and Medals Directive, 1998.
 
