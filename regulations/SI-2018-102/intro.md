@@ -8,7 +8,7 @@ Registration 2018-11-14
 
 Order Declining to make an Emergency Order for the protection of the Killer Whale Northeast Pacific Southern Resident Population
 
-P.C. 2018-1352 2018-11-1
+P.C. 2018-1352 2018-11-01
 
 Whereas the following recovery planning measures have been taken under the Species at Risk Act with respect to the Killer Whale (Orcinus orca) Northeast Pacific southern resident population (SRKW):
 
