@@ -8,7 +8,7 @@ Registration 1999-12-02
 
 Industrial Design Regulations
 
-P.C. 1999-2135 1999-12-2
+P.C. 1999-2135 1999-12-02
 
 [Repealed, SOR/2018-120, s. 54]
 
