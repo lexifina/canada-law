@@ -8,7 +8,7 @@ Registration 2001-11-08
 
 Property Assessment and Taxation (Railway Right-of-Way) Regulations
 
-P.C. 2001-2081 2001-11-8
+P.C. 2001-2081 2001-11-08
 
 Whereas the taxation of property interests within reserves is an important element of self-government;
 
