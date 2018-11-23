@@ -8,7 +8,7 @@ Registration 2014-02-28
 
 Transportation Safety Board Regulations
 
-P.C. 2014-167 2014-2-28
+P.C. 2014-167 2014-02-28
 
 Whereas, pursuant to subsection 34(3) of the Canadian Transportation Accident Investigation and Safety Board Acta, a copy of the proposed Transportation Safety Board Regulations, substantially in the annexed form, was published in the Canada Gazette, Part I, on September 3, 2011 and a reasonable opportunity was afforded to interested persons to make representations to the Canadian Transportation Accident Investigation and Safety Board with respect to the proposed Regulations;
 
@@ -790,7 +790,7 @@ Marginal note: Fees and allowances
 
 ## SCHEDULE (Subsection 13(1), section 14 and subsection 20(3))
 
-Transportation Safety Board of Canada | Bureau de la sécurité des transports du Canada
+Transportation Safety Board of Canada | [Image: Crest] | Bureau de la sécurité des transports du Canada
 
 ### FORM 1
 
@@ -820,7 +820,9 @@ Justice of the Peace in and for
 
 Judicial District or Province
 
-Transportation Safety Board of Canada | Bureau de la sécurité des transports du Canada
+[Image: Canada Trademark]
+
+Transportation Safety Board of Canada | [Image: Crest] | Bureau de la sécurité des transports du Canada
 
 ### FORM 2 Summons Issued under subparagraph 19(9)(a)(i) of the Canadian Transportation Accident Investigation and Safety Board Act
 
@@ -852,7 +854,9 @@ signature
 
 Investigator of the Canadian Transportation Accident Investigation and Safety Board
 
-Transportation Safety Board of Canada | Bureau de la sécurité des transports du Canada
+[Image: Canada Trademark]
+
+Transportation Safety Board of Canada | [Image: Crest] | Bureau de la sécurité des transports du Canada
 
 ### FORM 3 Summons Issued under paragraph 19(9)(b) of the Canadian Transportation Accident Investigation and Safety Board Act
 
@@ -884,7 +888,9 @@ signature
 
 Investigator of the Canadian Transportation Accident Investigation and Safety Board
 
-Transportation Safety Board of Canada | Bureau de la sécurité des transports du Canada
+[Image: Canada Trademark]
+
+Transportation Safety Board of Canada | [Image: Crest] | Bureau de la sécurité des transports du Canada
 
 ### FORM 4 Summons Issued under paragraph 19(9)(c) of the Canadian Transportation Accident Investigation and Safety Board Act
 
@@ -908,7 +914,9 @@ signature
 
 Investigator of the Canadian Transportation Accident Investigation and Safety Board
 
-Transportation Safety Board of Canada | Bureau de la sécurité des transports du Canada
+[Image: Canada Trademark]
+
+Transportation Safety Board of Canada | [Image: Crest] | Bureau de la sécurité des transports du Canada
 
 ### FORM 5 Summons Issued under paragraph 19(9)(d) of the Canadian Transportation Accident Investigation and Safety Board Act
 
@@ -940,7 +948,9 @@ signature
 
 Investigator of the Canadian Transportation Accident Investigation and Safety Board
 
-Transportation Safety Board of Canada | Bureau de la sécurité des transports du Canada
+[Image: Canada Trademark]
+
+Transportation Safety Board of Canada | [Image: Crest] | Bureau de la sécurité des transports du Canada
 
 ### FORM 6 Subpoena Issued under subsection 20(3) of the Transportation Safety Board Regulations
 
@@ -967,6 +977,8 @@ Signed at location on date
 signature
 
 Presiding Officer
+
+[Image: Canada Trademark]
 
 History:
 
