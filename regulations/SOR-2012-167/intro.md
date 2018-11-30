@@ -8,7 +8,7 @@ Registration 2012-08-30
 
 Reduction of Carbon Dioxide Emissions from Coal-fired Generation of Electricity Regulations
 
-P.C. 2012-1060 2012-8-30
+P.C. 2012-1060 2012-08-30
 
 Whereas, pursuant to subsection 332(1)a of the Canadian Environmental Protection Act, 1999b, the Minister of the Environment published in the Canada Gazette, Part I, on August 27, 2011, a copy of the proposed Reduction of Carbon Dioxide Emissions from Coal-fired Generation of Electricity Regulations, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the proposed Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
