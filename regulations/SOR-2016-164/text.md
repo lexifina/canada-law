@@ -8,7 +8,7 @@ Registration 2016-06-22
 
 Asbestos Products Regulations
 
-P.C. 2016-591 2016-6-21
+P.C. 2016-591 2016-06-21
 
 [Repealed, SOR/2018-197, s. 1]
 
