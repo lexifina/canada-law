@@ -8,7 +8,7 @@ Registration 2018-10-01
 
 Prohibition of Asbestos and Products Containing Asbestos Regulations
 
-P.C. 2018-1210 2018-9-28
+P.C. 2018-1210 2018-09-28
 
 Whereas, pursuant to subsection 332(1)a of the Canadian Environmental Protection Act, 1999b, the Minister of the Environment published in the Canada Gazette, Part I, on January 6, 2018, a copy of the proposed Prohibition of Asbestos and Products Containing Asbestos Regulations, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the proposed Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
