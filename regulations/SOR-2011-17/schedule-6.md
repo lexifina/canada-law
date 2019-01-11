@@ -38,9 +38,13 @@
 
 - 3 The modified specimen holder consists of the holder described in subsection 1(4) with the addition of 38-gauge (B & S) spring steel wire securely attached across its width at 1.27 cm (½ inch) intervals. This arrangement allows the calibrated flame to impinge at a point midway between the two lowest wires.
 
+[Image: Photograph of flammability tester.]
+
 FIGURE 1 — FLAMMABILITY TESTER / FIGURE 1 — APPAREIL D’ESSAI D’INFLAMMABILITÉ
 
 (Photograph courtesy of United States Testing Company, Inc., Hoboken, N.J., U.S.A.) / (Photo : United States Testing Company, Inc., Hoboken (N.J.), États-Unis d’Amérique)
+
+[Image: Photograph of brushing device.]
 
 FIGURE 2 — BRUSHING DEVICE / FIGURE 2 — APPAREIL DE BROSSAGE
 

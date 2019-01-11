@@ -20,6 +20,8 @@
 
   - (4) Repeat steps (1) to (3) for every eye or nose.
 
+  - [Image: Illustration depicting specifications and measurements for a three-pronged claw hook. The claw hook consists of three prongs attached around a disk, which are curved inward at the bottom to hook onto the eyes or a nose of a toy. The contraption simulates the grasping effect of a human hand’s thumb, index and middle finger coming together, with the inward-oriented prongs being the nails.]
+
   - FIGURE 1 — THREE-PRONGED CLAW HOOK
 
   - (Dimensions are in inches: 1 inch = 25.4 mm)
