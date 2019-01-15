@@ -8,7 +8,7 @@ Registration 2013-10-23
 
 Transfer of Duties Order
 
-P.C. 2013-1052 2013-10-4
+P.C. 2013-1052 2013-10-04
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, transfers to the Minister of Health
 
