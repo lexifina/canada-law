@@ -8,7 +8,7 @@ Registration 2019-01-31
 
 Mexico Steel Goods Remission Order
 
-P.C. 2019-76 2019-1-31
+P.C. 2019-76 2019-01-31
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 115a of the Customs Tariffb, makes the annexed Mexico Steel Goods Remission Order.
 
