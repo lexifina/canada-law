@@ -8,7 +8,7 @@ Registration 2007-02-22
 
 Regulations Implementing the United Nations Resolutions on Iran
 
-P.C. 2007-235 2007-2-22
+P.C. 2007-235 2007-02-22
 
 Whereas the Security Council of the United Nations, acting under Article 41 of the Charter of the United Nations, adopted Resolution 1737 (2006) on December 23, 2006;
 
