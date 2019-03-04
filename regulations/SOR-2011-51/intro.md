@@ -8,7 +8,7 @@ Registration 2011-02-27
 
 Regulations Implementing the United Nations Resolutions and Imposing Special Economic Measures on Libya
 
-P.C. 2011-253 2011-2-27
+P.C. 2011-253 2011-02-27
 
 Whereas the Security Council of the United Nations, acting under Article 41 of the Charter of the United Nations, adopted Resolution 1970 (2011) on February 26, 2011;
 
