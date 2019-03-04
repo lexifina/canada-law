@@ -8,7 +8,7 @@ Registration 2000-06-26
 
 Tobacco Reporting Regulations
 
-P.C. 2000-1040 2000-6-21
+P.C. 2000-1040 2000-06-21
 
 Whereas, pursuant to section 42.1 of the Tobacco Acta, the Minister of Health laid a copy of the proposed Tobacco Reporting Regulations, substantially in the annexed form, before the House of Commons on May 12, 2000 and the House of Commons concurred on June 8, 2000 in a report from the Standing Committee on Health approving the proposed Regulations;
 
