@@ -8,7 +8,7 @@ Registration 2010-05-31
 
 New Harmonized Value-added Tax System Regulations
 
-P.C. 2010-701 2010-5-31
+P.C. 2010-701 2010-05-31
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 277a and 277.1b of the Excise Tax Actc, hereby makes the annexed New Harmonized Value-added Tax System Regulations.
 
