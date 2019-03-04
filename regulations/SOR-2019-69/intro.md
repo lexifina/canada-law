@@ -8,7 +8,7 @@ Registration 2019-03-04
 
 Order Extending the Application of the Freezing Assets of Corrupt Foreign Officials (Ukraine) Regulations
 
-P.C. 2019-158 2019-2-28
+P.C. 2019-158 2019-02-28
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Foreign Affairs, pursuant to section 6 of the Freezing Assets of Corrupt Foreign Officials Acta, extends the application of the Freezing Assets of Corrupt Foreign Officials (Ukraine) Regulationsb for a period of five years beginning on March 6, 2019.
 
