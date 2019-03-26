@@ -8,7 +8,7 @@ Registration 2011-03-03
 
 Credit for Provincial Relief (HST) Regulations
 
-P.C. 2011-264 2011-3-3
+P.C. 2011-264 2011-03-03
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 277a and 277.1b of the Excise Tax Actc, hereby makes the annexed Credit for Provincial Relief (HST) Regulations.
 
