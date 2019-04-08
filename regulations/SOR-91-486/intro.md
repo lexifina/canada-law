@@ -8,7 +8,7 @@ Registration 1991-08-14
 
 Contaminated Fuel Regulations
 
-P.C. 1991-1433 1991-8-13
+P.C. 1991-1433 1991-08-13
 
 Whereas, pursuant to subsection 48(1) of the Canadian Environmental Protection Act*, the Minister of the Environment published in the Canada Gazette Part I on March 16, 1991, a copy of the proposed Regulations respecting the import and export of contaminated fuel and amending the List of Toxic Substances in Schedule I to the Canadian Environmental Protection Act, substantially in the form annexed hereto;
 
