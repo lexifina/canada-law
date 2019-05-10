@@ -8,7 +8,7 @@ Registration 2019-05-10
 
 Black Lake First Nation Water Power Regulations
 
-P.C. 2019-480 2019-5-9
+P.C. 2019-480 2019-05-09
 
 Whereas the Black Lake First Nation has requested by resolution of its council that the Minister of Indian Affairs and Northern Development recommend to the Governor in Council the making of the annexed Regulations and, in accordance with paragraph 5(1)(a) of the First Nations Commercial and Industrial Development Acta, the Minister has received that resolution;
 
