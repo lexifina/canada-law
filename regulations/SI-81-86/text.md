@@ -8,7 +8,7 @@ Registration 1981-06-24
 
 Canadian Passport Order
 
-P.C. 1981-1472 1981-6-4
+P.C. 1981-1472 1981-06-04
 
 His Excellency the Governor General in Council, on the recommendation of the Secretary of State for External Affairs, is pleased hereby to revoke the Canadian Passport Regulations, C.R.C., c. 641, and to make the annexed Order respecting Canadian passports in substitution therefor.
 
