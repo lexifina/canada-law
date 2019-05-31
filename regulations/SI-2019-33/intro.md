@@ -8,7 +8,7 @@ Registration 2019-06-12
 
 Order Designating Certain Members of the Queen’s Privy Council for Canada to be Minister for the Purposes of this Act and Certain Sections of that Act in Certain Circumstances: (1) the Minister of Public Safety and Emergency Preparedness; (2) the Minister of Transport; and (3) the Minister of Foreign Affairs
 
-P.C. 2019-619 2019-5-31
+P.C. 2019-619 2019-05-31
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister,
 
