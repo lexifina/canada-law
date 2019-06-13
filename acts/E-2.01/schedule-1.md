@@ -34,11 +34,19 @@ Chief Electoral Officer
 
 ## FORM 2 (Section 62)
 
+[Image: Notice of Election form]
+
 ## FORM 3 (Subsections 116(1) and 138(1)) Form of Ballot Paper Front
+
+[Image: Front view of form of ballot paper with sample names and white circles next to each name all on a black background]
 
 ## FORM 3 – Concluded Form of Ballot Paper Back
 
+[Image: Back view of form of ballot paper]
+
 ## FORM 4 (Section 186) Form of Special Ballot Paper
+
+[Image: Form of special ballot paper]
 
 History:
 
