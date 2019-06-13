@@ -8,6 +8,6 @@ Registration 1982-04-30
 
 Order Respecting the Privileges in Canada of the European Space Agency
 
-P.C. 1982-1300 1982-4-29
+P.C. 1982-1300 1982-04-29
 
 [Repealed, SOR/2019-181, s. 3]
