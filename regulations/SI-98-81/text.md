@@ -128,9 +128,9 @@ History:
 
 - Class | Accuracy | International Units | Canadian Units | Minimum | Maximum
 
-- Special | e | e | 50 000 | – – –
+- [Image: Oval outline with the text I inside] | Special | e | e | 50 000 | – – –
 
-- High | 0.001 g (0.005 carat) | 0.00005 ounce (troy ounce) | 100 | 100 000
+- [Image: Oval outline with the text II inside] | High | 0.001 g (0.005 carat) | 0.00005 ounce (troy ounce) | 100 | 100 000
 
 - ≤ e ≤ | ≤ e ≤
 
@@ -138,7 +138,7 @@ History:
 
 - e ≥ 0.1 g (0.5 carat) | e ≥ 0.005 ounce (troy ounce) | 5 000 | 100 000
 
-- Medium | 0.1 g ≤ e ≤ 2 g | 0.0002 pound (0.005 ounce) | 100 | 10 000
+- [Image: Oval outline with the text III inside] | Medium | 0.1 g ≤ e ≤ 2 g | 0.0002 pound (0.005 ounce) | 100 | 10 000
 
 - ≤ e ≤
 
@@ -146,13 +146,13 @@ History:
 
 - e ≥ 5 g | e ≥ 0.01 pound (0.2 ounce) | 500 | 10 000
 
-- Medium (high capacity devices) | e ≥ 2 kg | e ≥ 5 pounds | 2 000 | – – –
+- [Image: Oval outline with the text IIIHD inside] | Medium (high capacity devices) | e ≥ 2 kg | e ≥ 5 pounds | 2 000 | – – –
 
-- Ordinary | e ≥ 5 g | e ≥ 0.01 pound (0.2 ounce) | 100 | 1 200
+- [Image: Oval outline with the text IIII inside] | Ordinary | e ≥ 5 g | e ≥ 0.01 pound (0.2 ounce) | 100 | 1 200
 
-- (2) On-board weighing systems are limited to Classes , and .
+- (2) On-board weighing systems are limited to Classes [Image: Oval outline with the text III inside], [Image: Oval outline with the text IIIHD inside] and [Image: Oval outline with the text IIII inside].
 
-- (3) The verification scale interval of Class on-board weighing systems shall not be less than 5 g.
+- (3) The verification scale interval of Class [Image: Oval outline with the text III inside] on-board weighing systems shall not be less than 5 g.
 
 History:
 
@@ -162,11 +162,11 @@ History:
 
 ### Verification Scale Interval
 
-5 The verification scale interval for Class and weighing devices that are not equipped with auxiliary indicating elements, for Class , and weighing devices, for multiple range devices and for multi-interval devices is equal to the actual scale interval.
+5 The verification scale interval for Class [Image: Oval outline with the text I inside] and [Image: Oval outline with the text II inside] weighing devices that are not equipped with auxiliary indicating elements, for Class [Image: Oval outline with the text III inside], [Image: Oval outline with the text IIIHD inside] and [Image: Oval outline with the text IIII inside] weighing devices, for multiple range devices and for multi-interval devices is equal to the actual scale interval.
 
 6 For multi-interval devices, the verification scale interval of a particular partial weighing range must be smaller than the verification scale interval of the immediately superior partial weighing range, and each range must comply with the requirements set out in section 3 for the class into which the device falls.
 
-7 The verification scale interval for Class and weighing devices that are equipped with auxiliary indicating elements corresponds to the value of the scale interval preceding the actual scale interval of the auxiliary indicating element, and is larger than the actual scale interval.
+7 The verification scale interval for Class [Image: Oval outline with the text I inside] and [Image: Oval outline with the text II inside] weighing devices that are equipped with auxiliary indicating elements corresponds to the value of the scale interval preceding the actual scale interval of the auxiliary indicating element, and is larger than the actual scale interval.
 
 ## Performance - General
 
@@ -176,13 +176,13 @@ History:
 
 - (2) In the table to this section, m means the weight of the load placed on the weighing device, and is expressed in the number of verification scale intervals.
 
-- (3) The in-service limits of error that apply to a Class weighing device are ±1 e where the load is not less than zero and not more than 500 verification scale intervals, and where the load exceeds 500 verification scale intervals, calculated by adding ±1 e for each additional 800 verification scale intervals or less, to a maximum of ±22 e.
+- (3) The in-service limits of error that apply to a Class [Image: Oval outline with the text IIIHD inside] weighing device are ±1 e where the load is not less than zero and not more than 500 verification scale intervals, and where the load exceeds 500 verification scale intervals, calculated by adding ±1 e for each additional 800 verification scale intervals or less, to a maximum of ±22 e.
 
 - TABLE
 
 - Column I | Column II
 
-- Limits of error | Class | Class | Class | Class
+- Limits of error | Class [Image: Oval outline with the text I inside] | Class [Image: Oval outline with the text II inside] | Class [Image: Oval outline with the text III inside] | Class [Image: Oval outline with the text IIII inside]
 
 - ± 1 e | 0 ≤m≤ 50 000 | 0 ≤m≤ 5 000 | 0 ≤m≤ 500 | 0 ≤m≤ 50
 
@@ -232,11 +232,11 @@ History:
 
 - (b) in the case of a weigh-beam or beam-over-pan scale that has a supplementary indicating element that has graduations without specific values, the position of the indicator to change
 
-  - (i) in the case of a Class or device, by at least 1 mm (0.04 in.),
+  - (i) in the case of a Class [Image: Oval outline with the text I inside] or [Image: Oval outline with the text II inside] device, by at least 1 mm (0.04 in.),
 
-  - (ii) in the case of a Class or device with a maximum capacity not exceeding 30 kg (70 lb.), by at least 2 mm (0.08 in.), and
+  - (ii) in the case of a Class [Image: Oval outline with the text III inside] or [Image: Oval outline with the text IIII inside] device with a maximum capacity not exceeding 30 kg (70 lb.), by at least 2 mm (0.08 in.), and
 
-  - (iii) in the case of a Class or device with a maximum capacity greater than 30 kg (70 lb.), or a Class device, by at least 5 mm (0.2 in.).
+  - (iii) in the case of a Class [Image: Oval outline with the text III inside] or [Image: Oval outline with the text IIII inside] device with a maximum capacity greater than 30 kg (70 lb.), or a Class [Image: Oval outline with the text IIIHD inside] device, by at least 5 mm (0.2 in.).
 
 History:
 
@@ -316,9 +316,9 @@ History:
 
 23 The weight indication at or near zero shall not vary by more than
 
-- (a) in the case of Class weighing devices, one verification scale interval for each change in temperature of 1°C;
+- (a) in the case of Class [Image: Oval outline with the text I inside] weighing devices, one verification scale interval for each change in temperature of 1°C;
 
-- (b) in the case of Class weighing devices, three verification scale intervals for each change in temperature of 5°C; and
+- (b) in the case of Class [Image: Oval outline with the text IIIHD inside] weighing devices, three verification scale intervals for each change in temperature of 5°C; and
 
 - (c) in the case of all other classes of weighing device, one verification scale interval for each change in temperature of 5°C.
 
@@ -332,11 +332,11 @@ History:
 
 - (2) The minimum marked temperature range on a weighing device shall be
 
-  - (a) in the case of Class devices, 5°C;
+  - (a) in the case of Class [Image: Oval outline with the text I inside] devices, 5°C;
 
-  - (b) in the case of Class devices, 15°C; and
+  - (b) in the case of Class [Image: Oval outline with the text II inside] devices, 15°C; and
 
-  - (c) in the case of Class , and devices, 30°C.
+  - (c) in the case of Class [Image: Oval outline with the text III inside], [Image: Oval outline with the text IIIHD inside] and [Image: Oval outline with the text IIII inside] devices, 30°C.
 
 ### Barometric Pressure
 
@@ -524,7 +524,7 @@ History:
 
 - Approval number | – – – | yes | yes | yes | yes
 
-- Accuracy class | , , , or | yes | yes | yes | – – –
+- Accuracy class | [Image: Oval outline with the text I inside] , [Image: Oval outline with the text II inside] , [Image: Oval outline with the text III inside] , [Image: Oval outline with the text IIIHD inside] or [Image: Oval outline with the text IIII inside] | yes | yes | yes | – – –
 
 - Maximum capacity | Max | yes | yes | yes | – – –
 
@@ -674,31 +674,31 @@ History:
 
 - 1 | Weighing precious metals and commodities of comparable value
 
-- (a) at the retail level | – – – | – – – | 10 mg
+- (a) at the retail level | [Image: Oval outline with the text II inside] | – – – | – – – | 10 mg
 
-- (b) at the wholesale or industrial level | e ≤ 10 mg | – – – | – – –
+- (b) at the wholesale or industrial level | [Image: Oval outline with the text II inside] | e ≤ 10 mg | – – – | – – –
 
 - e ≥ 20 mg | 2 000 | – – –
 
-- 2 | Weighing diamonds or other gemstones | – – – | – – – | 1 mg or 0.005 carat
+- 2 | Weighing diamonds or other gemstones | [Image: Oval outline with the text II inside] | – – – | – – – | 1 mg or 0.005 carat
 
-- 3 | Weighing to determine postal, transportation or shipping charges, except when determined by means of a weighing device with a maximum capacity of 4 000 kg (10 000 pounds) or more | e ≤ 50 g (2 ounces) | 10 | – – –
+- 3 | Weighing to determine postal, transportation or shipping charges, except when determined by means of a weighing device with a maximum capacity of 4 000 kg (10 000 pounds) or more | [Image: Oval outline with the text III inside] | e ≤ 50 g (2 ounces) | 10 | – – –
 
 - e > 50 g (2 ounces) | 20 | – – –
 
-- 4 | Weighing gravel, land fill and other raw material for road construction | e | 50 | – – –
+- 4 | Weighing gravel, land fill and other raw material for road construction | [Image: Oval outline with the text IIII inside] | e | 50 | – – –
 
-- 5 | Weighing waste material other than scrap metal | e | 10 | – – –
+- 5 | Weighing waste material other than scrap metal | [Image: Oval outline with the text IIII inside] | e | 10 | – – –
 
-- 6 | Weighing scrap metal (ferrous) | e | 20 | – – –
+- 6 | Weighing scrap metal (ferrous) | [Image: Oval outline with the text IIIHD inside] | e | 20 | – – –
 
-- 7 | Weighing scrap metal (non-ferrous) | e | 100 | – – –
+- 7 | Weighing scrap metal (non-ferrous) | [Image: Oval outline with the text IIIHD inside] | e | 100 | – – –
 
-- 8 | Weighing grain at a primary, transfer or terminal elevator, or alcohol, by means of a weighing device with a maximum capacity of 4 000 kg (10 000 pounds) ormore | e | 200 | – – –
+- 8 | Weighing grain at a primary, transfer or terminal elevator, or alcohol, by means of a weighing device with a maximum capacity of 4 000 kg (10 000 pounds) ormore | [Image: Oval outline with the text IIIHD inside] | e | 200 | – – –
 
-- 9 | Weighing bulk commodities, other than the commodities referred to in items 1 to 8, by means of a weighing device with a maximum capacity of 4 000 kg (10 000 pounds) or more | e | 100 | – – –
+- 9 | Weighing bulk commodities, other than the commodities referred to in items 1 to 8, by means of a weighing device with a maximum capacity of 4 000 kg (10 000 pounds) or more | [Image: Oval outline with the text IIIHD inside] | e | 100 | – – –
 
-- 10 | Any other application | 0.1 g ≤ e ≤ 2 g | 20 | – – –
+- 10 | Any other application | [Image: Oval outline with the text III inside] | 0.1 g ≤ e ≤ 2 g | 20 | – – –
 
 - e = 5 g | 20 | – – –
 
