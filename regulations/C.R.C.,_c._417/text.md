@@ -850,6 +850,8 @@ Item | Number of Units in the Lot | Minimum Number of Units in the Sample
 
 For the purposes of paragraph 39(4)(a), the formula for adjusting the sample mean to determine the weighted average quantity of the units in the sample is as follows
 
+[Image: Formula for adjusting the sample mean to determine the weighted average quantity of the units in the sample]
+
 where
 
 - Xa
@@ -878,6 +880,8 @@ where
 
   - is the standard deviation of the sample, calculated as follows
 
+  - [Image: Formula for the standard deviation of the sample]
+
     - ∑(x-x)2
 
     - is the sum of the squared differences between the sample mean and the net quantity of each unit in the sample.
@@ -890,7 +894,7 @@ Column I | Column II | Column III
 
 Sample Size | t* | (t ÷ √n)*
 
-2 | 63.657 | 45.01 | Linear Interpolation of Values Where a sample size is selected that is not listed in Column I of this table and lies between 32 and 125, the value of t will be determined by linear interpolation as follows: where a is the value of t for the closest sample size below the selected sample size b is the value of t for the closest sample size above the selected sample size c is the result of 120 divided by the closest sample size below the selected sample size d is the result of 120 divided by the closest sample size above the selected sample size e is the result of 120 divided by the selected sample size
+2 | 63.657 | 45.01 | Linear Interpolation of Values Where a sample size is selected that is not listed in Column I of this table and lies between 32 and 125, the value of t will be determined by linear interpolation as follows: [Image: Formula for the value of t determined by linear interpolation where the sample size is not given in Column I of the Table For Values of t and (t/the square root of n) “in PART III and lies between 32 and 125”] where a is the value of t for the closest sample size below the selected sample size b is the value of t for the closest sample size above the selected sample size c is the result of 120 divided by the closest sample size below the selected sample size d is the result of 120 divided by the closest sample size above the selected sample size e is the result of 120 divided by the selected sample size
 
 3 | 9.925 | 5.73
 
