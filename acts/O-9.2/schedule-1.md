@@ -142,8 +142,16 @@
 
 - 36
 
+- [Image: Olympic games mark consisting of five interlocking rings]
+
 - 37
+
+- [Image: Paralympic games mark]
 
 - 38
 
+- [Image: Canadian Olympic Committee mark]
+
 - 39
+
+- [Image: Canadian Paralympic Committee mark]
