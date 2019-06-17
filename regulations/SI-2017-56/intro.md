@@ -8,7 +8,7 @@ Registration 2017-10-18
 
 Order Repealing Order in Council P.C. 1996-324 and Designating the Minister of Industry as the Minister for the purposes of certain sections of the Act
 
-P.C. 2017-1201 2017-9-28
+P.C. 2017-1201 2017-09-28
 
 His Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to subsection 11.11(2)a of the Trade-marks Actb,
 
