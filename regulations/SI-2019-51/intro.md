@@ -8,7 +8,7 @@ Registration 2019-07-10
 
 Remission Order of Federal Administrative Fees Paid or Payable by the Yukon and the Northwest Territories
 
-P.C. 2019-956 2019-6-22
+P.C. 2019-956 2019-06-22
 
 Her Excellency the Governor General in Council, considering that it is in the public interest to do so, on the recommendation of the Minister of Finance and the Treasury Board, pursuant to subsection 23(2.1)a of the Financial Administration Actb, remits the following amounts:
 
