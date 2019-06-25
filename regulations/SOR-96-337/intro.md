@@ -8,7 +8,7 @@ Registration 1996-07-03
 
 Railway Third Party Liability Insurance Coverage Regulations
 
-P.C. 1996-1063 1996-7-3
+P.C. 1996-1063 1996-07-03
 
 Order No. 1996-R-275
 
