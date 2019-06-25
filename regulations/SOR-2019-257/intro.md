@@ -8,7 +8,7 @@ Registration 2019-06-25
 
 Payment Clearing and Settlement Regulations
 
-P.C. 2019-925 2019-6-22
+P.C. 2019-925 2019-06-22
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 24a of the Payment Clearing and Settlement Actb, makes the annexed Payment Clearing and Settlement Regulations.
 
