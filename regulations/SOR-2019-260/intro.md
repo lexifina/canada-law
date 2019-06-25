@@ -8,7 +8,7 @@ Registration 2019-06-25
 
 Regulations Prescribing Physical Injuries
 
-P.C. 2019-930 2019-6-22
+P.C. 2019-930 2019-06-22
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Public Safety and Emergency Preparedness, pursuant to subsection 45.79(3)a of the Royal Canadian Mounted Police Actb, makes the annexed Regulations Prescribing Physical Injuries.
 
