@@ -8,6 +8,6 @@ Registration 2008-09-05
 
 Environmental Response Arrangements Regulations
 
-P.C. 2008-1661 2008-9-5
+P.C. 2008-1661 2008-09-05
 
 [Repealed, SOR/2019-252, s. 26]
