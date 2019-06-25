@@ -8,7 +8,7 @@ Registration 2014-09-26
 
 Regulations Implementing the United Nations Resolutions on Yemen
 
-P.C. 2014-975 2014-9-25
+P.C. 2014-975 2014-09-25
 
 Whereas the Security Council of the United Nations, acting under Article 41 of the Charter of the United Nations, adopted Resolution 2140 (2014) on February 26, 2014;
 
