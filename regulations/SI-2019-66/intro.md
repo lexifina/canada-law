@@ -8,7 +8,7 @@ Registration 2019-07-24
 
 List of Wildlife Species at Risk (Decisions Not to Add Certain Species) Order
 
-P.C. 2019-1057 2019-7-9
+P.C. 2019-1057 2019-07-09
 
 Whereas the Minister of the Environment has formed the opinion that there is an imminent threat to the survival of the Steelhead Trout (Oncorhynchus mykiss) Chilcotin River population and the Steelhead Trout (Oncorhynchus mykiss) Thompson River population;
 
