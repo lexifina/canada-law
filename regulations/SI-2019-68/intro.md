@@ -8,7 +8,7 @@ Registration 2019-07-24
 
 Order Designating the Prime Minister as the Minister responsible for that Act
 
-P.C. 2019-1089 2019-7-12
+P.C. 2019-1089 2019-07-12
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 55(a) of the National Security and Intelligence Review Agency Acta, designates the Prime Minister as the Minister responsible for that Act.
 
