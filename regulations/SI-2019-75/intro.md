@@ -8,7 +8,7 @@ Registration 2019-08-07
 
 Transfer of Duties Order
 
-P.C. 2019-1109 2019-7-21
+P.C. 2019-1109 2019-07-21
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, pursuant to paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, effective July 22, 2019,
 
