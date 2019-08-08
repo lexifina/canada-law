@@ -8,7 +8,7 @@ Registration 2019-08-08
 
 CPTPP Remission Order
 
-P.C. 2019-1138 2019-8-7
+P.C. 2019-1138 2019-08-07
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 115a of the Customs Tariffb, makes the annexed CPTPP Remission Order.
 
