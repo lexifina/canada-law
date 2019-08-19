@@ -8,7 +8,7 @@ Registration 2019-08-19
 
 Order Amending the Sechelt Indian Band Constitution
 
-P.C. 2019-1225 2019-8-17
+P.C. 2019-1225 2019-08-17
 
 Whereas subsection 10(1) of the Sechelt Indian Band Self-Government Act (“Act”) provides that the constitution of the Sechelt Indian Band (“Band”) shall be in writing;
 
