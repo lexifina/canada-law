@@ -8,7 +8,7 @@ Registration 2019-02-25
 
 Environmental Emergency Regulations, 2019
 
-P.C. 2019-96 2019-2-23
+P.C. 2019-96 2019-02-23
 
 Whereas, pursuant to subsection 332(1)a of the Canadian Environmental Protection Act, 1999b, the Minister of the Environment published in the Canada Gazette, Part I, on October 8, 2016, a copy of the proposed Environmental Emergency Regulations, 2016, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the proposed Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
