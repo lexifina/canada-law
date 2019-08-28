@@ -8,7 +8,7 @@ Registration 2019-08-08
 
 Transitional Regulations for the Purpose of the National Energy Board Cost Recovery Regulations
 
-P.C. 2019-1180 2019-8-7
+P.C. 2019-1180 2019-08-07
 
 Whereas the Governor in Council considers it necessary, as of the day on which the Canadian Energy Regulator Acta comes into force, to provide for the calculation of cost recovery charges under the National Energy Board Cost Recovery Regulationsb by the Canadian Energy Regulator established by section 10 of that Act as if it were the National Energy Board established by section 3c of the National Energy Board Actd.
 
