@@ -8,7 +8,7 @@ Registration 2019-07-30
 
 CIFTA Rules of Origin Regulations
 
-P.C. 2019-1115 2019-7-26
+P.C. 2019-1115 2019-07-26
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 16(2)a of the Customs Tariffb, makes the annexed CIFTA Rules of Origin Regulations.
 
