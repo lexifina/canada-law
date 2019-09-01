@@ -8,7 +8,7 @@ Registration 2019-06-17
 
 Brokering Permit Regulations
 
-P.C. 2019-797 2019-6-16
+P.C. 2019-797 2019-06-16
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Foreign Affairs, pursuant to paragraph 12(a)a of the Export and Import Permits Actb, makes the annexed Brokering Permits Regulations.
 
