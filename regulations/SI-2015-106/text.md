@@ -8,6 +8,6 @@ Registration 2015-11-18
 
 Order Designating the Minister of Canadian Heritage as the Minister for the purposes of the Act
 
-P.C. 2015-1252 2015-11-4
+P.C. 2015-1252 2015-11-04
 
 [Repealed, SI/2019-116]
