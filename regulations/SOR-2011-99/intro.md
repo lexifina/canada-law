@@ -8,7 +8,7 @@ Registration 2011-03-25
 
 Registered Products Regulations
 
-P.C. 2011-509 2011-3-25
+P.C. 2011-509 2011-03-25
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 448.3a, 459.4b, 566.1c, 576.2d and 978e of the Bank Actf, sections 385.131g, 385.28h and 463i of the Cooperative Credit Associations Actj and sections 434.1k, 444.3l and 531m of the Trust and Loan Companies Actn, hereby makes the annexed Registered Products Regulations.
 
