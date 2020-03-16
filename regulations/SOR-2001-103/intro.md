@@ -8,7 +8,7 @@ Registration 2001-03-15
 
 Cost of Borrowing (Foreign Insurance Companies) Regulations
 
-P.C. 2001-369 2001-3-15
+P.C. 2001-369 2001-03-15
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 598 to 606a and 703b of the Insurance Companies Actc, hereby makes the annexed Cost of Borrowing (Foreign Insurance Companies) Regulations.
 
