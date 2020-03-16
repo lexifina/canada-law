@@ -8,7 +8,7 @@ Registration 2003-01-30
 
 Canadian Energy Regulator Processing Plant Regulations
 
-P.C. 2003-70 2003-1-30
+P.C. 2003-70 2003-01-30
 
 The National Energy Board, pursuant to subsection 48(2) of the National Energy Board Act, hereby makes the annexed National Energy Board Processing Plant Regulations.
 
