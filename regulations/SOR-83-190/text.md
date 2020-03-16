@@ -8,7 +8,7 @@ Registration 1983-02-25
 
 Regulations Respecting the Uniform System of Accounts of Gas Pipeline Companies
 
-P.C. 1983-527 1983-2-24
+P.C. 1983-527 1983-02-24
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Energy, Mines and Resources, pursuant to subsection 88(1) of the National Energy Board Act, is pleased hereby to approve the revocation of the Gas Pipeline Uniform Accounting Regulations, C.R.C., c. 1053, and to approve the annexed Regulations respecting the uniform system of accounts of gas pipeline companies made by the National Energy Board.
 
