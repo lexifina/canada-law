@@ -8,7 +8,7 @@ Registration 2009-06-04
 
 Chromium Electroplating, Chromium Anodizing and Reverse Etching Regulations
 
-P.C. 2009-863 2009-6-4
+P.C. 2009-863 2009-06-04
 
 Whereas, pursuant to subsection 332(1)a of the Canadian Environmental Protection Act, 1999b, the Minister of the Environment published in the Canada Gazette, Part I, on November 6, 2004, a copy of the proposed Chromium Electroplating, Chromium Anodizing and Reverse Etching Regulations, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the proposed Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
