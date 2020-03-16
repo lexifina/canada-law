@@ -8,7 +8,7 @@ Registration 2016-06-13
 
 Canadian Energy Regulator Pipeline Damage Prevention Regulations – Obligations of Pipeline Companies
 
-P.C. 2016-473 2016-6-10
+P.C. 2016-473 2016-06-10
 
 The National Energy Board, pursuant to subsections 48(2)a and 112(5)b of the National Energy Board Actc, makes the annexed National Energy Board Pipeline Damage Prevention Regulations – Obligations of Pipeline Companies.
 
