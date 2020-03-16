@@ -8,7 +8,7 @@ Registration 2012-03-02
 
 Negative Option Billing Regulations
 
-P.C. 2012-216 2012-3-1
+P.C. 2012-216 2012-03-01
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 458.3a, 459.4b, 575.1c and 576.2d of the Bank Acte, sections 385.252f and 385.28g of the Cooperative Credit Associations Acth, sections 488.1i, 489.2j, 606.1k and 607.1l of the Insurance Companies Actm and 443.2n and 444.3o of the Trust and Loan Companies Actp, hereby makes the annexed Negative Option Billing Regulations.
 
