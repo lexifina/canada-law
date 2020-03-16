@@ -1,4 +1,4 @@
-Principal-protected Notes Regulations
+Principal Protected Notes Regulations
 
 SOR/2008-180
 
@@ -6,9 +6,9 @@ BANK ACTCOOPERATIVE CREDIT ASSOCIATIONS ACTTRUST AND LOAN COMPANIES ACT
 
 Registration 2008-05-29
 
-Principal-protected Notes Regulations
+Principal Protected Notes Regulations
 
-P.C. 2008-979 2008-5-29
+P.C. 2008-979 2008-05-29
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 459.4a and 576.2b of the Bank Actc, section 385.28d of the Cooperative Credit Associations Acte and section 444.3f of the Trust and Loan Companies Actg, hereby makes the annexed Principal Protected Notes Regulations.
 
