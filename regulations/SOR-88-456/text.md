@@ -8,7 +8,7 @@ Registration 1988-08-25
 
 Regulations Respecting Hazardous Materials Information Review
 
-P.C. 1988-1723 1988-8-25
+P.C. 1988-1723 1988-08-25
 
 Whereas the Minister of Consumer and Corporate Affairs has consulted with the government of each province and such organizations representative of workers, organizations representative of employers and organizations representative of suppliers as the Minister deemed appropriate;
 
