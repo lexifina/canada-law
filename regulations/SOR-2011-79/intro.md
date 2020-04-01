@@ -8,7 +8,7 @@ Registration 2011-03-25
 
 Fees in Respect of Dealer’s Licences Regulations
 
-P.C. 2011-441 2011-3-25
+P.C. 2011-441 2011-03-25
 
 Whereas the requirements of section 4 of the User Fees Acta have been complied with in respect of the fees fixed in the annexed Regulations;
 
