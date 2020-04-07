@@ -8,7 +8,7 @@ Registration 2005-08-31
 
 Administrative Monetary Penalties (OSFI) Regulations
 
-P.C. 2005-1511 2005-8-31
+P.C. 2005-1511 2005-08-31
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsections 23.1(4)a and 25(1)b and section 38c of the Office of the Superintendent of Financial Institutions Actd, hereby makes the annexed Administrative Monetary Penalties (OSFI) Regulations.
 
