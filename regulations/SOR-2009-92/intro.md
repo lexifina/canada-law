@@ -8,7 +8,7 @@ Registration 2009-03-12
 
 Regulations Implementing the United Nations Resolutions on Somalia
 
-P.C. 2009-395 2009-3-12
+P.C. 2009-395 2009-03-12
 
 Whereas the Security Council of the United Nations, acting under Article 41 of the Charter of the United Nations, adopted Resolution 733 (1992) on January 23, 1992, Resolution 751 (1992) on April 24, 1992, Resolution 1356 (2001) on June 19, 2001, Resolution 1425 (2002) on July 22, 2002, Resolution 1725 (2006) on December 6, 2006, Resolution 1744 (2007) on February 20, 2007, Resolution 1772 (2007) on August 20, 2007 and Resolution 1844 (2008) on November 20, 2008;
 
