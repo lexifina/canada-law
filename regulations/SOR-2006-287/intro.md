@@ -8,7 +8,7 @@ Registration 2006-11-09
 
 Regulations Implementing the United Nations Resolutions on the Democratic People’s Republic of Korea (DPRK)
 
-P.C. 2006-1312 2006-11-9
+P.C. 2006-1312 2006-11-09
 
 Whereas the Security Council of the United Nations, acting under Article 41 of the Charter of the United Nations, adopted Resolution 1718 (2006) on October 14, 2006;
 
