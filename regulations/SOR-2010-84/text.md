@@ -8,6 +8,6 @@ Registration 2010-04-22
 
 Regulations Implementing the United Nations Resolution on Eritrea
 
-P.C. 2010-479 2010-4-22
+P.C. 2010-479 2010-04-22
 
 [Repealed, SOR/2020-118, s. 1]
