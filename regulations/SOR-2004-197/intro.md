@@ -8,7 +8,7 @@ Registration 2004-09-23
 
 Regulations Implementing the United Nations Resolutions on Sudan
 
-P.C. 2004-1011 2004-9-23
+P.C. 2004-1011 2004-09-23
 
 Whereas the Security Council of the United Nations, under Article 41 of the Charter of the United Nations, adopted Resolution 1556 (2004) on July 30, 2004;
 
