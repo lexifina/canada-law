@@ -8,7 +8,7 @@ Registration 1985-06-27
 
 Regulations Respecting Investment in Canada
 
-P.C. 1985-2044 1985-6-27
+P.C. 1985-2044 1985-06-27
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Regional Industrial Expansion, pursuant to sections 12, 14, 15, 17 and 35 of the Investment Canada Act*, is pleased hereby to make the annexed Regulations respecting investment in Canada, effective June 30, 1985.
 
