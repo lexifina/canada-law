@@ -134,11 +134,19 @@
 
 ### FIGURE 1 Flammability Tester Pressurized Container
 
+[Image: Illustration depicting specifications and measurements for testing flammability of a pressurized container. Top, side and isometric views. The tester structure is 35 cm wide, 45 cm high, and 100 cm long, with support frameworks. The pressurized cylinder and its nozzle is located 15 cm away from the burner and flame. The burner is set to 5 cm below the aerosol can actuator and is positioned 15 cm away from the first support framework and 100 cm away from the farthest support framework (both support frameworks are intended to hold cheesecloth as stipulated in the test method).]
+
 ### FIGURE 2 Flammability Tester Pump-Spray Container
+
+[Image: Illustration depicting specifications, measurements for testing flammability of a pump-spray container. Top, side and isometric views. The tester structure is 35 cm wide, 45 cm high, and 100 cm long, with support frameworks. The pump-spray container and its nozzle is located 15 cm away from the burner and flame. The burner is set to 5cm below the pump-spray container actuator and is positioned 15 cm away from the first support framework and 100 cm away from the farthest support framework (both support frameworks are intended to hold cheesecloth as stipulated in the test method).]
 
 ### FIGURE 3 Holding Apparatus for a Trigger-Type Container Isometric View
 
+[Image: Illustration depicting specifications for holding apparatus for a trigger-type container. Isometric view. The relative positions of the container neck support, trigger, trigger-type container and nozzle are shown. A pneumatic cylinder is mounted on a sliding rail and exerts a force on the ‘trigger’ of a pump-spray container. The rest of the container is held in place by a rear-mounted container neck support and base support.]
+
 ### FIGURE 4 Holding Apparatus for a Plunger Type or Pressurized Container Isometric View
+
+[Image: Illustration depicting specifications for holding apparatus for a plunger type of pressurized container. Isometric view. The relative positions of the pneumatic cylinder, nozzle and plunger-type container OR pressurized container are shown. A pneumatic cyliner is mounted on a sliding rail and exerts a force on the actuator of a pressurized container. The base of the container is held in place by supports.]
 
 History:
 
