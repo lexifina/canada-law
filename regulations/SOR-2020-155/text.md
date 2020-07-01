@@ -8,7 +8,7 @@ Registration 2020-06-30
 
 CUSMA Rules of Origin Regulations
 
-P.C. 2020-511 2020-6-29
+P.C. 2020-511 2020-06-29
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsections 16(2)a and (4)b of the Customs Tariffc, makes the annexed CUSMA Rules of Origin Regulations.
 
@@ -2777,6 +2777,8 @@ Marginal note: LVC requirements — passenger vehicles
 - Marginal note: HWTC calculation
 
 - (10) The HWTC is determined by the formula
+
+- [Image: The annual producer expenditures for research and development and information technology are divided by the total annual vehicle production expenditures and the quotient is multiplied by one hundred.]
 
 - Marginal note: Wages for research and development
 
