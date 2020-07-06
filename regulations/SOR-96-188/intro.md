@@ -8,7 +8,7 @@ Registration 1996-04-01
 
 Interest and Administrative Charges Regulations
 
-T.B. 823947 1996-3-28
+T.B. 823947 1996-03-28
 
 The Treasury Board, pursuant to subsection 155.1(6)* of the Financial Administration Act, hereby makes the annexed Regulations respecting interest on overdue accounts and administrative charges for dishonoured instruments, effective April 1, 1996.
 
