@@ -8,6 +8,6 @@ Registration 2005-05-10
 
 Navigation Safety Regulations
 
-P.C. 2005-807 2005-5-10
+P.C. 2005-807 2005-05-10
 
 [Repealed, SOR/2020-216, s. 428]
