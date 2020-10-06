@@ -8,7 +8,7 @@ Registration 1999-01-15
 
 Competency of Operators of Pleasure Craft Regulations
 
-P.C. 1999-11 1999-1-15
+P.C. 1999-11 1999-01-15
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Transport and the Minister of Fisheries and Oceans, pursuant to section 562a of the Canada Shipping Act, hereby makes the annexed Competency of Operators of Pleasure Craft Regulations.
 
