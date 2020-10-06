@@ -8,6 +8,6 @@ Registration 1988-01-14
 
 Regulations Respecting the Anchoring of Ships in Certain Prohibited Waters
 
-P.C. 1988-43 1988-1-14
+P.C. 1988-43 1988-01-14
 
 [Repealed, SOR/2020-216, s. 428]
