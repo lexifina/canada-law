@@ -8,7 +8,7 @@ Registration 2013-06-18
 
 Administrative Monetary Penalties Regulations (Canadian Nuclear Safety Commission)
 
-P.C. 2013-826 2013-6-18
+P.C. 2013-826 2013-06-18
 
 The Canadian Nuclear Safety Commission, pursuant to subsection 44(1)a of the Nuclear Safety and Control Actb, makes the annexed Administrative Monetary Penalties Regulations (Canadian Nuclear Safety Commission).
 
