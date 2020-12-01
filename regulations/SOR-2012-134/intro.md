@@ -8,7 +8,7 @@ Registration 2012-06-20
 
 Regulations Designating Regulatory Provisions for Purposes of Enforcement (Canadian Environmental Protection Act, 1999)
 
-P.C. 2012-840 2012-6-19
+P.C. 2012-840 2012-06-19
 
 Whereas, pursuant to subsection 332(1)a of the Canadian Environmental Protection Act, 1999b, the Minister of the Environment published in the Canada Gazette, Part I, on July 2, 2011, a copy of the proposed Regulations Designating Regulatory Provisions for Purposes of Enforcement (Canadian Environmental Protection Act, 1999), substantially in the annexed form, and persons were given an opportunity to file comments with respect to the proposed Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
