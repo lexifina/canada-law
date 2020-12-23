@@ -1,6 +1,6 @@
 ## SCHEDULE II (Section 14)
 
-Public Works and ​Governments Services Canada | Travaux publics et Services gouvernementaux Canada | Protected “B” when completed Protégé « B » une fois rempli
+[Image: Canada flag] | Public Works and ​Governments Services Canada | Travaux publics et Services gouvernementaux Canada | Protected “B” when completed Protégé « B » une fois rempli
 
 ### Application Under Section 35.3 of the Garnishment, Attachment and Pension Diversion Act and Section 14 of the Pension Diversion Regulations
 
