@@ -8,7 +8,7 @@ Registration 2010-04-29
 
 Small Vessel Regulations
 
-P.C. 2010-546 2010-4-29
+P.C. 2010-546 2010-04-29
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Transport, pursuant to paragraph 35(1)(d) and sections 120 and 207 of the Canada Shipping Act, 2001a, hereby makes the annexed Small Vessel Regulations.
 
