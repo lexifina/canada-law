@@ -8,7 +8,7 @@ Registration 1983-03-04
 
 Garnishment and Attachment Regulations
 
-P.C. 1983-658 1983-3-3
+P.C. 1983-658 1983-03-03
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Justice, pursuant to sections 9, 12, 14, and 19 of the Garnishment, Attachment and Pension Diversion Act*, is pleased hereby to make the annexed Regulations respecting garnishment and attachment proceedings.
 
@@ -524,7 +524,7 @@ History:
 
 ## SCHEDULE (Section 3)
 
-Department of Justice ​Canada | Ministère de la Justice Canada | Protected when received by the Department of Justice Protégé dès réception par le ministère de la Justice
+[Image: Canada flag] | Department of Justice ​Canada | Ministère de la Justice Canada | Protected when received by the Department of Justice Protégé dès réception par le ministère de la Justice
 
 ### Application Under Part I of the Garnishment, Attachment and Pension Diversion Act and Section 3 of the Garnishment and Attachment Regulations
 
@@ -695,6 +695,8 @@ Nom du demandeur (en caractères d’imprimerie) | N° de téléphone
 Mailing address of applicant | Postal code
 
 Adresse postale du demandeur | Code postal
+
+[Image: Canada logo]
 
 (2015/07)
 
