@@ -8,7 +8,7 @@ Registration 2017-09-01
 
 Regulations Defining “EU country or other CETA beneficiary”
 
-P.C. 2017-1127 2017-8-31
+P.C. 2017-1127 2017-08-31
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to section 49.9a of the Customs Tariffb, makes the annexed Regulations Defining EU country or other CETA beneficiary.
 
