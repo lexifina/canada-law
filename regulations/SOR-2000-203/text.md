@@ -8,7 +8,7 @@ Registration 2000-05-31
 
 Radiation Protection Regulations
 
-P.C. 2000-783 2000-5-31
+P.C. 2000-783 2000-05-31
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Natural Resources, pursuant to section 44 of the Nuclear Safety and Control Acta, hereby approves the annexed Radiation Protection Regulations made by the Canadian Nuclear Safety Commission on May 31, 2000.
 
@@ -597,6 +597,8 @@ History:
 ## SCHEDULE 3 (Sections 20, 21 and 22)
 
 RADIATION WARNING SYMBOL
+
+[Image: Radiation Warning Symbol consisting of three identical blades equally spaced around a central disk with relative size and specific angle dimensions]
 
 NOTE:
 
