@@ -8,7 +8,7 @@ Registration 2014-03-28
 
 Nunavut Mining Regulations
 
-P.C. 2014-307 2014-3-27
+P.C. 2014-307 2014-03-27
 
 Whereas, pursuant to paragraph 24(b) of the Territorial Lands Acta, the proposed Nunavut Mining Regulations were published in the Canada Gazette, Part I, on June 29, 2013, substantially in the annexed form, and a reasonable opportunity was afforded to interested persons to make representations to the Minister of Indian Affairs and Northern Development with respect to the proposed Regulations;
 
