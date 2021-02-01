@@ -8,7 +8,7 @@ Registration 2021-02-01
 
 Additional Canada Pension Plan Sustainability Regulations
 
-P.C. 2021-23 2021-1-29
+P.C. 2021-23 2021-01-29
 
 Whereas, pursuant to subsections 113.1(11.145)a and 115(1.3)b of the Canada Pension Planc, the lieutenant governor in council of each of at least two thirds of the included provinces, having in total not less than two thirds of the population of all the included provinces, has signified the consent of that province to the annexed Additional Canada Pension Plan Sustainability Regulations;
 
