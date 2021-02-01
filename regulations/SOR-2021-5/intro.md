@@ -8,7 +8,7 @@ Registration 2021-02-01
 
 Calculation of Contribution Rates Regulations, 2021
 
-P.C. 2021-22 2021-1-29
+P.C. 2021-22 2021-01-29
 
 Whereas, pursuant to subsection 115(1.3)a of the Canada Pension Planb, the lieutenant governor in council of each of at least two thirds of the included provinces, having in the aggregate not less than two thirds of the population of all the included provinces, has signified the consent of that province to the annexed Calculation of Contribution Rates Regulations, 2021;
 
