@@ -8,7 +8,7 @@ Registration 2021-02-03
 
 Order Accepting the Recommendation of the Minister of Public Safety and Emergency Preparedness that Each Listed Entity Remain a Listed Entity
 
-P.C. 2021-30 2021-2-2
+P.C. 2021-30 2021-02-02
 
 Whereas, pursuant to subsection 83.05(8.1)a of the Criminal Codeb, the Minister of Public Safety and Emergency Preparedness has completed a review of each entity set out in the annexed schedule and listed in the Regulations Establishing a List of Entitiesc, made pursuant to subsection 83.05(1)d of that Act, and has determined that there are still reasonable grounds, as set out in subsection 83.05(1)d, for each entity to remain a listed entity;
 
