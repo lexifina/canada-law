@@ -8,7 +8,7 @@ Registration 2002-07-23
 
 Regulations Establishing a List of Entities
 
-P.C. 2002-1304 2002-7-23
+P.C. 2002-1304 2002-07-23
 
 Whereas the Governor in Council, on the recommendation of the Solicitor General of Canada, is satisfied that there are reasonable grounds to believe that each of the entities on the list established by the annexed Regulations Establishing a List of Entities has knowingly carried out, attempted to carry out, participated in or facilitated a terrorist activity or is knowingly acting on behalf of, at the direction of or in association with an entity that has knowingly carried out, attempted to carry out, participated in or facilitated a terrorist activity;
 
