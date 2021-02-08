@@ -8,7 +8,7 @@ Registration 1999-06-11
 
 Canadian Transportation Agency Designated Provisions Regulations
 
-P.C. 1999-1059 1999-6-10
+P.C. 1999-1059 1999-06-10
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Transport, pursuant to subsection 36(1) of the Canada Transportation Acta, hereby approves the Canadian Transportation Agency Designated Provisions Regulations, made by the Canadian Transportation Agency.
 
