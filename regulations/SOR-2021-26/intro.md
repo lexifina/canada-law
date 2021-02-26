@@ -8,7 +8,7 @@ Registration 2021-02-26
 
 Order Extending the Application of the Freezing Assets of Corrupt Foreign Officials (Tunisia) Regulations
 
-P.C. 2021-94 2021-2-26
+P.C. 2021-94 2021-02-26
 
 His Excellency the Administrator of the Government of Canada in Council, on the recommendation of the Minister of Foreign Affairs, pursuant to section 6 of the Freezing Assets of Corrupt Foreign Officials Acta, extends the application of the Freezing Assets of Corrupt Foreign Officials (Tunisia) Regulationsb for a period of five years beginning on March 24, 2021.
 
