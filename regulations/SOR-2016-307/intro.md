@@ -8,7 +8,7 @@ Registration 2016-12-02
 
 Marine Liability and Information Return Regulations
 
-P.C. 2016-1082 2016-12-2
+P.C. 2016-1082 2016-12-02
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Transport, pursuant to subsections 74.4(3)a and 117(1.5)b of the Marine Liability Actc, makes the annexed Marine Liability and Information Return Regulations.
 
