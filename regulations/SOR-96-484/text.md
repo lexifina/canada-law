@@ -8,7 +8,7 @@ Registration 1996-11-05
 
 Radiocommunication Regulations
 
-P.C. 1996-1679 1996-11-5
+P.C. 1996-1679 1996-11-05
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Industry and of the Treasury Board, pursuant to section 6a of the Radiocommunication Actb and section 19.1c of the Financial Administration Act, is pleased hereby to repeal the General Radio Regulations, Part I, C.R.C., c. 1371, the General Radio Regulations, Part II, C.R.C., c. 1372, the Interference-causing Equipment Regulations, made by Order in Council P.C. 1993-408 of March 9, 1993d, and the Radio Operators′ Certificate Regulations, made on March 9, 1978e, and to make the annexed Regulations respecting radiocommunication, radio authorizations, exemptions from authorizations and the operation of radio apparatus, radio-sensitive equipment and interference-causing equipment in substitution therefor, effective on the date of publication in the Canada Gazette Part II.
 
