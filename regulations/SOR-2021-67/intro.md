@@ -8,7 +8,7 @@ Registration 2021-03-29
 
 CUKTCA Rules of Origin Regulations
 
-P.C. 2021-238 2021-3-26
+P.C. 2021-238 2021-03-26
 
 His Excellency the Administrator of the Government of Canada in Council, on the recommendation of the Minister of Finance, pursuant to paragraph 16(2)(a)a of the Customs Tariffb, makes the annexed CUKTCA Rules of Origin Regulations.
 
