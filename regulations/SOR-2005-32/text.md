@@ -8,6 +8,6 @@ Registration 2005-02-08
 
 Off-Road Compression-Ignition Engine Emission Regulations
 
-P.C. 2005-138 2005-2-8
+P.C. 2005-138 2005-02-08
 
 [Repealed, SOR/2020-258, s. 78]
