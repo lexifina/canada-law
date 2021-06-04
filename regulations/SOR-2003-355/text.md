@@ -8,7 +8,7 @@ Registration 2003-11-06
 
 Off-Road Small Spark-Ignition Engine Emission Regulations
 
-P.C. 2003- 1774 2003-11-6
+P.C. 2003- 1774 2003-11-06
 
 Whereas, pursuant to subsection 332(1) of the Canadian Environmental Protection Act, 1999a, the Minister of the Environment published in the Canada Gazette, Part I, on March 29, 2003, a copy of the proposed Off-Road Small Spark-Ignition Engine Emission Regulations, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the Regulations or a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
@@ -969,6 +969,8 @@ History:
 - (2) Sections 3 to 5 and 9 to 26 come into force on January 1, 2005.
 
 ## SCHEDULE (subsection 17.2(1)) National Emissions Mark
+
+[Image: The letters EC in large font with a maple leaf pictured inside the letter C.]
 
 History:
 
