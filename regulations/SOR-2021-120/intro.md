@@ -8,7 +8,7 @@ Registration 2021-06-04
 
 Ballast Water Regulations
 
-P.C. 2021-503 2021-6-3
+P.C. 2021-503 2021-06-03
 
 Whereas the annexed Ballast Water Regulations establish standards that are additional or complementary to the standards set out in the International Convention for the Control and Management of Ships’ Ballast Water and Sediments, 2004, and the Administrator in Council is satisfied that those additional or complementary standards meet the objectives of the Convention;
 
