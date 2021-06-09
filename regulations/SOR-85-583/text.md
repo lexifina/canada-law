@@ -8,6 +8,6 @@ Registration 1985-06-21
 
 Pacific Pilotage Tariff Regulations
 
-P.C. 1985-2024 1985-6-20
+P.C. 1985-2024 1985-06-20
 
 [Repealed, SOR/2021-119, s. 1]
