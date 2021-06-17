@@ -8,7 +8,7 @@ Registration 2021-07-07
 
 List of Wildlife Species at Risk (referral back to COSEWIC) Order
 
-P.C. 2021-597 2021-6-17
+P.C. 2021-597 2021-06-17
 
 His Excellency the Administrator of the Government of Canada in Council, on the recommendation of the Minister of the Environment, pursuant to subsections 27(1.1) and (1.2) of the Species at Risk Acta,
 
