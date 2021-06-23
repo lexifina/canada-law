@@ -8,7 +8,7 @@ Registration 2021-06-10
 
 Vessel Safety Certificates Regulations
 
-P.C. 2021-532 2021-6-10
+P.C. 2021-532 2021-06-10
 
 Whereas the annexed Vessel Safety Certificates Regulations set out an amendment to the Navigation Safety Regulations, 2020, which establishes additional or complementary standards to those set out in the International Convention for the Safety of Life At Sea of 1974 and the Protocol of 1988 relating to the Convention, and the Administrator in Council is satisfied that those standards meet the objectives of the Convention and Protocol;
 
