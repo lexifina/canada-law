@@ -8,7 +8,7 @@ Registration 2012-03-30
 
 Vessel Pollution and Dangerous Chemicals Regulations
 
-P.C. 2012-349 2012-3-29
+P.C. 2012-349 2012-03-29
 
 Whereas the proposed Regulations set out standards that are additional or complementary to the standards set out in the International Convention for the Prevention of Pollution from Ships, 1973 and the Protocols of 1978 and 1997 relating to the Convention, and the Governor in Council is satisfied that those additional or complementary standards meet the objectives of the Convention and Protocols;
 
@@ -4645,6 +4645,8 @@ Nova Scotia
 ## SCHEDULE 3 / ANNEXE 3 (Subsection 118(1) / paragraphe 118(1))
 
 SMOKE CHART / CARTE DES FUMÉES
+
+[Image: Smoke chart to be used in determining the density of black smoke]
 
 DEPARTMENT OF TRANSPORT SMOKE CHART
 
