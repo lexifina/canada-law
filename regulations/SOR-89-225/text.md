@@ -8,6 +8,6 @@ Registration 1989-04-28
 
 Regulations Respecting the Inspection of Classed Ships
 
-P.C. 1989-715 1989-4-28
+P.C. 1989-715 1989-04-28
 
 [Repealed, SOR/2021-135, s. 84]
