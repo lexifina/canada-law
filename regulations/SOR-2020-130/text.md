@@ -8,7 +8,7 @@ Registration 2020-06-17
 
 Work Place Harassment and Violence Prevention Regulations
 
-P.C. 2020-456 2020-6-17
+P.C. 2020-456 2020-06-17
 
 Whereas, pursuant to subsection 157(3)a of the Canada Labour Codeb, regulations of the Governor in Council under subsection 157(1)c of that Act are to be made in respect of occupational safety and health of employees employed on ships, trains or aircraft, while in operation, on the recommendation of the Minister of Labour and the Minister of Transport and are to be made in respect of occupational safety and health of employees employed on or in connection with exploration or drilling for or the production, conservation, processing or transportation of oil or gas in “frontier lands”, as defined in the Canada Petroleum Resources Actd, on the recommendation of the Minister of Labour, the Minister of Indigenous Services and the Minister of Natural Resources, the latter taking into consideration any recommendations made by the Canadian Energy Regulator in relation to the regulations;
 
