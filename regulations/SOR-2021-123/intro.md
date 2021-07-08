@@ -8,7 +8,7 @@ Registration 2021-06-10
 
 Nicotine Concentration in Vaping Products Regulations
 
-P.C. 2021-518 2021-6-10
+P.C. 2021-518 2021-06-10
 
 His Excellency the Administrator of the Government of Canada in Council, on the recommendation of the Minister of Health, makes the annexed Nicotine Concentration in Vaping Products Regulations pursuant to
 
