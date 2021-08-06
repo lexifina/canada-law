@@ -8,7 +8,7 @@ Registration 2021-08-18
 
 Transfer of Duties Order
 
-P.C. 2021-828 2021-8-6
+P.C. 2021-828 2021-08-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, effective August 6, 2021,
 
