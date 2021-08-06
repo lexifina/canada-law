@@ -8,7 +8,7 @@ Registration 2021-08-18
 
 Order Designating the Pacific Economic Development Agency of Canada as a Department and the President as the Deputy Head of that Agency for the Purposes of that Act
 
-P.C. 2021-832 2021-8-6
+P.C. 2021-832 2021-08-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, effective August 6, 2021,
 
