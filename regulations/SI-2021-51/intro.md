@@ -8,7 +8,9 @@ Registration 2021-08-18
 
 Order Designating the Federal Economic Development Agency for Northern Ontario as a Department and the President as Deputy Head of that Agency for the Purposes of that Act
 
-P.C. 2021-844 2021-8-6
+P.C. 2021-844 2021-08-06
+
+The following provision is not in force.
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, effective August 12, 2021,
 
