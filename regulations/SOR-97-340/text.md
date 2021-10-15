@@ -8,6 +8,6 @@ Registration 1997-07-05
 
 Regulations Respecting the Uniform Interpretation, Application and Administration of the Rules of Origin under the Canada-Chile Free Trade Agreement
 
-P.C. 1997-971 1997-7-4
+P.C. 1997-971 1997-07-04
 
 [Repealed, SOR/2021-144, s. 2]
