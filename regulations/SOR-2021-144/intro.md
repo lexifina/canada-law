@@ -8,7 +8,7 @@ Registration 2021-06-17
 
 CCFTA Rules of Origin Regulations
 
-P.C. 2021-586 2021-6-17
+P.C. 2021-586 2021-06-17
 
 His Excellency the Administrator of the Government of Canada in Council, on the recommendation of the Minister of Finance and the Minister of Public Safety and Emergency Preparedness with respect to the provisions of the annexed Regulations other than section 1, and on the recommendation of the Minister of Finance with respect to that section 1, makes the annexed CCFTA Rules of Origin Regulations pursuant to
 
