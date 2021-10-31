@@ -8,6 +8,6 @@ Registration 1997-02-04
 
 PCB Waste Export Regulations, 1996
 
-P.C. 1997-155 1997-2-4
+P.C. 1997-155 1997-02-04
 
 [Repealed, SOR/2021-25, s. 95]
