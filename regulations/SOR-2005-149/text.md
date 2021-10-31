@@ -8,6 +8,6 @@ Registration 2005-05-17
 
 Export and Import of Hazardous Waste and Hazardous Recyclable Material Regulations
 
-P.C. 2005-930 2005-5-17
+P.C. 2005-930 2005-05-17
 
 [Repealed, SOR/2021-25, s. 95]
