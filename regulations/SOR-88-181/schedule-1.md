@@ -1,6 +1,6 @@
 ## SCHEDULE 1 (Section 5)
 
-Department of Justice ​Canada | Ministère de la Justice Canada | Protected when received by the Department of Justice Protégé dès réception par le ministère de la Justice
+[Image: Canada flag] | Department of Justice ​Canada | Ministère de la Justice Canada | Protected when received by the Department of Justice Protégé dès réception par le ministère de la Justice
 
 ### I01 APPLICATION: INTERCEPTION OF FEDERAL MONEYS UNDER PART II OF THE FAMILY ORDERS AND AGREEMENTS ENFORCEMENT ASSISTANCE ACT
 
@@ -167,6 +167,8 @@ I declare that the information given in this application is true and is for the 
 Y - AMD - J
 
 Name of declarant (print) Nom de l’attestataire (en caractères d’imprimerie) | Signature of declarant Signature de l’attestataire | Date
+
+[Image: Canada Trademark]
 
 JUS 578 (2013/06)
 
