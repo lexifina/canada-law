@@ -8,7 +8,7 @@ Registration 2021-12-13
 
 Canada–Nova Scotia Offshore Area Occupational Health and Safety Regulations
 
-P.C. 2021-1006 2021-12-9
+P.C. 2021-1006 2021-12-09
 
 Whereas, pursuant to subsection 210.127(1)a of the Canada-Nova Scotia Offshore Petroleum Resources Accord Implementation Actb, a copy of the proposed Canada–Nova Scotia Offshore Area Occupational Health and Safety Regulations, substantially in the annexed form, was published in the Canada Gazette, Part I, on July 24, 2021 and a reasonable opportunity was given to interested persons to make representations to the Minister of Natural Resources with respect to the proposed Regulations;
 
