@@ -8,7 +8,7 @@ Registration 2020-10-06
 
 Passenger Rail Transportation Security Regulations
 
-P.C. 2020-779 2020-10-2
+P.C. 2020-779 2020-10-02
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Transport, pursuant to subsection 18(2.1)a of the Railway Safety Actb, makes the annexed Passenger Rail Transportation Security Regulations.
 
