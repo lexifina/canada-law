@@ -8,7 +8,7 @@ Registration 2022-02-16
 
 List of Wildlife Species at Risk (referral back to COSEWIC) Order
 
-P.C. 2022-75 2022-2-3
+P.C. 2022-75 2022-02-03
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of the Environment, pursuant to subsections 27(1.1) and (1.2) of the Species at Risk Acta,
 
