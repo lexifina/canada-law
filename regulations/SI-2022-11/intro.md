@@ -8,7 +8,7 @@ Registration 2022-03-02
 
 Remission Order for Certain Fees Under the Bankruptcy and Insolvency General Rules from March 31 to August 31, 2020
 
-P.C. 2022-103 2022-2-10
+P.C. 2022-103 2022-02-10
 
 Her Excellency the Governor General in Council, considering that it is in the public interest to do so, on the recommendation of the Treasury Board and the Minister of Industry, pursuant to subsection 23(2.1)a of the Financial Administration Actb, remits the excess from the adjustment of any fees referred to in paragraphs (a) to (c), by operation of section 17 of the Service Fees Actc:
 
