@@ -8,7 +8,7 @@ Registration 2022-02-15
 
 Emergency Measures Regulations
 
-P.C. 2022-107 2022-2-15
+P.C. 2022-107 2022-02-15
 
 Whereas the Governor in Council has, by a proclamation made pursuant to subsection 17(1) of the Emergencies Acta, declared that a public order emergency exists;
 
