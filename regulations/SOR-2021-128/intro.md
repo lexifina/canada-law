@@ -8,7 +8,7 @@ Registration 2021-06-10
 
 Regulations Defining “official development assistance”
 
-P.C. 2021-524 2021-6-10
+P.C. 2021-524 2021-06-10
 
 Whereas the Administrator in Council has taken into account, among other things, the most recent definition of “official development assistance” formulated by the Development Assistance Committee of the Organisation for Economic Co-operation and Development;
 
