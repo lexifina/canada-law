@@ -8,7 +8,7 @@ Registration 2022-04-07
 
 Canada Post Corporation Pension Plan Funding Regulations
 
-P.C. 2022-343 2022-4-6
+P.C. 2022-343 2022-04-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance and pursuant to paragraphs 39(1)(h.2)a and (o) of the Pension Benefits Standards Act, 1985b, makes the annexed Canada Post Corporation Pension Plan Funding Regulations.
 
