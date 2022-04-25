@@ -8,7 +8,7 @@ Registration 2022-05-11
 
 Order Designating (1) the Commission that is Named Public Inquiry into the 2022 Public Order Emergency as a Department for the Purposes of that Act; and (2) the Prime Minister as the Appropriate Minister with Respect to the Commission
 
-P.C. 2022-393 2022-4-25
+P.C. 2022-393 2022-04-25
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister,
 
