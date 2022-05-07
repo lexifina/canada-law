@@ -8,6 +8,6 @@ Registration 2020-05-05
 
 Certain Goods Remission Order (COVID-19)
 
-P.C. 2020-304 2020-5-4
+P.C. 2020-304 2020-05-04
 
 [Repealed, SOR/2022-78, s. 1]
