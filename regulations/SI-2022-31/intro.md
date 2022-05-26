@@ -8,7 +8,7 @@ Registration 2022-06-08
 
 Order Transferring from the Minister of Health to the Minister of Mental Health and Addictions and Associate Minister of Health the Powers, Duties and Functions Under the Controlled Drugs and Substances Act and the Tobacco and Vaping Products Act
 
-P.C. 2022-549 2022-5-26
+P.C. 2022-549 2022-05-26
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, under paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, transfers from the Minister of Health to the Minister of Mental Health and Addictions and Associate Minister of Health the powers, duties and functions of the Minister of Health under the Controlled Drugs and Substances Actc and the Tobacco and Vaping Products Actd.
 
