@@ -8,7 +8,7 @@ Registration 2019-06-25
 
 Accessible Transportation for Persons with Disabilities Regulations
 
-P.C. 2019-908 2019-6-22
+P.C. 2019-908 2019-06-22
 
 Whereas, pursuant to subsection 36(2) of the Canada Transportation Acta, the Canadian Transportation Agency has given the Minister of Transport notice of the annexed Accessible Transportation for Persons with Disabilities Regulations;
 
