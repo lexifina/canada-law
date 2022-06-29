@@ -8,6 +8,6 @@ Registration 2002-07-17
 
 Cost of Borrowing (Authorized Foreign Banks) Regulations
 
-P.C. 2002-1243 2002-7-17
+P.C. 2002-1243 2002-07-17
 
 [Repealed, SOR/2021-181, s. 122]
