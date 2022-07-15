@@ -8,7 +8,7 @@ Registration 2018-06-27
 
 Cannabis Act (Police Enforcement) Regulations
 
-P.C. 2018-955 2018-6-26
+P.C. 2018-955 2018-06-26
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Public Safety and Emergency Preparedness, pursuant to section 139 of the Cannabis Acta, makes the annexed Cannabis Act (Police Enforcement) Regulations.
 
