@@ -8,7 +8,7 @@ Registration 1978-11-03
 
 Regulations Respecting Game in Wood Buffalo National Park
 
-P.C. 1978-3324 1978-11-2
+P.C. 1978-3324 1978-11-02
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Indian Affairs and Northern Development, pursuant to subsection 7(1) of the National Parks Act, is pleased hereby to revoke the Wood Buffalo Park Game Regulations made by Order in Council P.C. 1954-1739 of 18th November, 19541, as amended2, and to make the annexed Regulations respecting game in Wood Buffalo National Park.
 
