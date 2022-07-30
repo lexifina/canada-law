@@ -8,7 +8,7 @@ Registration 1981-05-22
 
 Regulations Respecting Wildlife in the National Parks of Canada other than Wood Buffalo National Park
 
-P.C. 1981-1331 1981-5-21
+P.C. 1981-1331 1981-05-21
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of the Environment, pursuant to subsection 7(1) of the National Parks Act, is pleased hereby to revoke the National Parks Game Regulations, C.R.C., c. 1122, and to make the annexed Regulations respecting wildlife in the National Parks of Canada other than Wood Buffalo National Park, in substitution therefor.
 
