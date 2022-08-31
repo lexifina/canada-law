@@ -8,7 +8,7 @@ Registration 2011-10-06
 
 Canada Not-for-profit Corporations Regulations
 
-P.C. 2011-1163 2011-10-6
+P.C. 2011-1163 2011-10-06
 
 Whereas the User Fees Acta applies in respect of the fees fixed in the annexed Regulations;
 
