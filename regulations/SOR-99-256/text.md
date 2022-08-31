@@ -8,7 +8,7 @@ Registration 1999-06-17
 
 Canada Cooperatives Regulations
 
-P.C. 1999-1144 1999-6-17
+P.C. 1999-1144 1999-06-17
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Industry, pursuant to paragraph 23(a), subsections 130(1) and 131(1), section 166, paragraph 247(1)(a) and sections 248 and 372 of the Canada Cooperatives Acta, hereby makes the annexed Canada Cooperatives Regulations.
 
