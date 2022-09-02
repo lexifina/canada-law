@@ -8,7 +8,7 @@ Registration 2020-08-25
 
 Locomotive Voice and Video Recorder Regulations
 
-P.C. 2020-571 2020-8-23
+P.C. 2020-571 2020-08-23
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Transport, pursuant to section 17.95a, subsection 37(1)b and section 40.1c of the Railway Safety Actd, makes the annexed Locomotive Voice and Video Recorder Regulations.
 
