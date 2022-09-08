@@ -8,7 +8,7 @@ Registration 2019-05-22
 
 Air Passenger Protection Regulations
 
-P.C. 2019-584 2019-5-21
+P.C. 2019-584 2019-05-21
 
 Whereas, pursuant to subsection 36(2) of the Canada Transportation Acta, the Canadian Transportation Agency has given the Minister of Transport notice of the annexed Regulations;
 
