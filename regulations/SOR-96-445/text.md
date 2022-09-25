@@ -8,7 +8,7 @@ Registration 1996-09-17
 
 Employment Insurance (Fishing) Regulations
 
-P.C. 1996-1454 1996-9-17
+P.C. 1996-1454 1996-09-17
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Human Resources Development, pursuant to section 153 of the Employment Insurance Acta, hereby approves the annexed Employment Insurance (Fishing) Regulations, made by the Canada Employment Insurance Commission.
 
