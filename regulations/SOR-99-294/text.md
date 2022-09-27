@@ -8,7 +8,7 @@ Registration 1999-06-23
 
 Canadian Energy Regulator Onshore Pipeline Regulations
 
-P.C. 1999-1184 1999-6-23
+P.C. 1999-1184 1999-06-23
 
 The National Energy Board, pursuant to subsection 48(2) of the National Energy Board Act, hereby makes the annexed Onshore Pipeline Regulations, 1999.
 
