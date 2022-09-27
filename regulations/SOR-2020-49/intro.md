@@ -8,7 +8,7 @@ Registration 2020-03-16
 
 International and Interprovincial Power Line Damage Prevention Regulations – Obligations of Holders of Permits and Certificates
 
-P.C. 2020-141 2020-3-13
+P.C. 2020-141 2020-03-13
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Natural Resources, pursuant to paragraphs 96(c) to (f) and 275(3)(b) of the Canadian Energy Regulator Acta, approves the annexed International and Interprovincial Power Line Damage Prevention Regulations – Obligations of Holders of Permits and Certificates, made by the Canadian Energy Regulator.
 
