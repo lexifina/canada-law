@@ -2249,3 +2249,5 @@ History:
 - SOR/2015-186, s. 52
 
 ## SCHEDULE 2 (Subsection 8(1)) National Emissions Mark
+
+[Image: The letters EC in large font with a maple leaf pictured inside the letter C.]
