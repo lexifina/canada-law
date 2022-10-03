@@ -8,7 +8,7 @@ Registration 2013-02-22
 
 Heavy-duty Vehicle and Engine Greenhouse Gas Emission Regulations
 
-P.C. 2013-160 2013-2-22
+P.C. 2013-160 2013-02-22
 
 Whereas, pursuant to subsection 332(1)a of the Canadian Environmental Protection Act, 1999b, the Minister of the Environment published in the Canada Gazette, Part I, on April 14, 2012, a copy of the proposed Heavy-duty Vehicle and Engine Greenhouse Gas Emission Regulations, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
@@ -4363,6 +4363,8 @@ Marginal note: Registration
 64 These Regulations come into force on the day on which they are registered.
 
 ## SCHEDULE (Subsection 7(1)) National Emissions Mark
+
+[Image: The letters EC in large font with a maple leaf pictured inside the letter C.]
 
 History:
 
