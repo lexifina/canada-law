@@ -8,7 +8,7 @@ Registration 1998-03-24
 
 Conditions of Transferring Firearms and Other Weapons Regulations
 
-P.C. 1998-477 1998-3-24
+P.C. 1998-477 1998-03-24
 
 Whereas, pursuant to section 118 of the Firearms Acta, the Minister of Justice had the proposed Conditions of Transferring Firearms and other Weapons Regulations, substantially in the annexed form, laid before each House of Parliament on November 27, 1996 and October 30, 1997, which dates are at least 30 sitting days before the date of this Order;
 
