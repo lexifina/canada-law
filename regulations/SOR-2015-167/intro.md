@@ -8,7 +8,7 @@ Registration 2015-06-19
 
 Mutual Property and Casualty Insurance Company Having Only Mutual Policyholders Conversion Regulations
 
-P.C. 2015-859 2015-6-18
+P.C. 2015-859 2015-06-18
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsections 237(2)a and (3)b and section 1021c of the Insurance Companies Actd, makes the annexed Mutual Property and Casualty Insurance Company Having Only Mutual Policyholders Conversion Regulations.
 
