@@ -22,6 +22,8 @@
 
 - Figure — Loading Wedge
 
+- [Image: The loading wedge is in the shape of a trapezoidal prism. The trapezoidal face has the following measurements: a base of 120 mm and a height of 50 mm and both of the base angles are 45 degrees. The depth of the prism is 40 mm. A closed eyebolt rises from the top of the prism.]
+
 #### Cribs with a Structural Cover or a Side that is Made of a Textile or Other Pliable Material
 
 - 2 The following method is to be used for testing completely bounded openings that are located — or that are created or exposed — above or in the mattress support of a crib that has a structural cover or a side that is made of a textile or other pliable material:

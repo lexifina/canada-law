@@ -16,6 +16,8 @@
 
 - Figure — Large Head Probe
 
+- [Image: The large head probe is meant to simulate the head of a 97th percentile three-year-old child. The large head probe is shaped like a cylinder that narrows slightly and that has a flattened end that is opposite from the bottom of the probe. The height of the probe is 101.6 mm. The diameter of the probe is constant at 228.6 mm for the first 25.4 mm of height, measured from the bottom of the probe, and is then reduced to 203.2 mm over the next 76.2 mm of height. A handle protrudes from the centre of the probe.]
+
 - 2 The following method is to be used for testing openings that are created by the detachment or displacement of an accessory from a crib:
 
   - (a) assemble the crib and the accessory or accessories, according to the manufacturer’s instructions, omitting any attachments that could interfere with the conduct of the test;

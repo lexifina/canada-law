@@ -34,6 +34,8 @@
 
 - Figure — Test Load
 
+- [Image: The test load is cylindrical and has a diameter of 200 mm. Its bottom surface is convex, with a radius of curvature of 260 mm, and its edges are cambered, with radii of 5 mm.]
+
 - 2 The following method is to be used for testing the structural integrity of a crib under horizontal force conditions:
 
   - (a) assemble the crib according to the manufacturer’s instructions, omitting any attachments that could interfere with the conduct of the test;

@@ -43,3 +43,5 @@
   - (i) repeat the steps set out in paragraphs (e) to (h) for all the other mechanisms, fasteners or projections of the cradle, bassinet or sleep accessory and stand that are located inside — or that protrude into — the occupant retention area.
 
 Figure — Entanglement Tester
+
+[Image: The entanglement tester is a thin band of metal curled into an elongated loop and held together by a handle. The dimensions of the metal loop are 60 mm across and 120 mm long. The width of the metal is 18 mm.]

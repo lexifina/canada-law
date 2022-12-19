@@ -43,3 +43,5 @@
   - (k) repeat the steps set out in paragraph (j) for all the other possible combinations of openings and fastened cords, straps or similar items.
 
 Figure — Small Head Probe
+
+[Image: The small head probe is meant to simulate the head of a fifth percentile six-month old child. The small head probe is a prism that measures 144.8 mm by 109.2 mm with a height of 132.1 mm. All of the top and side surfaces have been rounded to a radius of 54.6 mm. A handle protrudes from the bottom surface.]
