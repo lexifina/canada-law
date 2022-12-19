@@ -43,3 +43,5 @@
   - (k) repeat the step set out in paragraph (j) for all the other possible combinations of openings and fastened cords, straps or other similar items.
 
 - Figure — Small head probe
+
+- [Image: The small head probe simulates the head of a fifth percentile six-month-old child. The small head probe is an oval cylinder with a width of 144.8 mm, a depth of 109.2 mm and a height of 132.1 mm. The top surface is convex and has a radius of 54.6 mm. A handle protrudes from the bottom surface.]

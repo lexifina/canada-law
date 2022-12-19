@@ -16,4 +16,8 @@
 
 - Figure 1 — Ring gauge
 
+- [Image: The ring gauge is a washer whose interior surface has a diameter of 15.9 mm, whose exterior surface has a diameter of 25.4 mm and whose thickness is 3.0 mm.]
+
 - Figure 2 — Load
+
+- [Image: The load is a 2-kg cylinder with a diameter of 63.5 mm. One loop having a perimeter of 760 mm or greater and another loop having a perimeter of 150 mm are attached to the top of the load with a closed eye bolt.]

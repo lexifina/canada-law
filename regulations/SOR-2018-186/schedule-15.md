@@ -16,7 +16,11 @@
 
 - Figure 1 — Small head probe
 
+- [Image: The small head probe simulates the head of a fifth percentile six-month-old child. The small head probe is an oval cylinder with a width of 144.8 mm, a depth of 109.2 mm and a height of 132.1 mm. The top surface is convex and has a radius of 54.6 mm. A handle protrudes from the bottom surface.]
+
 - Figure 2 — Large head probe
+
+- [Image: The large head probe simulates the head of a 97th percentile three-year-old child. The large head probe is shaped like a tapered cylinder. The height of the probe is 101.6 mm. The diameter of the probe is constant at 228.6 mm for the first 25.4 mm of height, measured from the bottom of the probe, and is then reduced to 203.2 mm over the next 76.2 mm of height. A handle protrudes from the centre of the bottom surface of the probe.]
 
 - 2 The following method is to be used for testing openings that are created by the detachment or displacement of an accessory from a playpen:
 

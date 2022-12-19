@@ -15,3 +15,5 @@
   - (f) repeat the steps set out in paragraphs (c) to (e) until each support point is tested with each support point that is adjacent to it.
 
 - Figure — Stability test device
+
+- [Image: The device is shaped like a bookshelf with a base, three shelves and a top. It is 530 mm tall, 300 mm long and 150 mm deep. The upper surface of the first shelf is 100 mm from the top of the device. The upper surface of the second shelf is 200 mm from the top of the device. The upper surface of the third shelf is 300 mm from the top of the device. Each of the three shelves has a mass of 6.75 kg, with the total device having a mass of 23 kg.]
