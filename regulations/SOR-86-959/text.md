@@ -8,7 +8,7 @@ Registration 1986-09-11
 
 Rules of Appeal Practices and Procedures of the Court Martial Appeal Court of Canada
 
-P.C. 1986-2080 1986-9-11
+P.C. 1986-2080 1986-09-11
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of National Defence and the Minister of Justice, is pleased hereby, pursuant to subsection 207(1)* and section 211.82** of the National Defence Act, to approve the revocation, by the Chief Justice of the Court Martial Appeal Court of Canada, of the Court Martial Appeal Rules of Canada, approved by Order in Council P.C. 1979-589 of March 1, 1979***, and to approve the Rules of Appeal Practices and Procedures of the Court Martial Appeal Court of Canada, made by the Chief Justice of the Court Martial Appeal Court of Canada on June 16, 1986, in substitution therefor.
 
