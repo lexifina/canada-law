@@ -8,7 +8,7 @@ Registration 2023-02-10
 
 Order Issuing a Direction to the CRTC on a Renewed Approach to Telecommunications Policy
 
-P.C. 2023-110 2023-2-9
+P.C. 2023-110 2023-02-09
 
 Whereas the Governor in Council, in 2006, issued to the Canadian Radio-television and Telecommunications Commission an order entitled Order Issuing a Direction to the CRTC on Implementing the Canadian Telecommunications Policy Objectivesa (the “2006 Direction”);
 
