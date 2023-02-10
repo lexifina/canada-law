@@ -8,7 +8,7 @@ Registration 2023-02-10
 
 Copyright Board Rules of Practice and Procedure
 
-P.C. 2023-112 2023-2-10
+P.C. 2023-112 2023-02-10
 
 Whereas, under subsection 66.6(2)a of the Copyright Actb, a copy of the proposed Copyright Board Rules of Practice and Procedure, substantially in the annexed form, was published in the Canada Gazette, Part I, on June 18, 2022 and a reasonable opportunity was afforded to interested persons to make representations to the Copyright Board with respect to the proposed Regulations;
 
