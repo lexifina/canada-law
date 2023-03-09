@@ -8,7 +8,7 @@ Registration 2023-03-09
 
 Large Diameter Line Pipe Anti-dumping Duty Remission Order, 2023
 
-P.C. 2023-188 2023-3-9
+P.C. 2023-188 2023-03-09
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, under section 115a of the Customs Tariffb, makes the annexed Large Diameter Line Pipe Anti-dumping Duty Remission Order, 2023.
 
