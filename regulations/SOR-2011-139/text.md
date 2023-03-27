@@ -8,6 +8,6 @@ Registration 2011-06-23
 
 Establishing Timelines for Comprehensive Studies Regulations
 
-P.C. 2011-741 2011-6-23
+P.C. 2011-741 2011-06-23
 
 [Repealed, SOR/2023-60, s. 2]
