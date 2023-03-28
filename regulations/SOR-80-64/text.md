@@ -8,6 +8,6 @@ Registration 1980-01-11
 
 Granting of Certain Privileges and Immunities to the Northwest Atlantic Fisheries Organization
 
-P.C. 1980-132 1980-1-11
+P.C. 1980-132 1980-01-11
 
 [Repealed, SOR/2023-63, s. 3]
