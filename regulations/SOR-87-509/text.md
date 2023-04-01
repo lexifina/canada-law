@@ -8,7 +8,7 @@ Registration 1987-08-14
 
 Manitoba Fishery Regulations, 1987
 
-P.C. 1987-1678 1987-8-14
+P.C. 1987-1678 1987-08-14
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Fisheries, pursuant to section 34* of the Fisheries Act, is pleased hereby to revoke the Manitoba Fishery Regulations, C.R.C., c. 843, and to make the annexed Regulations respecting fishing in the Province of Manitoba, in substitution therefor.
 
