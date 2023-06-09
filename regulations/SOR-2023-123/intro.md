@@ -8,7 +8,7 @@ Registration 2023-06-09
 
 Vaping Products Reporting Regulations
 
-P.C. 2023-553 2023-6-9
+P.C. 2023-553 2023-06-09
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Mental Health and Addictions and Associate Minister of Health, makes the annexed Vaping Products Reporting Regulations under section 7.8a of the Tobacco and Vaping Products Actb.
 
