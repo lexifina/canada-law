@@ -8,7 +8,7 @@ Registration 2023-06-23
 
 CHFTA Verification of Origin Regulations
 
-C.P. 2023-657 2023-6-23
+C.P. 2023-657 2023-06-23
 
 Whereas the annexed Regulations give effect, in part, to a public announcement made on September 24, 2014, known as Customs Notice 14-023;
 
