@@ -8,7 +8,7 @@ Registration 1993-02-04
 
 Pacific Fishery Regulations, 1993
 
-P.C. 1993-187 1993-2-4
+P.C. 1993-187 1993-02-04
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Fisheries and Oceans, pursuant to sections 8, 43*, 46 and subsection 87(2) of the Fisheries Act, is pleased hereby to revoke the British Columbia Fishery (General) Regulations, made by Order in Council P.C. 1984-966 of March 22, 1984**, the Pacific Coast Marine Plant Regulations, C.R.C., c. 822, the Pacific Commercial Salmon Fishery Regulations, C.R.C., c. 823, the Pacific Fishery Regulations, 1984, made by Order in Council P.C. 1984-1405 of April 20, 1984***, the Pacific Herring Fishery Regulations, made by Order in Council P.C. 1984-1320 of April 18, 1984****, the Pacific Shellfish Regulations, C.R.C., c. 826, and the Tuna Fishery Regulations, made by Order in Council P.C. 1984-2268 of June 28, 1984*****, and to make the annexed Regulations respecting fishing in the Pacific Ocean and the Province of British Columbia, 1993, in substitution therefor, effective February 24, 1993.
 
