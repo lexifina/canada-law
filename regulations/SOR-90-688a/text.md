@@ -8,7 +8,7 @@ Registration 1990-10-01
 
 Tax Court of Canada Rules (General Procedure)
 
-P.C. 1990-2121 1990-9-27
+P.C. 1990-2121 1990-09-27
 
 Whereas, pursuant to subsection 22(3)* of the Tax Court of Canada Act, the rules committee of the Tax Court of Canada published a notice of the proposed revocation of the Tax Review Board Rules, C.R.C., c. 1513, and the Tax Court of Canada Rules of Practice and Procedure for the Award of Costs (Income Tax Act)**, except in respect of any appeals or proceedings instituted before January 1, 1991, and a copy of the proposed Tax Court of Canada Rules (General Procedure) and the proposed Tax Court of Canada Rules (Informal Procedure), substantially in the form annexed hereto, in the Canada Gazette Part I on April 21, 1990, and invited any interested person to make representations to the rules committee with respect thereto;
 
