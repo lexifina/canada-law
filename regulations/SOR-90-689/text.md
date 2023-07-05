@@ -8,7 +8,7 @@ Registration 1990-10-01
 
 General Rules of the Tax Court of Canada Regulating the Practice and Procedure in the Court for Appeals Under Section 28 of the Canada Pension Plan, Revised Statutes Of Canada, 1985, Chapter C-8
 
-P.C. 1990-2124 1990-9-27
+P.C. 1990-2124 1990-09-27
 
 Whereas, pursuant to subsection 22(3)* of the Tax Court of Canada Act, the rules committee of the Tax Court of Canada published a notice of the proposed revocation of the Pension Appeals Board Rules of Procedure (Contributions and Coverage), C.R.C., c. 389, except in respect of any appeals or proceedings instituted before January 1, 1991, and a copy of the proposed Tax Court of Canada Rules of Procedure respecting the Canada Pension Plan, substantially in the form annexed hereto, in the Canada Gazette Part I on April 21, 1990, and invited any interested person to make representations to the rules committee with respect thereto;
 
