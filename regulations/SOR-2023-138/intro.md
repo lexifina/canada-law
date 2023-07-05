@@ -8,7 +8,7 @@ Registration 2023-06-19
 
 Administrative Monetary Penalties (Canada Marine Act) Regulations
 
-P.C. 2023-585 2023-6-16
+P.C. 2023-585 2023-06-16
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Transport, pursuant to section 129.03a of the Canada Marine Actb, makes the annexed Administrative Monetary Penalties (Canada Marine Act) Regulations.
 
