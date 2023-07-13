@@ -8,7 +8,7 @@ Registration 1998-06-18
 
 Federal Book Rebate (GST/HST) Regulations
 
-P.C. 1998-1141 1998-6-18
+P.C. 1998-1141 1998-06-18
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to paragraph (f)a of the definition specified person in subsection 259.1(1) and section 277b of the Excise Tax Act, hereby makes the annexed Federal Book Rebate (GST/HST) Regulations.
 
