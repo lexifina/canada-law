@@ -8,6 +8,6 @@ Registration 2000-06-26
 
 Tobacco Products Information Regulations
 
-P.C. 2000-1039 2000-6-21
+P.C. 2000-1039 2000-06-21
 
 [Repealed, SOR/2023-97, s. 37]
