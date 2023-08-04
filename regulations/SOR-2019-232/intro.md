@@ -8,7 +8,7 @@ Registration 2019-06-21
 
 Special Economic Measures (Nicaragua) Regulations
 
-P.C. 2019-887 2019-6-21
+P.C. 2019-887 2019-06-21
 
 Whereas the Governor in Council is of the opinion that gross and systematic human rights violations have been committed in Nicaragua;
 
