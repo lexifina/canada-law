@@ -8,7 +8,7 @@ Registration 2023-06-19
 
 Squamish Nation Residential Tenancy Regulations
 
-P.C. 2023-582 2023-6-16
+P.C. 2023-582 2023-06-16
 
 Whereas, in accordance with paragraph 5(1)(a) of the First Nations Commercial and Industrial Development Acta, the Minister of Indigenous Services has received a resolution from the council of the Squamish Nation requesting that the Minister recommend to the Governor in Council the making of the annexed Regulations;
 
