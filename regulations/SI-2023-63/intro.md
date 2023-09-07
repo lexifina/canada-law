@@ -8,7 +8,7 @@ Registration 2023-10-11
 
 Order Designating the Inquiry under the name of the Public Inquiry into Foreign Interference in Federal Electoral Processes and Democratic Institutions as a Department and the Prime Minister as the Appropriate Minister
 
-P.C. 2023-883 2023-9-7
+P.C. 2023-883 2023-09-07
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister,
 
