@@ -8,7 +8,7 @@ Registration 2023-09-26
 
 Investments in Permitted Infrastructure Entities Regulations
 
-P.C. 2023-913 2023-9-25
+P.C. 2023-913 2023-09-25
 
 Her Excellency the Governor in Council, on the recommendation of the Minister of Finance, makes the annexed Investments in Permitted Infrastructure Entities Regulations under section 2.2a and paragraphs 494(b)b, 501(e)c, 553(b)d, 554(9)(c)e, 970(b)f and 977(e)g of the Insurance Companies Acth.
 
