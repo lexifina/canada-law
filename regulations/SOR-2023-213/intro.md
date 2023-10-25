@@ -8,7 +8,7 @@ Registration 2023-10-06
 
 Order Exempting Certain Navigable Waters Located in Quebec from the Application of Section 23 of the Canadian Navigable Waters Act
 
-P.C. 2023-1019 2023-10-6
+P.C. 2023-1019 2023-10-06
 
 Whereas the Minister of Transport has received an application to exempt the navigable waters listed in the schedule to the annexed Order from the application of section 23a of the Canadian Navigable Waters Actb;
 
