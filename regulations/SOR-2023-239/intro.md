@@ -8,7 +8,7 @@ Registration 2023-11-09
 
 Order Issuing Directions to the CRTC (Sustainable and Equitable Broadcasting Regulatory Framework)
 
-P.C. 2023-1125 2023-11-9
+P.C. 2023-1125 2023-11-09
 
 Whereas the Minister of Canadian Heritage has, in accordance with subsection 7(6) of the Broadcasting Acta, consulted with the Canadian Radio-television and Telecommunications Commission;
 
