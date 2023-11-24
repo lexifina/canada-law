@@ -900,6 +900,10 @@ Marginal note: July 1, 2020
 
 HAZARD SYMBOL / PICTOGRAMME DE DANGER
 
+[Image: A symbol for a toxic substance, represented by an octagonal border encompassing a skull and crossbones.]
+
 ## SCHEDULE 2 (Subparagraph 28(1)(a)(iii) and paragraph 60(1)(b))
 
 ILLUSTRATION — STANDARD SANS-SERIF TYPE
+
+[Image: The height of the lower case letter x is the x-height. The part of the lower case letter b that is above the x-height is called an ascender. The part of the lower case letter p that is below the x-height is called a descender.]
