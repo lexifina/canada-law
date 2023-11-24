@@ -8,7 +8,7 @@ Registration 2020-06-26
 
 Vaping Products Promotion Regulations
 
-P.C. 2020-488 2020-6-25
+P.C. 2020-488 2020-06-25
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Health, pursuant to section 33a of the Tobacco and Vaping Products Actb, makes the annexed Vaping Products Promotion Regulations.
 
