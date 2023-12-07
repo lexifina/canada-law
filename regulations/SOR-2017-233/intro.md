@@ -8,7 +8,7 @@ Registration 2017-11-03
 
 Justice for Victims of Corrupt Foreign Officials Regulations
 
-P.C. 2017-1346 2017-11-2
+P.C. 2017-1346 2017-11-02
 
 Whereas the Governor in Council is of the opinion that one or more of the circumstances described in subsection 4(2) of the Justice for Victims of Corrupt Foreign Officials Act (Sergei Magnitsky Law)a have occurred;
 
