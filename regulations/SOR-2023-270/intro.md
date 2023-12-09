@@ -8,7 +8,7 @@ Registration 2023-12-08
 
 Order Designating Provinces Under Subsection 6(1) of the Federal Prompt Payment for Construction Work Act
 
-P.C. 2023-1218 2023-12-8
+P.C. 2023-1218 2023-12-08
 
 Whereas, under subsection 6(1) of the Federal Prompt Payment for Construction Work Acta, the Governor in Council is of the opinion, taking into account the criteria set out in section 2 of the Federal Prompt Payment for Construction Work Regulations (Criteria, Time Limits, Interest and Circumstances), that the designated provinces have, by or under their laws, enacted.
 
