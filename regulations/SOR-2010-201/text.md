@@ -8,7 +8,7 @@ Registration 2010-09-23
 
 Passenger Automobile and Light Truck Greenhouse Gas Emission Regulations
 
-P.C. 2010-1162 2010-9-23
+P.C. 2010-1162 2010-09-23
 
 Whereas, pursuant to subsection 332(1)a of the Canadian Environmental Protection Act, 1999b, the Minister of the Environment published in the Canada Gazette, Part I, on April 17, 2010, a copy of the proposed Passenger Automobile and Light Truck Greenhouse Gas Emission Regulations, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
