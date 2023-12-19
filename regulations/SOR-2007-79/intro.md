@@ -8,7 +8,7 @@ Registration 2007-04-19
 
 Fort McKay First Nation Oil Sands Regulations
 
-P.C. 2007-583 2007-4-19
+P.C. 2007-583 2007-04-19
 
 Whereas in accordance with paragraph 5(a) of the First Nations Commercial and Industrial Development Acta the Minister of Indian and Northern Affairs has received a resolution of the council of the Fort McKay First Nation requesting that the Minister recommend to the Governor in Council the making of the annexed Fort McKay First Nation Oil Sands Regulations;
 
