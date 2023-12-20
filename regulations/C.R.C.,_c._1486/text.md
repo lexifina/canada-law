@@ -2480,6 +2480,10 @@ History:
 
 ## SCHEDULE VII (s. 15) Methods of Attaching Sea Connections to Wooden Hulls
 
+[Image: Figure 1 Illustration and specifications of methods of attaching sea connections to wooden hulls as prescribed by the Board]
+
+[Image: Figure 2 Illustration and specifications of methods of attaching sea connections to wooden hulls as prescribed by the Board]
+
 History:
 
 - SOR/79-653, s. 1
@@ -2543,6 +2547,8 @@ History:
     - (d) the timber used shall be of sound durable quality, and of a type and grade that has been proved satisfactory for a fish hold division.
 
   - FIGURE 1 — HORIZONTAL WOOD BOARDS — STEEL UPRIGHTS
+
+  - [Image: Illustration, measurements and specifications for horizontal wood boards - steel uprights]
 
 History:
 
