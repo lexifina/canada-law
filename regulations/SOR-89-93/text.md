@@ -8,7 +8,7 @@ Registration 1989-01-27
 
 Regulations Respecting Fishing in the Province of Ontario
 
-P.C. 1989-68 1989-1-27
+P.C. 1989-68 1989-01-27
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Fisheries and Oceans, pursuant to sections 43* and 79 of the Fisheries Act, is pleased hereby to revoke the Ontario Fishery Regulations, C.R.C., c. 849, and to make the annexed Regulations respecting fishing in the Province of Ontario in substitution therefor.
 
