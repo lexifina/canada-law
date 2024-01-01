@@ -8,7 +8,7 @@ Registration 1997-10-01
 
 Copyright Regulations
 
-P.C. 1997-1422 1997-10-1
+P.C. 1997-1422 1997-10-01
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Industry and the Treasury Board, pursuant to sections 59a and 62b of the Copyright Act, hereby makes the annexed Copyright Regulations.
 
