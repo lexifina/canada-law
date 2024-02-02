@@ -8,7 +8,7 @@ Registration 2024-02-14
 
 Locally Engaged Staff Exclusion Approval Order
 
-P.C. 2024-86 2024-2-2
+P.C. 2024-86 2024-02-02
 
 Her Excellency the Governor General in Council, on the recommendation of the President of the King’s Privy Council for Canada, under subsections 20(1) and (3) of the Public Service Employment Acta, approves
 
