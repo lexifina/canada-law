@@ -8,7 +8,7 @@ Registration 2024-02-15
 
 Special Economic Measures (Guatemala) Regulations
 
-P.C. 2024-130 2024-2-15
+P.C. 2024-130 2024-02-15
 
 Whereas the Governor in Council is of the opinion that gross and systematic human rights violations have been committed in the Republic of Guatemala;
 
