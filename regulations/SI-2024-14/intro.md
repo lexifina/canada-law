@@ -8,7 +8,7 @@ Registration 2024-03-13
 
 Adjustment of Certain Fees in Respect of Publication in the Canada Gazette for the 2019–2020 and 2020–2021 Fiscal Years Remission Order
 
-P.C. 2024-196 2024-3-1
+P.C. 2024-196 2024-03-01
 
 Her Excellency the Governor General in Council, considering that the collection of the amounts is unreasonable, on the recommendation of the Treasury Board and the Minister of Public Works and Government Services, under subsection 23(2.1)a of the Financial Administration Actb, remits the following amounts representing annual adjustments — that should have been made under subsection 17(1) of the Service Fees Actc — to the Canada Gazette insertion fees charged under section 17 of the Department of Public Works and Government Services Actd:
 
