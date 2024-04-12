@@ -8,7 +8,7 @@ Registration 1999-03-18
 
 Canada Small Business Financing Regulations
 
-P.C. 1999-473 1999-3-18
+P.C. 1999-473 1999-03-18
 
 Whereas, pursuant to subsection 14(3) of the Canada Small Business Financing Acta, the Minister of Industry had a copy of the proposed Canada Small Business Financing Regulations, substantially in the annexed form, laid before the House of Commons on March 10, 1999 and laid before the Senate on March 11, 1999;
 
