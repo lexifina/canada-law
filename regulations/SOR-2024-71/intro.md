@@ -8,7 +8,7 @@ Registration 2024-04-19
 
 Bank for International Settlements Privileges and Immunities Order
 
-P.C. 2024-396 2024-4-19
+P.C. 2024-396 2024-04-19
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Foreign Affairs and the Minister of Finance, makes the annexed Bank for International Settlements Privileges and Immunities Order under section 5a and subsection 13(1)b of the Foreign Missions and International Organizations Actc.
 
