@@ -8,6 +8,6 @@ Registration 2024-03-25
 
 Fourth Session of the Intergovernmental Negotiating Committee on Plastic Pollution (Ottawa 2024 – INC-4) Privileges and Immunities Order
 
-P.C. 2024-251 2024-3-25
+P.C. 2024-251 2024-03-25
 
 [Repealed by operation of law, 1991, c. 41, s. 5]
