@@ -8,7 +8,7 @@ Registration 2024-05-31
 
 Royal Canadian Mounted Police (Dependants) Pension Fund Increase in Benefits Order
 
-P.C. 2024-630 2024-5-31
+P.C. 2024-630 2024-05-31
 
 Whereas it appears from a report made under section 56 of the Royal Canadian Mounted Police Pension Continuation Acta that the Royal Canadian Mounted Police (Dependants) Pension Fund is substantially in excess of the amount required to make adequate provision for the prospective payments to be made out of it;
 
