@@ -8,7 +8,7 @@ Registration 2021-08-12
 
 Exemptions from and Modifications to Hours of Work Provisions Regulations
 
-P.C. 2021-870 2021-8-11
+P.C. 2021-870 2021-08-11
 
 Whereas the Governor in Council is of the opinion that the application of certain provisions of Division I of Part III of the Canada Labour Codea, without modification, to certain classes of employees who are employed in or in connection with the operation of certain industrial establishments would be or is unduly prejudicial to the interests of the employees in those classes or would be or is seriously detrimental to the operation of those industrial establishments;
 
