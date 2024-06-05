@@ -8,7 +8,7 @@ Registration 2024-05-27
 
 Order Exempting Kapisikama Lake, Located in Quebec, from the Application of Section 23 of the Canadian Navigable Waters Act
 
-P.C. 2024-578 2024-5-24
+P.C. 2024-578 2024-05-24
 
 Whereas the Minister of Transport has received an application to exempt Kapisikama Lake, located in Quebec, from the application of section 23a of the Canadian Navigable Waters Actb;
 
