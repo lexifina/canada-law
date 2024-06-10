@@ -8,7 +8,7 @@ Registration 2024-06-10
 
 CTMA Ranger Remission Order
 
-P.C. 2024-658 2024-6-10
+P.C. 2024-658 2024-06-10
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, makes the annexed CTMA Ranger Remission Order under section 115a of the Customs Tariffb.
 
