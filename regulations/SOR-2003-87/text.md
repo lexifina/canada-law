@@ -8,6 +8,6 @@ Registration 2003-03-04
 
 Endeavour Hydrothermal Vents Marine Protected Area Regulations
 
-P.C. 2003-283 2003-3-4
+P.C. 2003-283 2003-03-04
 
 [Repealed, SOR/2024-122, s. 9]
