@@ -8,7 +8,7 @@ Registration 2024-06-21
 
 Form of Proxy (Banks and Bank Holding Companies) Regulations, 2023
 
-P.C. 2024-805 2024-6-21
+P.C. 2024-805 2024-06-21
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, makes the annexed Form of Proxy (Banks and Bank Holding Companies) Regulations, 2023 under section 156.071a of the Bank Actb.
 
