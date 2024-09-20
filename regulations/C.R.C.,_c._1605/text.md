@@ -5298,6 +5298,8 @@ where
 
 - is the standard deviation of the sample, calculated as follows:
 
+- [Image: s equals the square root of the quotient of the sum of the squared differences of x minus the mean of x divided by the difference of n minus 1]
+
 - Σ(x-x)2
 
 - is the sum of the squared differences between the sample mean and the net quantity of each unit in the sample.
