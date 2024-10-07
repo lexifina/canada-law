@@ -8,7 +8,7 @@ Registration 1992-06-24
 
 Regulations Prescribing Fees in Respect of Goods Imported as Mail and the Circumstances in Which the Goods Are not Charged with the Prescribed Fee
 
-P.C. 1992-1433 1992-6-24
+P.C. 1992-1433 1992-06-24
 
 Whereas, pursuant to paragraph 164(4)(a.2)* of the Customs Act**, the making of Regulations prescribing fees in respect of goods imported as mail and the circumstances in which the goods are not charged with the prescribed fee that are set out in the schedule hereto give effect in whole or in part to a public announcement made on June 23, 1992;
 
