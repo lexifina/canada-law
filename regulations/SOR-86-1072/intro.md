@@ -8,7 +8,7 @@ Registration 1986-11-06
 
 Duty Free Shop Regulations
 
-P.C. 1986-2530 1986-11-6
+P.C. 1986-2530 1986-11-06
 
 Whereas, pursuant to subsection 164(3) of the Customs Act*, a copy of proposed Regulations respecting duty free shops, substantially in the form annexed hereto, was published in the Canada Gazette Part I on April 26, 1986 and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of National Revenue with respect thereto;
 
