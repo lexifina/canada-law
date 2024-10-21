@@ -8,7 +8,7 @@ Registration 1986-11-06
 
 Transportation of Goods Regulations
 
-P.C. 1986-2484 1986-11-6
+P.C. 1986-2484 1986-11-06
 
 Whereas, pursuant to subsection 164(3) of the Customs Act*, a copy of proposed Regulations respecting the transportation of goods, substantially in the form annexed hereto, was published in the Canada Gazette Part I, on March 15, 1986 and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of National Revenue with respect thereto;
 
