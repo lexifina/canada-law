@@ -8,7 +8,7 @@ Registration 1986-09-18
 
 Storage of Goods Regulations
 
-P.C. 1986-2177 1986-9-18
+P.C. 1986-2177 1986-09-18
 
 Whereas, pursuant to subsection 164(3) of the Customs Act, a copy of proposed Regulations, substantially in the form annexed hereto, was published in the Canada Gazette Part I on March 22, 1986 and a reasonable opportunity was thereby afforded to interested persons to make representations with respect thereto to the Minister of national Revenue;
 
