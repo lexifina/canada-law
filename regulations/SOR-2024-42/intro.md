@@ -8,7 +8,7 @@ Registration 2024-03-01
 
 Financial Security (Electronic Means) Regulations
 
-P.C. 2024-194 2024-3-1
+P.C. 2024-194 2024-03-01
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Public Safety and Emergency Preparedness, makes the annexed Financial Security (Electronic Means) Regulations under paragraph 8.6(1)(a)a and subsection 166(1)b of the Customs Actc.
 
