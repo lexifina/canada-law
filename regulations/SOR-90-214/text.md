@@ -8,7 +8,7 @@ Registration 1990-03-29
 
 Regulations Respecting Fishing in the Province of Quebec
 
-P.C. 1990-585 1990-3-29
+P.C. 1990-585 1990-03-29
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Fisheries and Oceans, pursuant to sections 8 and 43* of the Fisheries Act, is pleased hereby to revoke the Quebec Fishery Regulations, C.R.C., c. 852, and to make the annexed Regulations respecting fishing in the Province of Quebec, in substitution therefor, effective April 1, 1990.
 
