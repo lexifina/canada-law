@@ -8,7 +8,7 @@ Registration 2011-03-25
 
 Deposit-Type Instruments Regulations
 
-P.C. 2011-508 2011-3-25
+P.C. 2011-508 2011-03-25
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to sections 458.3a, 459.4b, 575.1c and 576.2d of the Bank Acte, sections 385.252f and 385.28g of the Cooperative Credit Associations Acth and sections 443.2i and 444.3j of the Trust and Loan Companies Actk, hereby makes the annexed Deposit Type Instruments Regulations.
 
