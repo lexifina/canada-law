@@ -8,6 +8,6 @@ Registration 1995-02-21
 
 Regulations Respecting Petroleum Installations Used in Areas Offshore Newfoundland under the Canada-Newfoundland Atlantic Accord Implementation Act
 
-P.C. 1995-257 1995-2-21
+P.C. 1995-257 1995-02-21
 
 [Repealed, SOR/2024-25, s. 208]
