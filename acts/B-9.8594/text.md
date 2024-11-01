@@ -1398,7 +1398,7 @@ Marginal note: Election within six months
 
 ## SCHEDULE 1 (Subsection 329(1))
 
-SCHEDULE I(Subsection 12(2))
+SCHEDULE I (Subsection 12(2))
 
 Table of Weeks of Benefits
 
@@ -1490,7 +1490,7 @@ Number of hours of insurable employment in qualifying period | 6% and under | Mo
 
 ## SCHEDULE 2 (Subsection 329(2))
 
-SCHEDULE I(Subsection 12(2))
+SCHEDULE I (Subsection 12(2))
 
 Table of Weeks of Benefits
 
@@ -1582,7 +1582,7 @@ Number of hours of insurable employment in qualifying period | 6% and under | Mo
 
 ## SCHEDULE 3 (Section 330)
 
-SCHEDULE V(Subsection 12(2.3))
+SCHEDULE V (Subsection 12(2.3))
 
 Table of Weeks of Benefits — Seasonal Workers
 
@@ -1672,7 +1672,7 @@ Number of hours of insurable employment in qualifying period | 6% and under | Mo
 
 1820– | 41 | 43 | 45 | 45 | 45 | 45 | 45 | 45 | 45 | 45 | 45 | 45
 
-SCHEDULE VI(Paragraph 12(2.3)(b))Regions for the Purpose of Benefits for Seasonal Workers
+SCHEDULE VI (Paragraph 12(2.3)(b)) Regions for the Purpose of Benefits for Seasonal Workers
 
 Interpretation
 
@@ -1770,7 +1770,7 @@ Yukon
 
 ## SCHEDULE 4 (Section 358)
 
-SCHEDULE(Paragraphs 8(2)(b) and (7)(b) and 12(5)(a))
+SCHEDULE (Paragraphs 8(2)(b) and (7)(b) and 12(5)(a))
 
 Insurable Earnings Entrance Requirement for Fishers
 
