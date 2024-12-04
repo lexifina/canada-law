@@ -1,6 +1,10 @@
 ## SCHEDULE I (Subsection 2(1))
 
-### PART I Town of Banff SOR/2024-230, s. 54(F)
+### PART I Town of Banff
+
+History:
+
+- SOR/2024-230, s. 54(F)
 
 All those lands shown on plan number 82414 in the Canada Lands Survey Records at Ottawa, a copy of which is filed at the Land Titles Office for the South Alberta Land Registration District as plan number 9911462.
 
