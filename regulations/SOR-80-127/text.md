@@ -8,7 +8,7 @@ Registration 1980-02-11
 
 National Parks of Canada Camping Regulations
 
-P.C. 1980-418 1980-2-8
+P.C. 1980-418 1980-02-08
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of the Environment, pursuant to subsection 7(1) of the National Parks Act, is pleased hereby to revoke the National Parks Camping Regulations, C.R.C., c. 1116, and to make the annexed Regulations governing the use of public lands in the National Parks of Canada for camping purposes, in substitution therefor.
 
