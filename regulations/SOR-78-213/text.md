@@ -8,7 +8,7 @@ Registration 1978-03-03
 
 General Regulations for the Control and Management of National Parks
 
-P.C. 1978-596 1978-3-2
+P.C. 1978-596 1978-03-02
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Indian Affairs and Northern Development, pursuant to subsection 7(1) of the National Parks Act, is pleased hereby to revoke the National Parks General Regulations made by Order in Council P.C. 1954-1918 of 8th December, 19541, as amended2, and to make the annexed General Regulations for the control and management of National Parks.
 
