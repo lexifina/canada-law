@@ -8,7 +8,7 @@ Registration 2021-03-21
 
 Special Economic Measures (People’s Republic of China) Regulations
 
-P.C. 2021-176 2021-3-21
+P.C. 2021-176 2021-03-21
 
 Whereas the Administrator in Council is of the opinion that gross and systematic human rights violations have been committed in the People’s Republic of China;
 
