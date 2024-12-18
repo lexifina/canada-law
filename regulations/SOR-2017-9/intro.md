@@ -8,7 +8,7 @@ Registration 2017-02-03
 
 Pest Control Products Fees and Charges Regulations
 
-P.C. 2017-79 2017-2-3
+P.C. 2017-79 2017-02-03
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Health and the Treasury Board, hereby makes the annexed Pest Control Products Fees and Charges Regulations pursuant to
 
