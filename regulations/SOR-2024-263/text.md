@@ -224,6 +224,8 @@ Marginal note: Electricity generation capacity
 
 - (6) If, during a calendar year in which a unit is subject to an emission limit under subsection 9(1), the maximum gross power or maximum continuous rating of the unit changes, the unit’s electricity generation capacity for that calendar year is determined by the formula
 
+- [Image: The sum of the products of Ci and Di divided by N for each period “i” of a calendar year.]
+
 - where
 
   - i
@@ -644,6 +646,8 @@ Marginal note: Combustion of biomass
 
   - is the volume of CO2 emissions from the combustion of fossil fuel in the unit during the calendar year, expressed in m3 at standard conditions and determined by the formula
 
+  - [Image: The sum of the products resulting from the multiplication of Qi, Fc,i and HHVi for each fossil fuel type “i”.]
+
   - where
 
     - i
@@ -671,6 +675,8 @@ Marginal note: Combustion of biomass
   - VT
 
   - is the volume of CO2 emissions resulting from combustion of fossil fuel and biomass in the unit during the calendar year, expressed in m3 at standard conditions and determined by the formula
+
+  - [Image: The sum of the products of 0.01, CO2w,t and Qw,t for each hour “t”.]
 
   - where
 
@@ -756,6 +762,8 @@ Marginal note: Units sharing CEMS
 
 17 If a unit is located at a facility where there are one or more other units and a CEMS measures emissions from that unit and at least one other unit at a common stack rather than at the exhaust duct of each unit that shares the common stack, the quantity of CO2 emissions attributed to that unit is determined, based on the ratio of the heat input of that unit to the total heat input of all the units sharing the common stack, by the formula
 
+[Image: The product of the multiplication of E and the quotient of the following two sums: the sum of the product resulting from the multiplication of Quj and HHVuj for each fuel type “j” combusted in that unit “u” during the calendar year and the sum, for each unit “i” that shares a common stack, of the sum of the product resulting from the multiplication of Qij and HHVij for each fuel type “j” combusted during the calendar year.]
+
 where
 
 - j
@@ -827,6 +835,8 @@ The following provision is not in force.
 Marginal note: Quantification
 
 19 For the purposes of paragraphs 12(3)(c) and (d), the quantity of CO2 emissions from the combustion of fossil fuel in a unit during a calendar year is determined by the formula
+
+[Image: Es plus the sum of Ei for each fossil fuel “i” combusted in the unit during the calendar year.]
 
 where
 
@@ -980,6 +990,8 @@ Marginal note: Measured carbon content
 
 - (4) The weighted average CCA referred to in paragraphs (1)(a) to (c) is determined by the formula
 
+- [Image: The quotient of the following two sums: the sum of the product resulting from the multiplication of Qi and CCi for each sampling period “i” and the sum of Qi for each sampling period “i”.]
+
 - where
 
   - i
@@ -1043,6 +1055,8 @@ where
 - Hpnet
 
 - is the net quantity of useful thermal energy, expressed in GJ, determined by the formula
+
+- [Image: The sum of the products of houti and Mouti for each heat stream “i” minus the sum of the products of hinj and Minj for each heat stream “j”, summed for all time periods.]
 
 - where
 
@@ -1167,6 +1181,8 @@ Marginal note: Emissions — hydrogen, ammonia or steam (Eext)
 - The following provision is not in force.
 
 - 24 (1) The quantity of CO2 emissions from the production of the hydrogen, ammonia or steam used by a unit to generate electricity during a calendar year is determined by the formula
+
+- [Image: The sum of the multiplication of Qk by the quotient of Ek and Pk, summed for each stream “k” of hydrogen, ammonia and steam.]
 
 - where
 
@@ -1333,6 +1349,8 @@ Marginal note: Emissions during deduction period (Eec)
 - The following provision is not in force.
 
 - 27 (1) The quantity referred to in the description of Eec in subsection 12(1) is determined by the formula
+
+- [Image: The sum, for each deduction period “i”, of Eu minus Eth, minus Eint, minus Eccs, plus Eext.]
 
 - where
 
@@ -2282,7 +2300,7 @@ Marginal note: January 1, 2025
 
 The following schedule is not in force.
 
-SCHEDULE 3(Subsection 16(1) and section 17)
+SCHEDULE 3 (Subsection 16(1) and section 17)
 
 List of Fuels and Default Higher Heating Value
 
@@ -2366,7 +2384,7 @@ Item | Fuel type | Default higher heating value | Units
 
 The following schedule is not in force.
 
-SCHEDULE 4(Paragraph 18(3)(a))CEMS Report — Information Required
+SCHEDULE 4 (Paragraph 18(3)(a)) CEMS Report — Information Required
 
 - The following provision is not in force.
 
@@ -2414,7 +2432,7 @@ SCHEDULE 4(Paragraph 18(3)(a))CEMS Report — Information Required
 
 The following schedule is not in force.
 
-SCHEDULE 5(Paragraph 20(3)(g) and subsections 38(2), 39(1) and 40(1))Emissions Report — Information Required
+SCHEDULE 5 (Paragraph 20(3)(g) and subsections 38(2), 39(1) and 40(1)) Emissions Report — Information Required
 
 - The following provision is not in force.
 
@@ -2678,7 +2696,7 @@ SCHEDULE 5(Paragraph 20(3)(g) and subsections 38(2), 39(1) and 40(1))Emissions R
 
 The following schedule is not in force.
 
-SCHEDULE 6(Subsections 28(7), 29(4), 33(3), 38(8), 41(1) and 42(1))Reconciliation Report — Information Required
+SCHEDULE 6 (Subsections 28(7), 29(4), 33(3), 38(8), 41(1) and 42(1)) Reconciliation Report — Information Required
 
 - The following provision is not in force.
 
