@@ -8,7 +8,7 @@ Registration 2024-05-31
 
 Criminal Interest Rate Regulations
 
-P.C. 2024-625 2024-5-31
+P.C. 2024-625 2024-05-31
 
 Whereas the Minister of Justice has, in accordance with subsections 347.01(2)a and 347.1(2.1)b of the Criminal Codec, consulted with the Minister of Finance with respect to the annexed Regulations;
 
