@@ -8,7 +8,7 @@ Registration 2019-06-25
 
 Patent Rules
 
-P.C. 2019-917 2019-6-22
+P.C. 2019-917 2019-06-22
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Industry, pursuant to section 12a and subsection 20(18) of the Patent Actb and section 12c of that Act as it read immediately before October 1, 1989, makes the annexed Patent Rules.
 
