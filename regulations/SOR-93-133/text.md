@@ -8,7 +8,7 @@ Registration 1993-03-12
 
 Regulations Respecting a Notice of Compliance Pertaining to Patented Medicines
 
-P.C. 1993-502 1993-3-12
+P.C. 1993-502 1993-03-12
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Consumer and Corporate Affairs, pursuant to subsection 55.2(4)* of the Patent Act, is pleased hereby to make the annexed Regulations respecting a notice of compliance pertaining to patented medicines.
 
