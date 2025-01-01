@@ -8,7 +8,7 @@ Registration 2023-10-06
 
 General Preferential Tariff Withdrawal and Extension (2023 GPT Review) Order
 
-P.C. 2023-1013 2023-10-6
+P.C. 2023-1013 2023-10-06
 
 Whereas the Governor in Council is of the opinion that Lebanon and Tunisia are developing countries;
 
