@@ -8,7 +8,7 @@ Registration 1994-11-07
 
 Patented Medicines Regulations
 
-P.C. 1994-1819 1994-11-1
+P.C. 1994-1819 1994-11-01
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of National Health and Welfare, pursuant to section 101* of the Patent Act, is pleased hereby to revoke the Patented Medicines Regulations, made by Order in Council P.C. 1988-2013 of September 15, 1988**, and to make the annexed Regulations specifying the information to be provided relating to patented medicines and patentees’ revenues and research and development expenditures, in substitution therefor.
 
