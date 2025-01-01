@@ -8,7 +8,7 @@ Registration 2013-11-08
 
 Motor Vehicle Tire Safety Regulations
 
-P.C. 2013-1151 2013-11-7
+P.C. 2013-1151 2013-11-07
 
 Whereas, pursuant to subsection 11(3) of the Motor Vehicle Safety Acta, a copy of the proposed Motor Vehicle Tire Safety Regulations, substantially in the form set out in the annexed Regulations, was published in the Canada Gazette, Part I, on February 11, 2012 and a reasonable opportunity was afforded to interested persons to make representations to the Minister of Transport with respect to the proposed Regulations;
 
@@ -1000,7 +1000,11 @@ Marginal note: Publication date
 
 ## SCHEDULE 1 (Paragraphs 6(3)(a) and (6)(a), subsection 7(1), paragraph 7(3)(a) and subparagraph 7(3)(b)(i)) National Safety Mark and Tire Identification Numbers
 
+[Image: Symbol for the national safety mark, consisting of the top half of a maple leaf attached to the bottom half of a circle.]
+
 Figure 1 — National Safety Mark
+
+[Image: Diagram showing the groups of symbols that make up the tire identification number, with the tire identification number dimensions and symbol specifications.]
 
 Figure 2 — Tire Identification Number
 
@@ -1011,6 +1015,8 @@ Figure 2 — Tire Identification Number
 - 2 The tire identification number must be in Futura Bold, Modified, Condensed characters or in Gothic characters.
 
 - 3 This drawing is not to scale.
+
+[Image: Diagram showing the location of the tire identification number and the national safety mark on the sidewall of a tire, with the tire identification number dimensions and symbol specifications.]
 
 Figure 3 — Location of Tire Identification Number and National Safety Mark
 
