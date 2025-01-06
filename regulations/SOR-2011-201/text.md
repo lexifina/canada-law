@@ -8,6 +8,6 @@ Registration 2011-09-30
 
 Financing Secured by Other Revenues Regulations
 
-P.C. 2011-1105 2011-9-29
+P.C. 2011-1105 2011-09-29
 
 [Repealed, SOR/2024-255, s. 29]
