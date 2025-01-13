@@ -8,7 +8,7 @@ Registration 1988-08-25
 
 Regulations Respecting Letter Mail
 
-P.C. 1988-1697 1988-8-25
+P.C. 1988-1697 1988-08-25
 
 Whereas a copy of proposed Regulations respecting first class mail, substantially in the form annexed hereto, was published in the Canada Gazette Part I on May 14, 1988 and a reasonable opportunity was thereby afforded to interested persons to make representations to the Minister of Consumer and Corporate Affairs with respect thereto;
 
