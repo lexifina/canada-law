@@ -8,7 +8,7 @@ Registration 2020-09-28
 
 Special Economic Measures (Belarus) Regulations
 
-P.C. 2020-687 2020-9-28
+P.C. 2020-687 2020-09-28
 
 Whereas the Governor in Council is of the opinion that gross and systematic human rights violations have been committed in Belarus;
 
