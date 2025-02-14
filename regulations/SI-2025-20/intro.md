@@ -8,7 +8,7 @@ Registration 2025-02-26
 
 Exclusion Approval Order for Certain Former Members of the Canadian Forces
 
-P.C. 2025-98 2025-2-14
+P.C. 2025-98 2025-02-14
 
 Her Excellency the Governor General in Council, on the recommendation of the President of the King’s Privy Council for Canada, under section 20 of the Public Service Employment Acta, approves the exclusion, by the Public Service Commission, from the application of section 35.11b of that Act of persons who
 
