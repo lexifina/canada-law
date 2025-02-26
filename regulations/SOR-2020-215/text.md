@@ -8,6 +8,6 @@ Registration 2020-10-02
 
 Special Economic Measures (Belarus) Permit Authorization Order
 
-P.C. 2020-780 2020-10-2
+P.C. 2020-780 2020-10-02
 
 [Repealed, SOR/2025-49, s. 1]
