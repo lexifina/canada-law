@@ -8,6 +8,6 @@ Registration 2021-03-24
 
 Special Economic Measures (People’s Republic of China) Permit Authorization Order
 
-P.C. 2021-180 2021-3-23
+P.C. 2021-180 2021-03-23
 
 [Repealed, SOR/2025-49, s. 1]
