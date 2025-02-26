@@ -8,6 +8,6 @@ Registration 2022-11-03
 
 Special Economic Measures (Haiti) Permit Authorization Order
 
-P.C. 2022-1191 2022-11-3
+P.C. 2022-1191 2022-11-03
 
 [Repealed, SOR/2025-49, s. 1]
