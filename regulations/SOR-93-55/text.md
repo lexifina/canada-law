@@ -8,7 +8,7 @@ Registration 1993-02-04
 
 Regulations Respecting Fishing in the Provinces of Nova Scotia, New Brunswick and Prince Edward Island and in Adjacent Tidal Waters
 
-P.C. 1993-188 1993-2-4
+P.C. 1993-188 1993-02-04
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Fisheries and Oceans, pursuant to sections 8, 43* and 46 of the Fisheries Act, is pleased hereby to revoke the Nova Scotia Fishery Regulations, C.R.C., c. 848, the New Brunswick Fishery Regulations, C.R.C., c. 844, and the Prince Edward Island Fishery Regulations, C.R.C., c. 850, and to make the annexed Regulations respecting fishing in the provinces of Nova Scotia, New Brunswick and Prince Edward Island and in adjacent tidal waters, in substitution therefor, effective February 24, 1993.
 
