@@ -8,7 +8,7 @@ Registration 2001-05-10
 
 Selected Listed Financial Institutions Attribution Method (GST/HST) Regulations
 
-P.C. 2001-828 2001-5-10
+P.C. 2001-828 2001-05-10
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to paragraph 225.2(1)(d)a, paragraph (a)a of the description of A in subsection 225.2(2), the description of Ca in that subsection, paragraph (a)a of the description of F in that subsection, the description of Ga in that subsection, subsection 228(2.2)b, the description of Dc in subparagraph 237(5)(b)(ii), section 277d, the description of De in subparagraph 363(2)(a)(ii), the description of De in paragraph 363(2)(b), the description of Fe in subparagraph 363(2)(c)(ii) and the description of Fe in paragraph 363(2)(d) of the Excise Tax Act, hereby makes the annexed Selected Listed Financial Institutions Attribution Method (GST/HST) Regulations.
 
