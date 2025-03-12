@@ -8,7 +8,7 @@ Registration 2016-08-05
 
 Cannabis Exemption (Food and Drugs Act) Regulations
 
-P.C. 2016-744 2016-8-5
+P.C. 2016-744 2016-08-05
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Health, pursuant to paragraph 30(1)(j) of the Food and Drugs Acta, makes the annexed Cannabis Exemption (Food and Drugs Act) Regulations.
 
