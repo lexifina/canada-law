@@ -564,13 +564,21 @@ COMMENCING at the easternmost point in the shore of Kendall Island, THENCE, in a
 
 15 [Repealed, SOR/2025-99, s. 7]
 
-### PART XI Quebec and Nunavut SOR/2025-99, s. 8
+### PART XI Quebec and Nunavut
+
+History:
+
+- SOR/2025-99, s. 8
 
 Boatswain Bay Bird Sanctuary
 
 All and singular that certain parcel or tract of land and premises covered at high tide by the waters of Boatswain Bay, which is situated on the east side of James Bay between Rupert Bay and the mouth of the East-Main River and is bounded, on the side towards James Bay, by a straight line connecting the western extremity of Neck-of-land Point and the northern extremity of the mainland point at the southwest end of Boatswain Bay and north of Mount Sherrick, all as shown on Canadian Hydrographic Chart Number 5800, together with all waters overlying the area above described and all islands, shoals, and rocks in Boatswain Bay, and together with all lands, marshes, and inland waters situated in the District of Mistassini, Province of Quebec, within two miles of any part of Boatswain Bay at high tide.
 
-### PART XII Ontario and Nunavut SOR/2025-99, s. 9
+### PART XII Ontario and Nunavut
+
+History:
+
+- SOR/2025-99, s. 9
 
 Hannah Bay Bird Sanctuary
 
