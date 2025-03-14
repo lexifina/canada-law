@@ -8,7 +8,7 @@ Registration 2025-03-26
 
 Order Transferring from the Minister of Indigenous Services to the Minister of Industry the Powers, Duties and Functions in Relation to the Federal Economic Development Agency for Northern Ontario
 
-P.C. 2025-407 2025-3-14
+P.C. 2025-407 2025-03-14
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, under paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, transfers from the Minister of Indigenous Services to the Minister of Industry the powers, duties and functions of the Minister of Indigenous Services with respect to the Federal Economic Development Agency for Northern Ontario.
 
