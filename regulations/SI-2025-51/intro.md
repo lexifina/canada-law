@@ -8,7 +8,7 @@ Registration 2025-03-26
 
 Order Designating the Leader of the Government in the House of Commons To Be the Minister Referred to in the Federal Public Sector Labour Relations and Employment Board Act and as the Minister for the Purposes of the Federal Public Sector Labour Relations Act
 
-P.C. 2025-432 2025-3-14
+P.C. 2025-432 2025-03-14
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister,
 
