@@ -8,7 +8,7 @@ Registration 2025-03-26
 
 Order Designating the Leader of the Government in the House of Commons as the Minister for the Purposes of the Electoral Boundaries Readjustment Act
 
-P.C. 2025-436 2025-3-14
+P.C. 2025-436 2025-03-14
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, under the definition Minister in subsection 2(1) of the Electoral Boundaries Readjustment Acta,
 
