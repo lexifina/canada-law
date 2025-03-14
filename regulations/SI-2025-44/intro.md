@@ -8,7 +8,7 @@ Registration 2025-03-26
 
 Order Designating the Minister of Employment and Social Development as the Minister for the Purposes of the Accessible Canada Act
 
-P.C. 2025-424 2025-3-14
+P.C. 2025-424 2025-03-14
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, under section 4 of the Accessible Canada Acta,
 
