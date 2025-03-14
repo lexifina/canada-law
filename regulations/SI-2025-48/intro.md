@@ -8,7 +8,7 @@ Registration 2025-03-26
 
 Order Designating the Minister of Industry as the Designated Minister for the purposes of the Business Development Bank of Canada Act and as the appropriate Minister with respect to the Business Development Bank of Canada for the purposes of the Financial Administration Act
 
-P.C. 2025-429 2025-3-14
+P.C. 2025-429 2025-03-14
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, under the definition Designated Minister in section 2 of the Business Development Bank of Canada Acta, paragraph (d) of the definition appropriate Minister in section 2 of the Financial Administration Actb and subparagraph (a)(ii) of the definition appropriate Minister in subsection 83(1) of the Financial Administration Actb,
 
