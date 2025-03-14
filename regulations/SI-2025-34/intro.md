@@ -8,7 +8,7 @@ Registration 2025-03-26
 
 Order Transferring from the Minister of Public Safety and Emergency Preparedness to the Minister for International Trade the Control and Supervision of the Canadian Intergovernmental Conference Secretariat
 
-P.C. 2025-413 2025-3-14
+P.C. 2025-413 2025-03-14
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, under paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, transfers from the Minister of Public Safety and Emergency Preparedness to the Minister for International Trade the control and supervision of that portion of the federal public administration known as the Canadian Intergovernmental Conference Secretariat.
 
