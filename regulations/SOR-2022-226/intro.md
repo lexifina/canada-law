@@ -8,7 +8,7 @@ Registration 2022-11-03
 
 Special Economic Measures (Haiti) Regulations
 
-P.C. 2022-1190 2022-11-3
+P.C. 2022-1190 2022-11-03
 
 Whereas the Governor in Council is of the opinion that the situation in the Republic of Haiti constitutes a grave breach of international peace and security that has resulted or is likely to result in a serious international crisis;
 
