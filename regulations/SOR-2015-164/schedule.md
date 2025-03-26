@@ -1,6 +1,6 @@
 ## SCHEDULE (Subsection 9(2))
 
-Employment and Social Development Canada | Emploi et Développement social Canada | (For Labour Program use only) Department File No. Regional Office
+[Image: Image of Canadian flag] | Employment and Social Development Canada | Emploi et Développement social Canada | (For Labour Program use only) Department File No. Regional Office
 
 ##### WORK PLACE COMMITTEE REPORT
 
@@ -68,7 +68,7 @@ Name of employer chairperson
 
 Signature | Date
 
-ESDC LAB1058 E
+ESDC LAB1058 E | [Image: Canadian flag]
 
 History:
 
