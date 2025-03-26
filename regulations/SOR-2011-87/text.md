@@ -8,7 +8,7 @@ Registration 2011-03-25
 
 Aviation Occupational Health and Safety Regulations
 
-P.C. 2011-451 2011-3-25
+P.C. 2011-451 2011-03-25
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Labour and the Minister of Transport, pursuant to sections 125a, 125.1b, 125.2c, 126d and 157e of the Canada Labour Codef, hereby makes the annexed Aviation Occupational Health and Safety Regulations.
 
@@ -1978,7 +1978,7 @@ History:
 
 ## SCHEDULE 1 (Subsection 10.6(1))
 
-Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED Department File No. Regional or District Office
+[Image: Image of Canadian flag] | Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED Department File No. Regional or District Office
 
 ###### HAZARDOUS OCCURRENCE INVESTIGATION REPORT
 
@@ -2032,7 +2032,7 @@ Work place committee's or health and safety representative's comments
 
 Signature | Date
 
-ESDC LAB1070 E
+ESDC LAB1070 E | [Image: Canadian flag]
 
 History:
 
@@ -2040,7 +2040,7 @@ History:
 
 ## SCHEDULE 2 (Subsection 10.7(2))
 
-Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED
+[Image: Image of Canadian flag] | Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED
 
 Reporting Year:
 
@@ -2072,7 +2072,7 @@ Comments:
 
 Comments:
 
-ESDC-NHQ LAB1195 E
+ESDC-NHQ LAB1195 E | [Image: Canadian flag]
 
 History:
 
