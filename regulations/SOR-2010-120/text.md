@@ -8,7 +8,7 @@ Registration 2010-06-03
 
 Maritime Occupational Health and Safety Regulations
 
-P.C. 2010-707 2010-6-3
+P.C. 2010-707 2010-06-03
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Labour and the Minister of Transport, pursuant to section 157a of the Canada Labour Codeb, hereby makes the annexed Maritime Occupational Health and Safety Regulations.
 
