@@ -8,7 +8,7 @@ Registration 1986-03-13
 
 Canada Occupational Health and Safety Regulations
 
-P.C. 1986-616 1986-3-13
+P.C. 1986-616 1986-03-13
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Labour, pursuant to sections 82* and 83* and subsection 106(1)* of the Canada Labour Code, is pleased hereby to revoke
 
@@ -6512,7 +6512,7 @@ History:
 
 ## SCHEDULE I (Subsection 15.8(1))
 
-Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED Department File No. Regional or District Office
+[Image: Image of Canadian flag] | Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED Department File No. Regional or District Office
 
 ###### HAZARDOUS OCCURRENCE INVESTIGATION REPORT
 
@@ -6566,7 +6566,7 @@ Work place committee's or health and safety representative's comments
 
 Signature | Date
 
-ESDC LAB1070 E
+ESDC LAB1070 E | [Image: Canadian flag]
 
 History:
 
@@ -6578,7 +6578,7 @@ History:
 
 ## SCHEDULE II (Subsection 15.10(2))
 
-Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED
+[Image: Image of Canadian flag] | Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED
 
 Reporting Year:
 
@@ -6610,7 +6610,7 @@ Comments:
 
 Comments:
 
-ESDC-NHQ LAB1009 E
+ESDC-NHQ LAB1009 E | [Image: Canadian flag]
 
 History:
 
@@ -8324,6 +8324,8 @@ History:
 
 Diver’s Flag
 
+[Image: Image of diver’s flag showing a rectangular flag that has a white diagonal stripe extending from the tip of the hoist to the bottom of the flag.]
+
 Red rectangle with white diagonal stripe
 
 History:
@@ -8333,6 +8335,8 @@ History:
 ## SCHEDULE II (Sections 18.1 and 18.18)
 
 International Code Flag A
+
+[Image: Image of International Code Flag A showing a flag that has a white rectangle with dark tails.]
 
 White rectangle with dark blue tails
 
