@@ -8,7 +8,7 @@ Registration 1987-03-26
 
 On Board Trains Occupational Health and Safety Regulations
 
-P.C. 1987-586 1987-3-26
+P.C. 1987-586 1987-03-26
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Labour, pursuant to sections 82* and 83* and subsection 106(2)* of the Canada Labour Code, is pleased hereby to approve the annexed Regulations respecting occupational safety and health of employees on trains while in operation made under Part IV of the Canada Labour Code by the Minister of Labour on the recommendation of the Canadian Transport Commission, effective April 2, 1987.
 
@@ -2562,7 +2562,7 @@ History:
 
 ## SCHEDULE I (Subsection 11.7(1))
 
-Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED Department File No. Regional or District Office
+[Image: Image of Canadian flag] | Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED Department File No. Regional or District Office
 
 ###### HAZARDOUS OCCURRENCE INVESTIGATION REPORT
 
@@ -2616,7 +2616,7 @@ Work place committee's or health and safety representative's comments
 
 Signature | Date
 
-ESDC LAB1070 E
+ESDC LAB1070 E | [Image: Canadian flag]
 
 History:
 
@@ -2632,7 +2632,7 @@ History:
 
 ## SCHEDULE III (Section 11.8)
 
-Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED
+[Image: Image of Canadian flag] | Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED
 
 Reporting Year:
 
@@ -2664,7 +2664,7 @@ Comments:
 
 Comments:
 
-ESDC-NHQ LAB1195 E
+ESDC-NHQ LAB1195 E | [Image: Canadian flag]
 
 History:
 
