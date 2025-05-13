@@ -8,7 +8,7 @@ Registration 2025-06-04
 
 Order Designating the Minister of Health to Be the Minister for the Purposes of the Physical Activity and Sport Act in Respect of Physical Activity and the Minister of State (Sport) to Be the Minister for the Purposes of that Act in Respect of Sport
 
-P.C. 2025-494 2025-5-13
+P.C. 2025-494 2025-05-13
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, under section 2 of the Physical Activity and Sport Acta,
 
