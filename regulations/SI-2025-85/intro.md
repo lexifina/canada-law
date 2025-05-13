@@ -8,7 +8,7 @@ Registration 2025-06-04
 
 Order Designating the Minister of Foreign Affairs as the Minister for the Purposes of the Export and Import Permits Act
 
-P.C. 2025-496 2025-5-13
+P.C. 2025-496 2025-05-13
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, under the definition of Minister in subsection 2(1) of the Export and Import Permits Acta,
 
