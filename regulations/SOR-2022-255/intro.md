@@ -8,7 +8,7 @@ Registration 2022-12-02
 
 Social Security Tribunal Regulations, 2022
 
-P.C. 2022-1264 2022-12-2
+P.C. 2022-1264 2022-12-02
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Employment and Social Development, makes the annexed Social Security Tribunal Regulations, 2022 under section 69a of the Department of Employment and Social Development Actb.
 
