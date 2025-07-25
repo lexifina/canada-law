@@ -8,7 +8,7 @@ Registration 2025-08-13
 
 Order Designating the Minister of Infrastructure and Communities as the Appropriate Minister for the Canada Lands Company Limited for the Purposes of the Financial Administration Act
 
-P.C. 2025-575 2025-7-25
+P.C. 2025-575 2025-07-25
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, under paragraph (d) of the definition appropriate Minister in section 2 of the Financial Administration Acta and subparagraph (a)(ii) of the definition appropriate Minister in subsection 83(1) of that Act,
 
