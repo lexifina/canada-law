@@ -8,7 +8,7 @@ Registration 2008-04-17
 
 Vessel Operation Restriction Regulations
 
-P.C. 2008-774 2008-4-17
+P.C. 2008-774 2008-04-17
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Transport, Infrastructure and Communities, pursuant to sections 136a and 207 of the Canada Shipping Act, 2001b, hereby makes the annexed Vessel Operation Restriction Regulations.
 
