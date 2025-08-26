@@ -8,7 +8,7 @@ Registration 2023-05-30
 
 Special Economic Measures (Moldova) Regulations
 
-P.C. 2023-475 2023-5-29
+P.C. 2023-475 2023-05-29
 
 Whereas the Governor in Council is of the opinion that the situation in the Republic of Moldova constitutes a grave breach of international peace and security that has resulted or is likely to result in a serious international crisis;
 
