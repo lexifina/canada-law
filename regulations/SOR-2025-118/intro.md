@@ -8,7 +8,7 @@ Registration 2025-04-08
 
 United States Surtax Order (Motor Vehicles 2025)
 
-P.C. 2025-463 2025-4-7
+P.C. 2025-463 2025-04-07
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance and the Minister for International Trade, makes the annexed United States Surtax Order (Motor Vehicles 2025) under subsection 53(2)a and paragraph 79(a)b of the Customs Tariffc.
 
