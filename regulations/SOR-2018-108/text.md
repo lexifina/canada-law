@@ -8,7 +8,7 @@ Registration 2018-05-30
 
 Safe Food for Canadians Regulations
 
-P.C. 2018-602 2018-5-29
+P.C. 2018-602 2018-05-29
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Agriculture and Agri-Food and the Minister of Health with respect to the provisions of the annexed Regulations other than sections 391 and 408, and on the recommendation of the Minister of Justice with respect to that section 391 and of the Minister of Finance with respect to that section 408, makes the annexed Safe Food for Canadians Regulations pursuant to
 
@@ -5998,7 +5998,11 @@ Marginal note: S.C. 2012, c. 24
 
 ### Figure 1
 
+[Image: Figure 1 is a circle, in the middle of which is a black maple leaf that has the word “Canada” written within it and the numbers “00” written below it.]
+
 ### Figure 2
+
+[Image: Figure 2 is a circle, in the middle of which is a black maple leaf that has the word “Canada” written within it.]
 
 Figure 1 or Figure 2 is to appear with the circle outline, the maple leaf excluding the word “Canada” and, in the case of Figure 1, the number identifying the licence holder’s establishment that replaces the numbers “00”, in the same, single colour that contrasts with the colour of the background and the word “Canada” such that the Figure is easily visible.
 
@@ -6389,6 +6393,8 @@ History:
 [Repealed, SOR/2022-144, s. 60]
 
 ## SCHEDULE 9 (Clauses 350(1)(c)(i)(B) and (D), paragraph 354(d) and sections 358 and 359) Product Legend
+
+[Image: CFIA_ACIA-8737870-v2-Canada organic logo Black and White]
 
 The product legend is to appear in black with a white background (as illustrated), in black with a transparent background or in colour. If it appears in colour, the background is white or transparent, the outer and inner borders as well as the hills are green (Pantone no. 368), the maple leaf is red (Pantone no. 186) and the lettering is black.
 
