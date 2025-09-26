@@ -8,7 +8,7 @@ Registration 2000-05-31
 
 CLASS II NUCLEAR FACILITIES AND PRESCRIBED EQUIPMENT REGULATIONS
 
-P.C. 2000-785 2000-5-31
+P.C. 2000-785 2000-05-31
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Natural Resources, pursuant to section 44 of the Nuclear Safety and Control Acta, hereby approves the annexed Class II Nuclear Facilities and Prescribed Equipment Regulations made by the Canadian Nuclear Safety Commission on May 31, 2000.
 
