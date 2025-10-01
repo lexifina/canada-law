@@ -8,7 +8,7 @@ Registration 1997-04-08
 
 Federal Child Support Guidelines
 
-P.C. 1997-469 1997-4-8
+P.C. 1997-469 1997-04-08
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Justice, pursuant to section 26.1a of the Divorce Actb, hereby establishes the annexed Federal Child Support Guidelines.
 
