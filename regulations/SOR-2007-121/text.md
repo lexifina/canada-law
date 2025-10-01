@@ -8,7 +8,7 @@ Registration 2007-06-07
 
 Proceeds of Crime (Money Laundering) and Terrorist Financing Registration Regulations
 
-P.C. 2007-918 2007-6-7
+P.C. 2007-918 2007-06-07
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, pursuant to subsection 73(1)a of the Proceeds of Crime (Money Laundering) and Terrorist Financing Actb, hereby makes the annexed Proceeds of Crime (Money Laundering) and Terrorist Financing Registration Regulations.
 
