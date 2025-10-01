@@ -8,7 +8,7 @@ Registration 2001-08-28
 
 Proceeds of Crime (Money Laundering) and Terrorist Financing Suspicious Transaction Reporting Regulations
 
-P.C. 2001-1500 2001-8-28
+P.C. 2001-1500 2001-08-28
 
 Whereas, pursuant to subsection 73(2) of the Proceeds of Crime (Money Laundering) Acta, a copy of the proposed Proceeds of Crime (Money Laundering) Suspicious Transaction Reporting Regulations was published, substantially in the form set out in the annexed Regulations, as part of the Proceeds of Crime (Money Laundering) Regulations, 2000 in the Canada Gazette, Part I, on February 17, 2001 and a reasonable opportunity was thereby given to interested persons to make representations to the Minister of Finance with respect to the proposed Regulations;
 
