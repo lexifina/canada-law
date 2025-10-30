@@ -8,7 +8,7 @@ Registration 2015-06-12
 
 Packaging and Transport of Nuclear Substances Regulations, 2015
 
-P.C. 2015-805 2015-6-11
+P.C. 2015-805 2015-06-11
 
 The Canadian Nuclear Safety Commission, pursuant to subsection 44(1)a of the Nuclear Safety and Control Actb, makes the annexed Packaging and Transport of Nuclear Substances Regulations, 2015.
 
