@@ -7272,7 +7272,7 @@ Marginal note: October 1, 2026
 
 The following schedule is not in force.
 
-SCHEDULE 1(Subsection 1(1), paragraphs 5(1)(a), 11(1)(f), 12(1)(c) and (i), 34(1)(h), 39(d), 42(1)(h), 47(d), 56(d), 57(1)(d), 58(1)(d), 59(d), 61(d), 62(d) and 69(1)(d), subparagraph 72(e)(iv), paragraphs 73(1)(g), 75(d), 76(d), 77(a), 78(b), 80(g), 81(d), 82(d), 83(b), 84(e), 85(1)(a), 92(3)(d), 93(1)(d) and (2)(e), 94(1)(d), 95(d), 97(d), 111(d), 112(d), 117(d), 120(g), 121(f), 128(2)(d), 129(d), 141(c), 142(d), 143(2)(e) and 144(c), subparagraph 144(f)(ii), paragraphs 146(f), 147(f), 154(a) and 158(3)(d), subparagraphs 159(1)(b)(iv) and 160(1)(b)(iv), paragraphs 161(1)(d) and (2)(d), 162(d), 175(d), 176(d), 177(d), 181(d), 182(g), 183(f), 205(1)(g), 210(d), 213(1)(g) and 218(d), sections 225 and 226 and paragraph 229(1)(c))Narcotics
+SCHEDULE 1 (Subsection 1(1), paragraphs 5(1)(a), 11(1)(f), 12(1)(c) and (i), 34(1)(h), 39(d), 42(1)(h), 47(d), 56(d), 57(1)(d), 58(1)(d), 59(d), 61(d), 62(d) and 69(1)(d), subparagraph 72(e)(iv), paragraphs 73(1)(g), 75(d), 76(d), 77(a), 78(b), 80(g), 81(d), 82(d), 83(b), 84(e), 85(1)(a), 92(3)(d), 93(1)(d) and (2)(e), 94(1)(d), 95(d), 97(d), 111(d), 112(d), 117(d), 120(g), 121(f), 128(2)(d), 129(d), 141(c), 142(d), 143(2)(e) and 144(c), subparagraph 144(f)(ii), paragraphs 146(f), 147(f), 154(a) and 158(3)(d), subparagraphs 159(1)(b)(iv) and 160(1)(b)(iv), paragraphs 161(1)(d) and (2)(d), 162(d), 175(d), 176(d), 177(d), 181(d), 182(g), 183(f), 205(1)(g), 210(d), 213(1)(g) and 218(d), sections 225 and 226 and paragraph 229(1)(c)) Narcotics
 
 Item | Name
 
@@ -7320,7 +7320,7 @@ Item | Name
 
 The following schedule is not in force.
 
-SCHEDULE 2(Subsection 1(1), section 3, paragraphs 5(1)(b), 11(1)(f), 12(1)(c) and (i), 34(1)(h), 39(d), 42(1)(h), 47(d), 56(d), 57(1)(d), 58(1)(d), 59(d), 61(d), 62(d) and 69(1)(d), subparagraph 72(e)(iv), paragraphs 73(1)(g), 75(d), 76(d), 77(a), 78(b), 80(g), 81(d), 82(d), 83(b), 84(e), 85(1)(a), 92(3)(d), 93(1)(d) and (2)(e), 94(1)(d), 95(d), 97(d), 111(d), 112(d), 117(d), 120(g), 121(f), 128(2)(d), 129(d), 141(c), 142(d), 143(2)(e) and 144(c), subparagraph 144(f)(ii), paragraphs 146(f), 147(f), 154(b) and 158(3)(d), subparagraphs 159(1)(b)(iv) and 160(1)(b)(iv), paragraphs 161(1)(d) and (2)(d), 162(d), 175(d), 176(d), 177(d), 181(d), 182(g), 183(f), 205(1)(g), 210(d), 213(1)(g) and 218(d), sections 225 and 226 and paragraph 229(1)(c))Controlled Drugs
+SCHEDULE 2 (Subsection 1(1), section 3, paragraphs 5(1)(b), 11(1)(f), 12(1)(c) and (i), 34(1)(h), 39(d), 42(1)(h), 47(d), 56(d), 57(1)(d), 58(1)(d), 59(d), 61(d), 62(d) and 69(1)(d), subparagraph 72(e)(iv), paragraphs 73(1)(g), 75(d), 76(d), 77(a), 78(b), 80(g), 81(d), 82(d), 83(b), 84(e), 85(1)(a), 92(3)(d), 93(1)(d) and (2)(e), 94(1)(d), 95(d), 97(d), 111(d), 112(d), 117(d), 120(g), 121(f), 128(2)(d), 129(d), 141(c), 142(d), 143(2)(e) and 144(c), subparagraph 144(f)(ii), paragraphs 146(f), 147(f), 154(b) and 158(3)(d), subparagraphs 159(1)(b)(iv) and 160(1)(b)(iv), paragraphs 161(1)(d) and (2)(d), 162(d), 175(d), 176(d), 177(d), 181(d), 182(g), 183(f), 205(1)(g), 210(d), 213(1)(g) and 218(d), sections 225 and 226 and paragraph 229(1)(c)) Controlled Drugs
 
 PART 1
 
@@ -7386,7 +7386,7 @@ Item | Name
 
 The following schedule is not in force.
 
-SCHEDULE 3(Subsection 1(1), paragraphs 5(1)(c), 11(1)(f), 12(1)(c) and (i), 34(1)(h), 39(d), 42(1)(h), 47(d), 56(d), 57(1)(d), 58(1)(d), 59(d), 61(d), 62(d) and 69(1)(d), subparagraph 72(e)(iv), paragraphs 73(1)(g), 75(d), 76(d), 77(a), 78(b), 80(g), 81(d), 82(d), 83(b), 84(e), 85(1)(a), 92(3)(d), 93(1)(d) and (2)(e), 94(1)(d), 95(d), 97(d), 111(d), 112(d), 117(d), 120(g), 121(f), 128(2)(d), 129(d), 141(c), 142(d), 143(2)(e) and 144(c), subparagraph 144(f)(ii), paragraphs 146(f), 147(f) and 158(3)(d), subparagraphs 159(1)(b)(iv) and 160(1)(b)(iv), paragraphs 161(1)(d) and (2)(d), 162(d), 175(d), 176(d), 177(d), 181(d), 182(g), 183(f), 205(1)(g), 210(d), 213(1)(g) and 218(d), sections 225 and 226 and paragraph 229(1)(c))Targeted Substances
+SCHEDULE 3 (Subsection 1(1), paragraphs 5(1)(c), 11(1)(f), 12(1)(c) and (i), 34(1)(h), 39(d), 42(1)(h), 47(d), 56(d), 57(1)(d), 58(1)(d), 59(d), 61(d), 62(d) and 69(1)(d), subparagraph 72(e)(iv), paragraphs 73(1)(g), 75(d), 76(d), 77(a), 78(b), 80(g), 81(d), 82(d), 83(b), 84(e), 85(1)(a), 92(3)(d), 93(1)(d) and (2)(e), 94(1)(d), 95(d), 97(d), 111(d), 112(d), 117(d), 120(g), 121(f), 128(2)(d), 129(d), 141(c), 142(d), 143(2)(e) and 144(c), subparagraph 144(f)(ii), paragraphs 146(f), 147(f) and 158(3)(d), subparagraphs 159(1)(b)(iv) and 160(1)(b)(iv), paragraphs 161(1)(d) and (2)(d), 162(d), 175(d), 176(d), 177(d), 181(d), 182(g), 183(f), 205(1)(g), 210(d), 213(1)(g) and 218(d), sections 225 and 226 and paragraph 229(1)(c)) Targeted Substances
 
 PART 1
 
@@ -7426,7 +7426,7 @@ Item | Name
 
 The following schedule is not in force.
 
-SCHEDULE 4(Subsections 1(1) and 6(1) and (2), paragraphs 11(1)(f), 12(1)(c) and (i), 34(1)(h), 39(d), 42(1)(h), 47(d), 56(d), 61(d), 62(d) and 69(1)(d), subparagraph 72(e)(iv), paragraphs 73(1)(g), 75(d), 76(d), 77(a), 78(b), 80(g), 81(d), 82(d), 83(b), 84(e), 85(1)(a), 128(2)(d), 129(d), 141(c), 142(d), 143(2)(e), 146(f) and 147(f), section 198, paragraphs 205(1)(g), 210(d), 213(1)(g), 218(d) and 229(1)(c) and item 1 of Part 1 of Schedule 2)Restricted Drugs
+SCHEDULE 4 (Subsections 1(1) and 6(1) and (2), paragraphs 11(1)(f), 12(1)(c) and (i), 34(1)(h), 39(d), 42(1)(h), 47(d), 56(d), 61(d), 62(d) and 69(1)(d), subparagraph 72(e)(iv), paragraphs 73(1)(g), 75(d), 76(d), 77(a), 78(b), 80(g), 81(d), 82(d), 83(b), 84(e), 85(1)(a), 128(2)(d), 129(d), 141(c), 142(d), 143(2)(e), 146(f) and 147(f), section 198, paragraphs 205(1)(g), 210(d), 213(1)(g), 218(d) and 229(1)(c) and item 1 of Part 1 of Schedule 2) Restricted Drugs
 
 PART 1
 
