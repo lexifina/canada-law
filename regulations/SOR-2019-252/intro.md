@@ -8,7 +8,7 @@ Registration 2019-06-25
 
 Environmental Response Regulations
 
-P.C. 2019-919 2019-6-22
+P.C. 2019-919 2019-06-22
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Transport, pursuant to paragraphs 35(1)(d), (e)a and (f)a, subsection 182(1)b and paragraphs 244(f)c and (h)d of the Canada Shipping Act, 2001e, makes the annexed Environmental Response Regulations.
 
