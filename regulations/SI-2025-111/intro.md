@@ -8,7 +8,7 @@ Registration 2025-12-17
 
 Order Accepting the Recommendation of the Minister Regarding the List of Entities
 
-P.C. 2025-881 2025-12-4
+P.C. 2025-881 2025-12-04
 
 Whereas, under subsection 83.05(8.1)a of the Criminal Codeb, the Minister of Public Safety and Emergency Preparedness has reviewed each entity set out in the annexed Schedule 1 and listed in the Regulations Establishing a List of Entitiesc, made under subsection 83.05(1)d of that Act, and has determined that there are still reasonable grounds, as set out in subsection 83.05(1)d of that Act, for each entity to remain a listed entity;
 
