@@ -8,7 +8,7 @@ Registration 2025-12-17
 
 Fee to be Paid by Foreign Nationals to Participate in an International Youth Exchange Program in Canada Remission Order
 
-P.C. 2025-895 2025-12-5
+P.C. 2025-895 2025-12-05
 
 Her Excellency the Governor General in Council, considering that the collection of certain amounts is unreasonable, on the recommendation of the Treasury Board and the Minister of Foreign Affairs, under subsection 23(2.1)a of the Financial Administration Actb, remits the difference between the fee to be paid under section 2c of the Order Prescribing the Fee to be Paid by Foreign Nationals to Participate in an International Youth Exchange Program in Canadad as adjusted in accordance with section 17e of the Service Fees Actf and the fee actually collected during the period beginning on December 1, 2019 and ending on November 30, 2024.
 
