@@ -8,7 +8,7 @@ Registration 2025-12-17
 
 Fee Payable for the Right to be a Citizen Remission Order
 
-P.C. 2025-907 2025-12-5
+P.C. 2025-907 2025-12-05
 
 Her Excellency the Governor General in Council, considering that the collection of certain amounts is unreasonable, on the recommendation of the Treasury Board and the Minister of Citizenship and Immigration, under subsection 23(2.1)a of the Financial Administration Actb, remits the excess from the adjustment, by operation of section 17c of the Service Fees Actd, of the fee payable under section 32e of the Citizenship Regulationsf during the period beginning on March 31, 2020 and ending on March 30, 2025.
 
