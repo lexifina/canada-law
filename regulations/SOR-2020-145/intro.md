@@ -8,7 +8,7 @@ Registration 2020-06-26
 
 Standards for Work-Integrated Learning Activities Regulations
 
-P.C. 2020-490 2020-6-25
+P.C. 2020-490 2020-06-25
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Labour, pursuant to paragraphs 264(1)(a.1)a, (a.3)b, (a.4)b and (i.1)c and subsection 264(2)d of the Canada Labour Codee, makes the annexed Standards for Work-Integrated Learning Activities Regulations.
 
