@@ -8,7 +8,7 @@ Registration 2024-06-17
 
 Feeds Regulations, 2024
 
-P.C. 2024-710 2024-6-17
+P.C. 2024-710 2024-06-17
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Agriculture and Agri-Food and the Minister of Health, makes the annexed Feeds Regulations, 2024 under
 
