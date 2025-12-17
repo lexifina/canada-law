@@ -8,7 +8,7 @@ Registration 2006-06-06
 
 Pest Control Products Regulations
 
-P.C. 2006-483 2006-6-6
+P.C. 2006-483 2006-06-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Health, pursuant to section 67 of the Pest Control Products Acta, hereby makes the annexed Pest Control Products Regulations.
 
@@ -2606,27 +2606,27 @@ History:
 
 - Item | Active Ingredient | Concentration (%) | Available Chlorine (%) | Signal Words | Precautionary Symbol
 
-- 1 | Sodium Hypochlorite | 10.8 | 10.3 | “Danger — Corrosive to Eyes and Skin”
+- 1 | Sodium Hypochlorite | 10.8 | 10.3 | “Danger — Corrosive to Eyes and Skin” | [Image: Symbol for danger - corrosive to eyes and skin, consisting of an eight-sided shape outline with bones of a hand inside.]
 
-- 2 | Calcium Hypochlorite | 65 or 70 | 65 or 70 | (a) “Warning — Poison” | (a)
+- 2 | Calcium Hypochlorite | 65 or 70 | 65 or 70 | (a) “Warning — Poison” | (a) [Image: Symbol for warning - poison, consisting of a Diamond shape outline with a skull and bones inside.]
 
-- (b) “Danger — Corrosive to Eyes and Skin”
+- (b) “Danger — Corrosive to Eyes and Skin” | [Image: Symbol for danger - corrosive to eyes and skin, consisting of an eight-sided shape outline with bones of a hand inside.]
 
-- 3 | Lithium Hypochlorite | 29 | 35 | (a) “Warning — Poison” | (a)
+- 3 | Lithium Hypochlorite | 29 | 35 | (a) “Warning — Poison” | (a) [Image: Symbol for warning - poison, consisting of a Diamond shape outline with a skull and bones inside.]
 
-- (b) “Caution — Corrosive” | (b)
+- (b) “Caution — Corrosive” | (b) [Image: Symbol for caution - corrosive, consisting of an Inverted triangle with bones of a hand inside.]
 
-- 4 | Trichloro-s-triazinetrione | 100 | 90 | (a) “Caution — Poison” | (a)
+- 4 | Trichloro-s-triazinetrione | 100 | 90 | (a) “Caution — Poison” | (a) [Image: Symbol for caution - poison, consisting of an inverted triangle with a skull and bones inside.]
 
-- (b) “Caution — Corrosive” | (b)
+- (b) “Caution — Corrosive” | (b) [Image: Symbol for caution - corrosive, consisting of an Inverted triangle with bones of a hand inside.]
 
-- 5 | Sodium Dichloro-s-triazinetrione | 100 | 62 | (a) “Caution — Poison” | (a)
+- 5 | Sodium Dichloro-s-triazinetrione | 100 | 62 | (a) “Caution — Poison” | (a) [Image: Symbol for caution - poison, consisting of an inverted triangle with a skull and bones inside.]
 
-- (b) “Caution — Corrosive” | (b)
+- (b) “Caution — Corrosive” | (b) [Image: Symbol for caution - corrosive, consisting of an Inverted triangle with bones of a hand inside.]
 
-- 6 | Sodium Dichloro-s-triazinetrione dihydrate | 100 | 56 | (a) “Caution — Poison” | (a)
+- 6 | Sodium Dichloro-s-triazinetrione dihydrate | 100 | 56 | (a) “Caution — Poison” | (a) [Image: Symbol for caution - poison, consisting of an inverted triangle with a skull and bones inside.]
 
-- (b) “Caution — Corrosive” | (b)
+- (b) “Caution — Corrosive” | (b) [Image: Symbol for caution - corrosive, consisting of an Inverted triangle with bones of a hand inside.]
 
 - 8 A spa product that
 
@@ -2656,17 +2656,17 @@ History:
 
 - Item | Active Ingredient | Concentration (%) | Available Chlorine (%) | Signal Words | Precautionary Symbol
 
-- 1 | Lithium Hypochlorite | 29 | 35 | (a) “Warning — Poison” | (a)
+- 1 | Lithium Hypochlorite | 29 | 35 | (a) “Warning — Poison” | (a) [Image: Symbol for warning - poison, consisting of a Diamond shape outline with a skull and bones inside.]
 
-- (b) “Caution — Corrosive” | (b)
+- (b) “Caution — Corrosive” | (b) [Image: Symbol for caution - corrosive, consisting of an Inverted triangle with bones of a hand inside.]
 
-- 2 | Sodium Dichloro-s-triazinetrione | 100 | 62 | (a) “Caution — Poison” | (a)
+- 2 | Sodium Dichloro-s-triazinetrione | 100 | 62 | (a) “Caution — Poison” | (a) [Image: Symbol for caution - poison, consisting of an inverted triangle with a skull and bones inside.]
 
-- (b) “Caution — Corrosive” | (b)
+- (b) “Caution — Corrosive” | (b) [Image: Symbol for caution - corrosive, consisting of an Inverted triangle with bones of a hand inside.]
 
-- 3 | Sodium Dichloro-s- triazinetrione dihydrate | 100 | 56 | (a) “Caution — Poison” | (a)
+- 3 | Sodium Dichloro-s- triazinetrione dihydrate | 100 | 56 | (a) “Caution — Poison” | (a) [Image: Symbol for caution - poison, consisting of an inverted triangle with a skull and bones inside.]
 
-- (b) “Caution — Corrosive” | (b)
+- (b) “Caution — Corrosive” | (b) [Image: Symbol for caution - corrosive, consisting of an Inverted triangle with bones of a hand inside.]
 
 - 4 | [Repealed, SOR/2020-263, s. 1]
 
@@ -2696,19 +2696,19 @@ Column 1 | Column 2
 
 Item | Signal Word | Precautionary Symbol
 
-1 | Caution
+1 | Caution | [Image: Symbol for caution, consisting of the outline of an inverted triangle.]
 
-2 | Danger
+2 | Danger | [Image: Symbol for danger, consisting of an outline of an eight-sided shape.]
 
-3 | Warning
+3 | Warning | [Image: Symbol for warning, consisting of an outline of a diamond shape.]
 
-4 | Corrosive
+4 | Corrosive | [Image: Symbol for corrosive, consisting of an image of the bones of a hand.]
 
-5 | Explosive
+5 | Explosive | [Image: Symbol for explosive, consisting of an image of an explosion.]
 
-6 | Flammable
+6 | Flammable | [Image: Symbol for flammable, consisting of an image of a flame.]
 
-7 | Poison
+7 | Poison | [Image: Symbol for poison, consisting of an image of a skull and bones.]
 
 ## SCHEDULE 4 (Subsection 3.2(3) and paragraph 3.2(10)(b))
 
@@ -2718,7 +2718,7 @@ Column 1 | Column 2 | Column 3
 
 Item | Precautionary Symbol | Signal Word | Hazard Statements (use as appropriate)
 
-1 | Danger | Extremely flammable gas
+1 | [Image: The image of a flame with a thick black edge and the middle of the image, also in the shape of a flame, is white. This image rests above a horizontal black line of the same width as the black contour of the flame. This symbol is used to warn about the presence of a flammability hazard. The image is set inside a red square set on a point.] | Danger | Extremely flammable gas
 
 Extremely flammable aerosol
 
@@ -2730,17 +2730,17 @@ Warning | Flammable aerosol
 
 Flammable liquid and vapour
 
-2 | Warning | Contains gas under pressure; may explode if heated
+2 | [Image: The image of a long black gas cylinder with a short neck and that is leaning toward the right, almost horizontally. This symbol is used to warn about the presence of a compressed gas hazard. The image is set inside a red square set on a point.] | Warning | Contains gas under pressure; may explode if heated
 
 Contains refrigerated gas; may cause cryogenic burns or injury
 
-3 | Danger | Causes severe skin burns and eye damage
+3 | [Image: Two images side by side. On the right side is a test tube pouring black droplets toward the right onto a hand whose fingers are directed toward the left, with the droplets causing damage at the point of contact. On the left side is another test tube pouring black droplets toward the left onto a black rectangle, with the droplets causing damage at the point of contact. Both images include four vertical wavy lines that radiate from the point of contact to symbolize smoke or fumes. The images of the test tubes have a black outline and white background and include the images of a black liquid near their pour points. This symbol is used to warn about the presence of a corrosive hazard. The image is set inside a red square set on a point.] | Danger | Causes severe skin burns and eye damage
 
 Causes serious eye damage
 
 Warning | May be corrosive to metals
 
-4 | Danger | Fatal if swallowed
+4 | [Image: The image of a black outline of a skull with a white background and black eyes and nose, over two crossed bones depicted by black outlines on white backgrounds. This symbol is used to warn about the presence of an acute toxicity hazard. The image is set inside a red square set on a point.] | Danger | Fatal if swallowed
 
 Fatal in contact with skin
 
@@ -2752,7 +2752,7 @@ Fatal if inhaled
 
 Toxic if inhaled
 
-5 | Warning | Harmful if swallowed
+5 | [Image: The image of a large black exclamation mark. This symbol is used to warn about the presence of a health hazard. The image is set inside a red square set on a point.] | Warning | Harmful if swallowed
 
 Harmful in contact with skin
 
@@ -2764,7 +2764,7 @@ Causes serious eye irritation
 
 May cause an allergic skin reaction
 
-6 | Warning | Very toxic to aquatic life
+6 | [Image: The image of an upright dead tree to the top left with an upside down dead fish to the bottom right. The fish is pointing head first upwards to the right. The image of the tree is black and the image of the fish is depicted in white with a black outline, both on a white background. Below the fish is a black triangular shape indicating water. The image is set inside a red square set on a point. The image is used to warn about environmental hazards.] | Warning | Very toxic to aquatic life
 
 7 | None | Warning | Flammable gas
 
