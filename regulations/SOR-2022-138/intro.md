@@ -8,7 +8,7 @@ Registration 2022-06-20
 
 Single-use Plastics Prohibition Regulations
 
-P.C. 2022-723 2022-6-17
+P.C. 2022-723 2022-06-17
 
 Whereas, pursuant to subsection 332(1)a of the Canadian Environmental Protection Act, 1999b, the Minister of the Environment published in the Canada Gazette, Part I, on December 25, 2021, a copy of the proposed Single-use Plastics Prohibition Regulations, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the proposed Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
