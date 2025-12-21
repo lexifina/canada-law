@@ -8,7 +8,7 @@ Registration 1998-02-05
 
 Federal Courts Rules
 
-P.C. 1998-125 1998-2-5
+P.C. 1998-125 1998-02-05
 
 Whereas, pursuant to subsection 46(4)a of the Federal Court Act, a copy of the proposed Federal Court Rules, 1998 was published in the Canada Gazette Part I on September 20, 1997 and interested persons were invited to make representations with respect to the proposed Rules;
 
