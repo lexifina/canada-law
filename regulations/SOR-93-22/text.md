@@ -8,7 +8,7 @@ Registration 1993-01-25
 
 Federal Courts Citizenship, Immigration and Refugee Protection Rules
 
-P.C. 1993-68 1993-1-25
+P.C. 1993-68 1993-01-25
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Employment and Immigration, pursuant to subsection 84(1)* of the Immigration Act, is pleased hereby to approve the annexed Rules of the Federal Court of Canada Respecting the Practice and Procedure for Applications for Leave, Applications for Judicial Review and Appeals under the Immigration Act, made by the Chief Justice of the Federal Court of Canada on January 7, 1993.
 
