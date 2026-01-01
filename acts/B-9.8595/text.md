@@ -1418,7 +1418,7 @@ Marginal note: Order in council
 
 ## SCHEDULE 1 (Section 80)
 
-SCHEDULE 8(Sections 158.57, 158.6, 158.61, 218.2, 233.2, 234.2, 237 and 238.01)Duty on Vaping Products
+SCHEDULE 8 (Sections 158.57, 158.6, 158.61, 218.2, 233.2, 234.2, 237 and 238.01) Duty on Vaping Products
 
 - 1 Vaping products that are vaping devices that contain vaping substances or that are vaping substances in immediate containers: for each vaping device or immediate container of vaping substance
 
@@ -1450,7 +1450,7 @@ SCHEDULE 8(Sections 158.57, 158.6, 158.61, 218.2, 233.2, 234.2, 237 and 238.01)D
 
 ## SCHEDULE 2 (Section 135)
 
-SCHEDULE(Subsections 10(3) and 154(2))Remote Communities — Qualifying Flight
+SCHEDULE (Subsections 10(3) and 154(2)) Remote Communities — Qualifying Flight
 
 Ontario
 
@@ -1838,7 +1838,7 @@ Nunavut
 
 ## SCHEDULE 3 (Section 409)
 
-SCHEDULE V(Subsection 12(2.3))
+SCHEDULE V (Subsection 12(2.3))
 
 Table of Weeks of Benefits — Seasonal Workers
 
