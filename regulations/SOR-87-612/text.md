@@ -3820,7 +3820,7 @@ History:
 
 ## SCHEDULE I (Subsection 16.4(3))
 
-Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED Department File No. Regional or District Office
+[Image: Image of Canadian flag] | Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED Department File No. Regional or District Office
 
 ###### HAZARDOUS OCCURRENCE INVESTIGATION REPORT
 
@@ -3874,7 +3874,7 @@ Work place committee's or health and safety representative's comments
 
 Signature | Date
 
-ESDC LAB1070 E
+ESDC LAB1070 E | [Image: Canadian flag]
 
 History:
 
@@ -3886,7 +3886,7 @@ History:
 
 ## SCHEDULE II (Subsection 16.7(2))
 
-Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED
+[Image: Image of Canadian flag] | Employment and Social Development Canada | Emploi et Développement social Canada | PROTECTED B WHEN COMPLETED
 
 Reporting Year:
 
@@ -3918,7 +3918,7 @@ Comments:
 
 Comments:
 
-ESDC-NHQ LAB1009 E
+ESDC-NHQ LAB1009 E | [Image: Canadian flag]
 
 History:
 
