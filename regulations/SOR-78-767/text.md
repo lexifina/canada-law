@@ -8,7 +8,7 @@ Registration 1978-10-06
 
 Fishing and Recreational Harbours Regulations
 
-P.C. 1978-3079 1978-10-4
+P.C. 1978-3079 1978-10-04
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Fisheries and the Environment, pursuant to section 9 of the Fishing and Recreational Harbours Act, is pleased hereby to make the annexed Regulations respecting the administration and development of certain fishing and recreational harbours in Canada.
 
