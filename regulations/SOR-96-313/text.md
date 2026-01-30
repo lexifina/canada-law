@@ -8,7 +8,7 @@ Registration 1996-06-20
 
 Contraventions Regulations
 
-P.C. 1996-915 1996-6-20
+P.C. 1996-915 1996-06-20
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Justice, pursuant to section 8a of the Contraventions Actb, hereby makes the annexed Contraventions Regulations, effective August 1, 1996.
 
