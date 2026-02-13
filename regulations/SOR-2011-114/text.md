@@ -8,7 +8,7 @@ Registration 2011-05-24
 
 Special Economic Measures (Syria) Regulations
 
-P.C. 2011-594 2011-5-24
+P.C. 2011-594 2011-05-24
 
 Whereas the Governor in Council is of the opinion that the situation in Syria constitutes a grave breach of international peace and security that has resulted or is likely to result in a serious international crisis;
 
