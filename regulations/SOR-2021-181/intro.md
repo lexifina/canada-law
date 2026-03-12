@@ -8,7 +8,7 @@ Registration 2021-08-04
 
 Financial Consumer Protection Framework Regulations
 
-P.C. 2021-805 2021-8-4
+P.C. 2021-805 2021-08-04
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, makes the annexed Financial Consumer Protection Framework Regulations pursuant to
 
