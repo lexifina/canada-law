@@ -8,7 +8,7 @@ Registration 1997-04-22
 
 Controlled Drugs and Substances Act (Police Enforcement) Regulations
 
-P.C. 1997-632 1997-4-22
+P.C. 1997-632 1997-04-22
 
 His Excellency the Governor General in Council, on the recommendation of the Solicitor General of Canada, pursuant to subsection 55(2) of the Controlled Drugs and Substances Acta, hereby makes the annexed Controlled Drugs and Substances Act (Police Enforcement) Regulations.
 
