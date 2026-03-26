@@ -8,7 +8,7 @@ Registration 2006-03-23
 
 Veterans Well-being Regulations
 
-P.C. 2006-137 2006-3-23
+P.C. 2006-137 2006-03-23
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Veterans Affairs and the Treasury Board, pursuant to subsections 19(2) and 23(4), sections 26, 41 and 63, subsections 64(4) and 74(2) and section 94 of the Canadian Forces Members and Veterans Re-establishment and Compensation Acta and section 5b of the Department of Veterans Affairs Actc, hereby makes the annexed Canadian Forces Members and Veterans Re-establishment and Compensation Regulations.
 
