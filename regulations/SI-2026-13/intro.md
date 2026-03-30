@@ -8,7 +8,7 @@ Registration 2026-04-08
 
 United States Surtax Remission Order (Motor Vehicles 2026)
 
-P.C. 2026-302 2026-3-30
+P.C. 2026-302 2026-03-30
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, makes the annexed United States Surtax Remission Order (Motor Vehicles 2026) under section 115a of the Customs Tariffb.
 
