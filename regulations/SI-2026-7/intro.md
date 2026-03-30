@@ -8,7 +8,7 @@ Registration 2026-04-08
 
 Fee Paid or Payable for the Acquisition of Permanent Resident Status (Afghanistan) Remission Order
 
-P.C. 2026-295 2026-3-30
+P.C. 2026-295 2026-03-30
 
 Her Excellency the Governor General in Council, considering that it is in the public interest to do so, on the recommendation of the Treasury Board and the Minister of Citizenship and Immigration, under subsection 23(2.1)a of the Financial Administration Actb, remits the fee paid or payable for the acquisition of permanent resident status under subsection 303(1)c of the Immigration and Refugee Protection Regulationsd by certain Afghan nationals whose application for permanent residence was approved under
 
