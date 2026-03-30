@@ -8,7 +8,7 @@ Registration 2026-04-08
 
 Adjustment of Certain Fees Under the Passport and Other Travel Document Services Fees Regulations Remission Order
 
-P.C. 2026-300 2026-3-30
+P.C. 2026-300 2026-03-30
 
 Her Excellency the Governor General in Council, considering that the collection of certain amounts is unreasonable, on the recommendation of the Treasury Board and the Minister of Citizenship and Immigration, under subsection 23(2.1)a of the Financial Administration Actb, remits
 
