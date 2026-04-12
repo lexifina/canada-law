@@ -460,13 +460,13 @@ History:
 
 - Flame Projection Length — Flashback Projection de la flamme — Retour de flamme | Hazard Symbol Signal de danger | Signal Word Mot indicateur | Primary Hazard Statement Mention de danger principale
 
-- 1 | Less than 15 cm moins de 15 cm | Caution Attention | Flammable Inflammable
+- 1 | Less than 15 cm moins de 15 cm | [Image: A symbol for caution - flammable, described by an inverted triangle border encompassing a flame.] | Caution Attention | Flammable Inflammable
 
-- 2 | 15 cm or more but less than 45 cm 15 cm et plus mais moins de 45 cm | Warning Avertissement | Flammable Inflammable
+- 2 | 15 cm or more but less than 45 cm 15 cm et plus mais moins de 45 cm | [Image: A symbol for warning - flammable, described by a diamond shape border encompassing a flame.] | Warning Avertissement | Flammable Inflammable
 
-- 3 | 45 cm or more 45 cm et plus | Danger Danger | Extremely Flammable Extrêmement inflammable
+- 3 | 45 cm or more 45 cm et plus | [Image: A symbol for danger - extremely flammable, described by an octagonal border encompassing a flame.] | Danger Danger | Extremely Flammable Extrêmement inflammable
 
-- 4 | Flashback Retour de flamme | Danger Danger | Extremely Flammable Extrêmement inflammable
+- 4 | Flashback Retour de flamme | [Image: A symbol for danger - extremely flammable, described by an octagonal border encompassing a flame.] | Danger Danger | Extremely Flammable Extrêmement inflammable
 
 - (2) In addition to the requirements of subsection (1), one panel of the inner and outer labels of a cosmetic referred to in that subsection shall display, in the size required by paragraph 19(1)(b) of the Consumer Chemicals and Containers Regulations, as they read on September 30, 2001, the following additional hazard statements:
 
