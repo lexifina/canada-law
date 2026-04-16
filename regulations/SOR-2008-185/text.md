@@ -8,6 +8,6 @@ Registration 2008-06-05
 
 American Consumption of Softwood Lumber Products Regulations
 
-P.C. 2008-1002 2008-6-5
+P.C. 2008-1002 2008-06-05
 
 [Repealed, SOR/2026-69, s. 1]
