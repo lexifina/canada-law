@@ -8,7 +8,7 @@ Registration 2026-05-06
 
 Order Designating the Minister of Natural Resources to be a Specified Minister for the Purposes of the Canadian Sustainable Jobs Act
 
-P.C. 2026-337 2026-4-17
+P.C. 2026-337 2026-04-17
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, under section 5 of the Canadian Sustainable Jobs Acta, effective May 1, 2026,
 
