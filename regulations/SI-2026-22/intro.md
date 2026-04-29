@@ -8,7 +8,7 @@ Registration 2026-05-20
 
 Order Transferring to the Department of Public Works and Government Services the Control and Supervision of Certain Portions of the Federal Public Administration
 
-P.C. 2026-402 2026-4-29
+P.C. 2026-402 2026-04-29
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, under paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, transfers
 
