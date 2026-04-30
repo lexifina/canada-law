@@ -8,7 +8,7 @@ Registration 2026-05-20
 
 Order in Council Directing that the Annual Report of the Canadian Accessibility Standards Development Organization Be Discontinued
 
-P.C. 2026-403 2026-4-30
+P.C. 2026-403 2026-04-30
 
 Whereas it appears to the Governor in Council that the annual report of the Canadian Accessibility Standards Development Organization, required by section 36 of the Accessible Canada Acta to be laid before both Houses of Parliament, contains the same information as or less information than is contained in the Public Accounts or in any estimates of expenditures submitted to Parliament;
 
