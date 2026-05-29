@@ -8,7 +8,7 @@ Registration 2022-06-09
 
 Ukraine Goods Remission Order
 
-P.C. 2022-649 2022-6-9
+P.C. 2022-649 2022-06-09
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, makes the annexed Ukraine Goods Remission Order under section 115a of the Customs Tariffb.
 
