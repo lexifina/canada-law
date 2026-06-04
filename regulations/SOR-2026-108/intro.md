@@ -8,7 +8,7 @@ Registration 2026-06-04
 
 Refined Sugar Anti-dumping Duty Remission Order, 2026
 
-P.C. 2026-548 2026-6-4
+P.C. 2026-548 2026-06-04
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, makes the annexed Refined Sugar Anti-dumping Duty Remission Order, 2026 under section 115a of the Customs Tariffb.
 
