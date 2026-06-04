@@ -8,7 +8,7 @@ Registration 2012-06-29
 
 Wastewater Systems Effluent Regulations
 
-P.C. 2012-942 2012-6-28
+P.C. 2012-942 2012-06-28
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Fisheries and Oceans, pursuant to subsection 36(5) and paragraphs 43(g.1)a, (g.2)a and (h) of the Fisheries Actb, hereby makes the annexed Wastewater Systems Effluent Regulations.
 
