@@ -8,7 +8,7 @@ Registration 2015-02-20
 
 Human Pathogens and Toxins Regulations
 
-P.C. 2015-203 2015-2-19
+P.C. 2015-203 2015-02-19
 
 Whereas, pursuant to section 66.1 of the Human Pathogens and Toxins Acta, the Minister of Health has caused a copy of the proposed Human Pathogens and Toxins Regulations to be laid before each House of Parliament, substantially in the annexed form;
 
