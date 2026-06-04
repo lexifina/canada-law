@@ -8,7 +8,7 @@ Registration 2002-06-06
 
 Metal and Diamond Mining Effluent Regulations
 
-P.C. 2002-987 2002-6-6
+P.C. 2002-987 2002-06-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Fisheries and Oceans, pursuant to subsections 34(2), 36(5) and 38(9) of the Fisheries Act, hereby makes the annexed Metal Mining Effluent Regulations.
 
