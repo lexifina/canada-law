@@ -8,7 +8,7 @@ Registration 2019-06-10
 
 Safety of Sperm and Ova Regulations
 
-P.C. 2019-750 2019-6-9
+P.C. 2019-750 2019-06-09
 
 Whereas, pursuant to subsection 66(1) of the Assisted Human Reproduction Acta, the Minister of Health has laid a copy of the proposed Safety of Sperm and Ova Regulations before each House of Parliament, substantially in the annexed form;
 
