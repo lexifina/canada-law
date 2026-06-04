@@ -8,7 +8,7 @@ Registration 2018-06-27
 
 Cannabis Regulations
 
-P.C. 2018-948 2018-6-26
+P.C. 2018-948 2018-06-26
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Health, pursuant to subsection 30(1)a of the Food and Drugs Actb, subsection 55(1)c of the Controlled Drugs and Substances Actd and subsection 139(1) and section 161 of the Cannabis Acte, makes the annexed Cannabis Regulations.
 
