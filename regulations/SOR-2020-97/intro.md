@@ -8,7 +8,7 @@ Registration 2020-05-01
 
 Order Declaring an Amnesty Period (2020)
 
-P.C. 2020-299 2020-5-1
+P.C. 2020-299 2020-05-01
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Justice, pursuant to subsection 117.14(1)a of the Criminal Codeb, makes the annexed Order Declaring an Amnesty Period (2020).
 
