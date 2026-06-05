@@ -8,7 +8,7 @@ Registration 2024-12-05
 
 Order Declaring an Amnesty Period (2024)
 
-P.C. 2024-1280 2024-12-5
+P.C. 2024-1280 2024-12-05
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Justice, makes the annexed Order Declaring an Amnesty Period (2024) under subsection 117.14(1)a of the Criminal Codeb.
 
