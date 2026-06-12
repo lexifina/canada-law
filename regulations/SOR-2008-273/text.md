@@ -8,7 +8,7 @@ Registration 2008-09-05
 
 PCB Regulations
 
-P.C. 2008-1659 2008-9-5
+P.C. 2008-1659 2008-09-05
 
 Whereas, pursuant to subsection 332(1)a of the Canadian Environmental Protection Act, 1999b, the Minister of the Environment published in the Canada Gazette, Part I, November 4, 2006, a copy of the proposed PCB Regulations, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the proposed Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
