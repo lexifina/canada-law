@@ -8,7 +8,7 @@ Registration 2026-06-12
 
 CICEPA Rules of Origin Regulations
 
-P.C. 2026-602 2026-6-12
+P.C. 2026-602 2026-06-12
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, makes the annexed CICEPA Rules of Origin Regulations under subsection 16(2)a of the Customs Tariffb.
 
