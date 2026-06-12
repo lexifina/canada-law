@@ -8,7 +8,7 @@ Registration 2022-05-20
 
 Migratory Birds Regulations, 2022
 
-P.C. 2022-523 2022-5-19
+P.C. 2022-523 2022-05-19
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of the Environment, makes the annexed Migratory Birds Regulations, 2022 pursuant to
 
