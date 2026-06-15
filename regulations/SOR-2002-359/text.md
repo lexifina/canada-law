@@ -8,7 +8,7 @@ Registration 2002-09-24
 
 Precursor Control Regulations
 
-P.C. 2002-1615 2002-9-24
+P.C. 2002-1615 2002-09-24
 
 Whereas a provision of the annexed Regulations deals with the communication of information obtained under the Regulations to certain classes of persons, and in the opinion of the Governor in Council, pursuant to paragraph 55(1)(s) of the Controlled Drugs and Substances Acta, it is necessary to communicate the information to those classes of persons for the proper administration of the Act and the Regulations;
 
