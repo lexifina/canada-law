@@ -90,7 +90,7 @@ SCHEDULE
 
 SCHEDULE [Amendments]
 
-SCHEDULE 1(Sections 2 and 6)
+SCHEDULE 1 (Sections 2 and 6)
 
 Vital Services and Vital Systems
 
@@ -108,7 +108,7 @@ Item | Vital Services and Vital Systems
 
 6 | Clearing and settlement systems
 
-SCHEDULE 2(Sections 2 and 7, subsection 9(1) and section 10)
+SCHEDULE 2 (Sections 2 and 7, subsection 9(1) and section 10)
 
 Classes of Operators and Corresponding Regulators
 
