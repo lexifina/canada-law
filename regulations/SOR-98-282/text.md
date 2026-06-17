@@ -8,7 +8,7 @@ Registration 1998-05-07
 
 Medical Devices Regulations
 
-P.C. 1998-783 1998-5-7
+P.C. 1998-783 1998-05-07
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Health, pursuant to subsections 3(3), 30(1) and 37(1)a of the Food and Drugs Act, hereby makes the annexed Medical Devices Regulations.
 
