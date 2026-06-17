@@ -8,7 +8,7 @@ Registration 2026-06-04
 
 Order Exempting Certain Navigable Waters Located in Newfoundland and Labrador from the Application of Sections 22 and 23 of the Canadian Navigable Waters Act
 
-P.C. 2026-551 2026-6-4
+P.C. 2026-551 2026-06-04
 
 Whereas the Minister of Transport has received an application to exempt the navigable waters listed in the schedule to the annexed Order from the application of sections 22a and 23b of the Canadian Navigable Waters Actc;
 
