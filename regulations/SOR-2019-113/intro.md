@@ -8,7 +8,7 @@ Registration 2019-05-06
 
 Transportation of Dangerous Goods by Rail Security Regulations
 
-P.C. 2019-413 2019-5-3
+P.C. 2019-413 2019-05-03
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Transport, pursuant to sections 27a and 27.1b of the Transportation of Dangerous Goods Act, 1992c, makes the annexed Transportation of Dangerous Goods by Rail Security Regulations.
 
