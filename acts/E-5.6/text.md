@@ -8112,7 +8112,7 @@ History:
 
 - 18 The following applies in place of Schedule I:
 
-- SCHEDULE I(Subsection 12(2))
+- SCHEDULE I (Subsection 12(2))
 
 - Table of Weeks of Benefit
 
