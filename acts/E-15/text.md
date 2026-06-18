@@ -14,9 +14,7 @@ Marginal note: Short title
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 1
 
@@ -224,9 +222,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 2
 
@@ -276,9 +272,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 3
 
@@ -320,9 +314,7 @@ Marginal note: Tax on premiums in respect of insurance effected outside Canada
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 4
 
@@ -356,9 +348,7 @@ Marginal note: Returns
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 5
 
@@ -370,9 +360,7 @@ Marginal note: Examination of books and records
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 6
 
@@ -402,9 +390,7 @@ Marginal note: Definition
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 7
 
@@ -446,9 +432,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 8
 
@@ -464,9 +448,7 @@ Marginal note: Binding on Her Majesty
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 9
 
@@ -500,9 +482,7 @@ Marginal note: Tax imposed
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 10
 
@@ -560,9 +540,7 @@ Marginal note: Amount of tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 11
 
@@ -598,9 +576,7 @@ Marginal note: Specific tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 12
 
@@ -682,9 +658,7 @@ Marginal note: Amount of tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 13
 
@@ -726,9 +700,7 @@ Marginal note: More than one amount payable
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 7, c. 7 (2nd Supp.), s. 5, c. 12 (4th Supp.), s. 4
 
@@ -748,9 +720,7 @@ Marginal note: When and by whom tax payable
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 12
 
@@ -762,9 +732,7 @@ Marginal note: Employees of foreign country
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 13
 
@@ -786,9 +754,7 @@ Marginal note: Amount deemed paid in Canada
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 14
 
@@ -802,9 +768,7 @@ Marginal note: Elimination of air transportation tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1996, c. 20, s. 104
 
@@ -830,9 +794,7 @@ Marginal note: Duty to apply for licence
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 17
 
@@ -870,9 +832,7 @@ Marginal note: Duty of licensed air carrier
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 18
 
@@ -888,9 +848,7 @@ Marginal note: Debt to Her Majesty
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 16
 
@@ -978,9 +936,7 @@ Marginal note: Monthly return of taxes
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 20
 
@@ -1108,9 +1064,7 @@ Marginal note: Interpretation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 5
 
@@ -1128,9 +1082,7 @@ Marginal note: Prepaid amounts
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 6
 
@@ -1160,9 +1112,7 @@ Marginal note: Regulations
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 21
 
@@ -1244,9 +1194,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 11, c. 12 (4th Supp.), s. 7
 
@@ -1258,9 +1206,7 @@ Marginal note: Binding on the Crown
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 11
 
@@ -1272,9 +1218,7 @@ Marginal note: Imposition of tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 11, c. 7 (2nd Supp.), s. 8, c. 42 (2nd Supp.), s. 2, c. 12 (4th Supp.), s. 8
 
@@ -1314,9 +1258,7 @@ Marginal note: Relief from tax for licensee
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 11
 
@@ -1332,9 +1274,7 @@ Marginal note: Where service provided to non-arm’s length person
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 11, c. 12 (4th Supp.), s. 9
 
@@ -1368,9 +1308,7 @@ Marginal note: Security
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 11
 
@@ -1392,9 +1330,7 @@ Marginal note: Diversions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 11
 
@@ -1418,9 +1354,7 @@ Marginal note: Application for licence
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 11, c. 7 (2nd Supp.), s. 9
 
@@ -1430,9 +1364,7 @@ Marginal note: Issue of licence
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 11
 
@@ -1442,9 +1374,7 @@ Marginal note: Cancellation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 11
 
@@ -1462,9 +1392,7 @@ Marginal note: Regulations
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 11, c. 12 (4th Supp.), s. 10
 
@@ -1488,9 +1416,7 @@ increase the amount charged for a taxable service by an amount not exceeding the
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 11
 
@@ -1576,9 +1502,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 11
 
@@ -1590,9 +1514,7 @@ Marginal note: Binding on Her Majesty
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 11
 
@@ -1616,9 +1538,7 @@ Marginal note: Imposition of tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 11
 
@@ -1648,9 +1568,7 @@ Marginal note: Where service acquired by licensee
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 11
 
@@ -1674,9 +1592,7 @@ Marginal note: Relief from tax for residential telephone service
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 11
 
@@ -1702,9 +1618,7 @@ Marginal note: Relief from tax for diplomats
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 11
 
@@ -1726,9 +1640,7 @@ Marginal note: Relief from tax for licence holders under this Part
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 11
 
@@ -1748,9 +1660,7 @@ Marginal note: Diversions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 11
 
@@ -1770,9 +1680,7 @@ Marginal note: Application for licence
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 11
 
@@ -1802,9 +1710,7 @@ Marginal note: Duty of licensee
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 11
 
@@ -1876,9 +1782,7 @@ Marginal note: Monthly return of taxes
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 11
 
@@ -2000,9 +1904,7 @@ Marginal note: Interpretation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 11
 
@@ -2020,9 +1922,7 @@ Marginal note: Regulations
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 11
 
@@ -2054,9 +1954,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 20
 
@@ -2152,9 +2050,7 @@ Marginal note: Tax on various articles at schedule rates
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 23
 
@@ -2202,9 +2098,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 26, s. 87
 
@@ -2212,9 +2106,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 25, s. 56
 
@@ -2228,9 +2120,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2001, c. 16, s. 18
 
@@ -2242,9 +2132,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2001, c. 16, s. 18
 
@@ -2256,9 +2144,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2001, c. 16, s. 18
 
@@ -2270,9 +2156,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 25, s. 56
 
@@ -2284,9 +2168,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 29, s. 5
 
@@ -2300,9 +2182,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 26, s. 60
 
@@ -2312,9 +2192,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 25, s. 56
 
@@ -2326,9 +2204,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 29, s. 6
 
@@ -2342,9 +2218,7 @@ History:
 
 - 23.32 [Repealed, 2002, c. 22, s. 417]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - 1994, c. 29, s. 6
 
@@ -2360,9 +2234,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 29, s. 6
 
@@ -2374,9 +2246,7 @@ History:
 
 - 23.34 [Repealed, 2001, c. 16, s. 24]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - 1994, c. 29, s. 6
 
@@ -2390,9 +2260,7 @@ History:
 
 - 23.341 [Repealed, 2001, c. 16, s. 24]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - 1995, c. 36, s. 4
 
@@ -2408,9 +2276,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 29, s. 6
 
@@ -2424,9 +2290,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 29, s. 6
 
@@ -2446,9 +2310,7 @@ Marginal note: Security that true returns rendered
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 24
 
@@ -2460,9 +2322,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 25
 
@@ -2472,9 +2332,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 26
 
@@ -2486,9 +2344,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 27
 
@@ -2502,9 +2358,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 28
 
@@ -2516,9 +2370,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 25, s. 57
 
@@ -2530,9 +2382,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 29
 
@@ -2546,9 +2396,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 30
 
@@ -2562,9 +2410,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 31
 
@@ -2578,9 +2424,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 32
 
@@ -2594,9 +2438,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 33
 
@@ -2610,9 +2452,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 34
 
@@ -2674,9 +2514,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 42
 
@@ -2696,9 +2534,7 @@ he shall, for the purposes of this Part, be deemed to have manufactured or produ
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 26
 
@@ -2708,9 +2544,7 @@ Marginal note: Manufacturer of beverages in retail outlet deemed not to be manuf
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 14
 
@@ -2718,9 +2552,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 44
 
@@ -2732,9 +2564,7 @@ Marginal note: Retreader of tires deemed manufacturer
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 26
 
@@ -2744,9 +2574,7 @@ Marginal note: Deemed sale
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 17
 
@@ -2776,9 +2604,7 @@ Marginal note: Calculation of sale price and duty paid value
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 46
 
@@ -2804,9 +2630,7 @@ and the charge made shall be deemed to be the sale price.
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1980-81-82-83, c. 68, s. 8
 
@@ -2836,9 +2660,7 @@ Marginal note: Application by manufacturer
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 48
 
@@ -2872,9 +2694,7 @@ Marginal note: Revocation of approval
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 49
 
@@ -3014,9 +2834,7 @@ Marginal note: Consumption or sales tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 50
 
@@ -3078,9 +2896,7 @@ Marginal note: Adjustment of rates of tax on certain petroleum products
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 17, c. 42 (2nd Supp.), s. 6, c. 12 (4th Supp.), s. 17
 
@@ -3098,9 +2914,7 @@ Marginal note: Goods exempted
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 51
 
@@ -3142,9 +2956,7 @@ Marginal note: Appropriation by manufacturer or producer
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 52
 
@@ -3154,9 +2966,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 53
 
@@ -3182,9 +2992,7 @@ Marginal note: Manufacturers’ licences
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 31
 
@@ -3218,9 +3026,7 @@ Marginal note: Licensed wholesaler or jobber
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 55
 
@@ -3244,9 +3050,7 @@ Marginal note: Cancellation of licence
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 56
 
@@ -3268,9 +3072,7 @@ Marginal note: Powers of Minister
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 57
 
@@ -3290,9 +3092,7 @@ Marginal note: Deemed sale price
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 58
 
@@ -3340,9 +3140,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 22, c. 7 (2nd Supp.), s. 20, c. 12 (4th Supp.), s. 20, c. 47 (4th Supp.), s. 52
 
@@ -3414,9 +3212,7 @@ Marginal note: Regulations
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 59
 
@@ -3440,9 +3236,7 @@ Marginal note: Preparation and use of stamps
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 36
 
@@ -3452,9 +3246,7 @@ Marginal note: Cancellation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 37
 
@@ -3464,9 +3256,7 @@ Marginal note: Liability
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 38
 
@@ -3482,9 +3272,7 @@ Marginal note: Appointment of stamp vendors
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 39
 
@@ -3504,9 +3292,7 @@ Marginal note: Application for licence
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 64
 
@@ -3520,9 +3306,7 @@ Marginal note: Offence and punishment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 41
 
@@ -3538,9 +3322,7 @@ Marginal note: Exemption on exported goods
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 66
 
@@ -3558,9 +3340,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 25, s. 59
 
@@ -3578,9 +3358,7 @@ Marginal note: Taxes on goods imported by Crown
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 67
 
@@ -3598,9 +3376,7 @@ Marginal note: Payment where error
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 68
 
@@ -3644,9 +3420,7 @@ Marginal note: Payment for end-users — diesel fuel
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 29, s. 43
 
@@ -3672,9 +3446,7 @@ Marginal note: Payment to end-users — specially equipped van
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 29, s. 43
 
@@ -3690,9 +3462,7 @@ Marginal note: Payment where goods exported
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -3712,9 +3482,7 @@ Marginal note: Payment where adjustment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -3724,9 +3492,7 @@ Marginal note: Payment where adjustment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -3742,9 +3508,7 @@ an amount equal to the proportion of the amount of that tax that the amount of t
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -3766,9 +3530,7 @@ Marginal note: Payment where use by province
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -3790,9 +3552,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34, c. 12 (4th Supp.), s. 23
 
@@ -3804,9 +3564,7 @@ Marginal note: Payment where adjustment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 24
 
@@ -3826,9 +3584,7 @@ an amount equal to the proportion of the amount of that tax that the uses referr
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 24
 
@@ -3838,9 +3594,7 @@ Marginal note: Payment where resale
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 24
 
@@ -3930,9 +3684,7 @@ Marginal note: Payment where certain uses of gasoline
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -3948,9 +3700,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 29, s. 7
 
@@ -3960,9 +3710,7 @@ History:
 
 - 68.162 [Repealed, 2001, c. 16, s. 27]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - 1994, c. 29, s. 7
 
@@ -3970,9 +3718,7 @@ History:
 
 - 68.163 [Repealed, 2001, c. 16, s. 27]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - 1994, c. 29, s. 7
 
@@ -3980,9 +3726,7 @@ History:
 
 - 68.164 [Repealed, 2001, c. 16, s. 27]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - 1994, c. 29, s. 7
 
@@ -3990,9 +3734,7 @@ History:
 
 - 68.165 [Repealed, 2001, c. 16, s. 27]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - 1994, c. 29, s. 7
 
@@ -4002,9 +3744,7 @@ History:
 
 - 68.166 [Repealed, 2001, c. 16, s. 27]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - 1994, c. 29, s. 7
 
@@ -4012,9 +3752,7 @@ History:
 
 - 68.167 [Repealed, 2001, c. 16, s. 27]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - 1994, c. 29, s. 7
 
@@ -4022,9 +3760,7 @@ History:
 
 - 68.168 [Repealed, 2001, c. 16, s. 27]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - 1994, c. 29, s. 7
 
@@ -4032,9 +3768,7 @@ History:
 
 - 68.169 [Repealed, 2001, c. 16, s. 27]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - 1994, c. 29, s. 7
 
@@ -4054,9 +3788,7 @@ Marginal note: Payment where use as ships’ stores
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -4070,9 +3802,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2001, c. 16, s. 28
 
@@ -4082,9 +3812,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2001, c. 16, s. 28
 
@@ -4110,9 +3838,7 @@ Marginal note: Payment where goods in inventory
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -4156,9 +3882,7 @@ Marginal note: Payment — use by province
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -4184,9 +3908,7 @@ Marginal note: Payment where subsequent exempt sale
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -4210,9 +3932,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34, c. 12 (4th Supp.), s. 25
 
@@ -4224,9 +3944,7 @@ Marginal note: Payment where warranty
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -4250,9 +3968,7 @@ Definition of system goods
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -4328,9 +4044,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34, c. 12 (4th Supp.), ss. 26, 27
 
@@ -4348,9 +4062,7 @@ an amount equal to the amount of that tax shall, subject to this Part, be paid t
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -4370,9 +4082,7 @@ an amount equal to the amount of that tax shall, subject to this Part, be paid t
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -4392,9 +4102,7 @@ Definition of incinerator goods
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -4416,9 +4124,7 @@ Definition of qualified goods
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34
 
@@ -4428,9 +4134,7 @@ Marginal note: Payment where tourist literature printed
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 34, c. 42 (2nd Supp.), s. 7
 
@@ -4448,9 +4152,7 @@ Marginal note: Payment where motor fuel purchased by diplomats
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 42 (2nd Supp.), s. 8
 
@@ -4584,9 +4286,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1992, c. 29, s. 1
 
@@ -4712,9 +4412,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2002, c. 22, s. 428
 
@@ -4910,9 +4608,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 69
 
@@ -4954,9 +4650,7 @@ Marginal note: Drawback on certain goods
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 70
 
@@ -5044,9 +4738,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 3
 
@@ -5056,9 +4748,7 @@ Marginal note: Statutory recovery rights only
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 71
 
@@ -5116,9 +4806,7 @@ Definition of application
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 72
 
@@ -5162,9 +4850,7 @@ Marginal note: Deductions of tax, other than Part I tax, where no application
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 73
 
@@ -5174,9 +4860,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), ss. 29, 34
 
@@ -5204,9 +4888,7 @@ Marginal note: Deductions of tax, other than Part I tax, where application
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 74
 
@@ -5228,9 +4910,7 @@ Marginal note: Recovery of deduction from licensee
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 75
 
@@ -5240,17 +4920,13 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 15 (1st Supp.), s. 25, c. 7 (2nd Supp.), ss. 31, 34
 
 - 75.2 [Repealed, R.S., 1985, c. 7 (2nd Supp.), s. 34]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - R.S., 1985, c. 15 (1st Supp.), s. 25, c. 7 (2nd Supp.), ss. 32, 34
 
@@ -5260,9 +4936,7 @@ Marginal note: Calculation of payment or deduction
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 76
 
@@ -5274,9 +4948,7 @@ Marginal note: Restriction on refunds and credits
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 77
 
@@ -5324,9 +4996,7 @@ Marginal note: Determination of fiscal months
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 78
 
@@ -5380,9 +5050,7 @@ Marginal note: Reporting period — general
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 25, s. 129
 
@@ -5408,9 +5076,7 @@ Marginal note: Returns and payments
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 79
 
@@ -5434,9 +5100,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2003, c. 15, s. 100
 
@@ -5452,9 +5116,7 @@ Marginal note: Amounts owing of $2 or less in total
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2003, c. 15, s. 100
 
@@ -5478,9 +5140,7 @@ Marginal note: Compound interest on amounts not paid when required
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2003, c. 15, s. 100
 
@@ -5494,9 +5154,7 @@ Marginal note: Compound interest on amounts owed by Her Majesty
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2003, c. 15, s. 100
 
@@ -5506,9 +5164,7 @@ Marginal note: Application of interest provisions if Act amended
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2003, c. 15, s. 100
 
@@ -5516,9 +5172,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 33
 
@@ -5540,9 +5194,7 @@ Marginal note: Filing of return by mail
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 33
 
@@ -5560,9 +5212,7 @@ Marginal note: Report by licence holders
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 80
 
@@ -5594,9 +5244,7 @@ Marginal note: Security generally
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 37
 
@@ -5616,9 +5264,7 @@ Marginal note: Certificate before distribution
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 81
 
@@ -5676,9 +5322,7 @@ Marginal note: Assessment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -5716,9 +5360,7 @@ Marginal note: Sums not assessable
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -5736,9 +5378,7 @@ Marginal note: Liability not affected
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -5834,9 +5474,7 @@ Marginal note: Notice of assessment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -5864,9 +5502,7 @@ Marginal note: Payment by Minister on assessment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -5960,9 +5596,7 @@ Marginal note: Objection to assessment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -5994,9 +5628,7 @@ Marginal note: Payment by Minister on objection
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -6042,9 +5674,7 @@ Marginal note: Objection to determination
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -6068,9 +5698,7 @@ Marginal note: Payment by Minister
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -6084,9 +5712,7 @@ Marginal note: Appeal to Tribunal from assessment or determination of Minister
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6100,9 +5726,7 @@ Marginal note: Appeal to Court from assessment or determination of Minister
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6122,9 +5746,7 @@ Marginal note: Appeal to Tribunal or Court from assessment or determination of M
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6144,9 +5766,7 @@ Marginal note: Appeal to Tribunal or Court where no decision
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6166,9 +5786,7 @@ Marginal note: Appeal to Tribunal or Federal Court
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6180,9 +5798,7 @@ Marginal note: Appeal to Court from decision of Tribunal
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6198,9 +5814,7 @@ Marginal note: Notice to Commissioner
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6214,9 +5828,7 @@ Marginal note: Hearing of appeal
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6242,9 +5854,7 @@ Marginal note: Disposition of appeal
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6282,9 +5892,7 @@ Marginal note: Institution of appeal to Court
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6302,9 +5910,7 @@ Marginal note: Notice to Tribunal
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6320,9 +5926,7 @@ Marginal note: Hearing of appeal
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -6350,9 +5954,7 @@ Marginal note: Disposition of appeal
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6402,9 +6004,7 @@ Marginal note: Extension of time by Tribunal
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6476,9 +6076,7 @@ Marginal note: Right to institute proceedings or apply for extensions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -6506,9 +6104,7 @@ Marginal note: Interventions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6518,9 +6114,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6564,9 +6158,7 @@ Marginal note: Reference to Federal Court
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -6588,9 +6180,7 @@ Marginal note: Reference to Federal Court
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -6658,9 +6248,7 @@ Marginal note: Payment by Minister on appeal
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38, c. 47 (4th Supp.), s. 52
 
@@ -6700,9 +6288,7 @@ Marginal note: Deemed tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 38
 
@@ -6718,9 +6304,7 @@ Marginal note: Dishonoured instruments
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2006, c. 4, s. 132
 
@@ -6820,9 +6404,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 82
 
@@ -6846,9 +6428,7 @@ Marginal note: Certificate of default
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 83
 
@@ -6898,9 +6478,7 @@ Marginal note: Garnishment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 84
 
@@ -6914,9 +6492,7 @@ Marginal note: Retention by deduction or set-off
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 85
 
@@ -6980,9 +6556,7 @@ Marginal note: Exclusion of penalties and fines for offences
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 86
 
@@ -7036,9 +6610,7 @@ Marginal note: Collection in jeopardy
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 87
 
@@ -7056,9 +6628,7 @@ Marginal note: Waiver or cancellation of interest or penalty
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 88
 
@@ -7076,9 +6646,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 89
 
@@ -7086,9 +6654,7 @@ History:
 
 - 90 [Repealed, R.S., 1985, c. 7 (2nd Supp.), s. 41]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - R.S., 1985, c. E-15, s. 90
 
@@ -7096,9 +6662,7 @@ History:
 
 - 91 [Repealed, R.S., 1985, c. 7 (2nd Supp.), s. 41]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - R.S., 1985, c. E-15, s. 91
 
@@ -7106,9 +6670,7 @@ History:
 
 - 92 [Repealed, R.S., 1985, c. 7 (2nd Supp.), s. 41]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - R.S., 1985, c. E-15, s. 92
 
@@ -7116,9 +6678,7 @@ History:
 
 - 93 [Repealed, R.S., 1985, c. 7 (2nd Supp.), s. 41]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - R.S., 1985, c. E-15, s. 93
 
@@ -7126,9 +6686,7 @@ History:
 
 - 94 [Repealed, R.S., 1985, c. 7 (2nd Supp.), s. 41]
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - R.S., 1985, c. E-15, s. 94
 
@@ -7144,9 +6702,7 @@ Marginal note: Application of penalties and fines
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 95
 
@@ -7162,9 +6718,7 @@ Marginal note: Failure to file a return when required
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2006, c. 4, s. 135
 
@@ -7196,9 +6750,7 @@ Marginal note: False statements or omissions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2014, c. 20, s. 85
 
@@ -7222,9 +6774,7 @@ Marginal note: Punishment for failure to pay or collect taxes or affix stamps
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 96
 
@@ -7236,9 +6786,7 @@ Marginal note: Failing to file return
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 97
 
@@ -7290,9 +6838,7 @@ Marginal note: Offences for false statements
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 29, s. 10
 
@@ -7310,9 +6856,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 29, s. 10
 
@@ -7328,9 +6872,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 29, s. 10
 
@@ -7344,9 +6886,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 29, s. 10
 
@@ -7360,9 +6900,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 29, s. 10
 
@@ -7416,9 +6954,7 @@ Marginal note: Books and records
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 98
 
@@ -7436,9 +6972,7 @@ Marginal note: Inspection
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 29, s. 11
 
@@ -7450,9 +6984,7 @@ Marginal note: Electronic funds transfer
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 29, s. 11
 
@@ -7486,9 +7018,7 @@ Marginal note: Provision of documents may be required
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 99
 
@@ -7522,9 +7052,7 @@ Marginal note: Order for compliance
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 100
 
@@ -7556,9 +7084,7 @@ is guilty of an offence and, in addition to any penalty otherwise provided, is l
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 101
 
@@ -7572,9 +7098,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 102
 
@@ -7598,9 +7122,7 @@ Marginal note: Unnamed persons
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 49
 
@@ -7616,9 +7138,7 @@ Marginal note: Application of Customs Act
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 103
 
@@ -7640,9 +7160,7 @@ Marginal note: Service
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 104
 
@@ -7772,9 +7290,7 @@ Marginal note: Proof of service by registered or certified mail
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 105
 
@@ -7804,9 +7320,7 @@ Marginal note: Evidence of filing
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 106
 
@@ -7844,9 +7358,7 @@ Marginal note: Presumption
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 50
 
@@ -7890,9 +7402,7 @@ Marginal note: Inquiries
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 61
 
@@ -7900,9 +7410,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 108
 
@@ -7914,9 +7422,7 @@ Marginal note: Penalty for collecting excess sums
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 63
 
@@ -7926,9 +7432,7 @@ Marginal note: Time limited for prosecution
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 64
 
@@ -7942,9 +7446,7 @@ Marginal note: Action against officers
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 65
 
@@ -7962,9 +7464,7 @@ Marginal note: Time and place of action
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 66
 
@@ -7974,9 +7474,7 @@ Marginal note: Officer may tender amends
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 67
 
@@ -7986,9 +7484,7 @@ Marginal note: If defendants acted on probable cause
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 68
 
@@ -8002,9 +7498,7 @@ Marginal note: Punishment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., c. E-13, s. 69
 
@@ -8034,9 +7528,7 @@ Marginal note: Incorrect statements as to use
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, s. 116
 
@@ -8066,9 +7558,7 @@ Meaning of taxable service
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -8122,9 +7612,7 @@ Marginal note: Tax under Part VI
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -8140,9 +7628,7 @@ Marginal note: Revocation of approval
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -8240,9 +7726,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -8344,9 +7828,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -8360,9 +7842,7 @@ Marginal note: Application of anti-avoidance rule
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 8
 
@@ -8380,9 +7860,7 @@ Marginal note: Application
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -9528,9 +9006,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -9622,9 +9098,7 @@ Marginal note: Compound interest
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -9636,9 +9110,7 @@ Marginal note: Negative amounts
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -9658,9 +9130,7 @@ Marginal note: Arm’s length
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -9686,9 +9156,7 @@ Marginal note: Associated persons
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -9746,9 +9214,7 @@ Marginal note: Closely related corporation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -9836,9 +9302,7 @@ Meaning of small supplier division
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -9916,9 +9380,7 @@ Marginal note: Supply by small supplier division
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 13
 
@@ -9950,9 +9412,7 @@ Marginal note: Members of unincorporated organizations
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -9970,9 +9430,7 @@ Marginal note: Arrangements deemed to be trusts
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2017, c. 33, s. 107
 
@@ -10000,9 +9458,7 @@ Marginal note: Segregated fund a separate person
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -10046,9 +9502,7 @@ Marginal note: Person resident in Canada
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -10094,9 +9548,7 @@ Marginal note: Person resident in a province
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 152
 
@@ -10114,9 +9566,7 @@ Marginal note: Agreement as supply
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -10126,9 +9576,7 @@ Marginal note: Transfer of security interest
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -10144,9 +9592,7 @@ to a person who is the sponsor of an activity of the body for use by the person 
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -10186,9 +9632,7 @@ Marginal note: Lease etc. of property
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -10238,9 +9682,7 @@ Marginal note: Lease, etc. of property
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 154
 
@@ -10252,9 +9694,7 @@ Marginal note: Supply of real property partly outside province
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 154
 
@@ -10264,9 +9704,7 @@ Marginal note: Separate supplies of freight services
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 154
 
@@ -10300,9 +9738,7 @@ Definition telecommunications channel
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 154
 
@@ -10312,9 +9748,7 @@ Marginal note: Coverings and containers
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -10330,9 +9764,7 @@ the other property or service shall be deemed to form part of the particular pro
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -10352,9 +9784,7 @@ the supply of each of the services and properties shall be deemed to be a supply
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -10372,9 +9802,7 @@ the supply of the security shall be deemed to be a supply of a membership and no
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -10406,9 +9834,7 @@ Marginal note: Use in commercial activities
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -10514,9 +9940,7 @@ Marginal note: Meaning of endeavour
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 9, s. 4
 
@@ -10952,9 +10376,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 12, s. 57
 
@@ -11004,9 +10426,7 @@ Marginal note: Disposition of personal property
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 18
 
@@ -11022,9 +10442,7 @@ Marginal note: Sale of personal property of a municipality
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2004, c. 22, s. 30
 
@@ -11084,9 +10502,7 @@ Marginal note: General rule — in Canada
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -11116,9 +10532,7 @@ Marginal note: Billing location
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 7
 
@@ -11138,9 +10552,7 @@ Marginal note: Supply by non-resident
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -11154,9 +10566,7 @@ Marginal note: Supply by mail or courier
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 21
 
@@ -11166,9 +10576,7 @@ Marginal note: Supply before release
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -11188,9 +10596,7 @@ the commodity is deemed not to be exported or imported in the course of that tra
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 21
 
@@ -11200,9 +10606,7 @@ Marginal note: Supply in a province
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 158
 
@@ -11210,9 +10614,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -11238,9 +10640,7 @@ Marginal note: Supplies by governments and municipalities
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -11250,9 +10650,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -11308,9 +10706,7 @@ Marginal note: Small suppliers
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -11354,9 +10750,7 @@ Meaning of gross revenue
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 9, s. 6
 
@@ -11562,9 +10956,7 @@ Marginal note: Financial institutions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -11676,9 +11068,7 @@ Marginal note: Election for exempt supplies
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -11696,9 +11086,7 @@ Marginal note: Effect of election under subsection 150(1)
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -11724,9 +11112,7 @@ Marginal note: When consideration due
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -11912,9 +11298,7 @@ Marginal note: Value of consideration
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -11942,9 +11326,7 @@ Meaning of provincial levy
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -11976,9 +11358,7 @@ Marginal note: Non-arm’s length supplies
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -12194,9 +11574,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -12318,9 +11696,7 @@ Marginal note: Meaning of selected qualifying employer
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -12344,9 +11720,7 @@ Marginal note: Tax refund discounts
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -12356,9 +11730,7 @@ Marginal note: Value in Canadian currency
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -12388,9 +11760,7 @@ Marginal note: Coin-operated devices
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -12400,9 +11770,7 @@ Marginal note: Early or late payments
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -12486,9 +11854,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -12510,9 +11876,7 @@ shall be deemed not to be consideration for a supply.
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 29
 
@@ -12612,9 +11976,7 @@ Marginal note: Consideration for portions of tour package
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -12626,9 +11988,7 @@ Marginal note: Donation — value of consideration
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -12660,9 +12020,7 @@ Meaning of feed
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 30
 
@@ -12680,9 +12038,7 @@ the amount shall be deemed not to be consideration for a supply.
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 30
 
@@ -12708,9 +12064,7 @@ Marginal note: Imposition of goods and services tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -12744,9 +12098,7 @@ Marginal note: Pay telephones
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 160
 
@@ -12766,9 +12118,7 @@ Marginal note: Calculation of tax on several supplies
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 160
 
@@ -12784,9 +12134,7 @@ Marginal note: Supply by small supplier not a registrant
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -12834,9 +12182,7 @@ Marginal note: Supply of assets of business
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -12854,9 +12200,7 @@ Marginal note: Goodwill
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 33
 
@@ -13002,9 +12346,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 18, s. 9
 
@@ -13022,9 +12364,7 @@ Marginal note: Supplies to non-resident persons of admissions to conventions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 34
 
@@ -13110,9 +12450,7 @@ Marginal note: General rule
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -13202,9 +12540,7 @@ Marginal note: General rule for credits
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -13256,9 +12592,7 @@ Marginal note: Restriction
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -13312,9 +12646,7 @@ Marginal note: Person becoming registrant
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -13370,9 +12702,7 @@ Marginal note: Small suppliers
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 38
 
@@ -13406,9 +12736,7 @@ Marginal note: Use by registrant
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -14186,9 +13514,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 12, s. 58
 
@@ -14220,9 +13546,7 @@ Marginal note: Pension entity — assessment of supplier
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2023, c. 26, s. 116
 
@@ -14314,9 +13638,7 @@ Marginal note: Excluded amount
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2017, c. 33, s. 115
 
@@ -14430,9 +13752,7 @@ Marginal note: Employee and shareholder benefits
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -14508,9 +13828,7 @@ the following rules apply:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -14556,9 +13874,7 @@ Marginal note: Employee, partner or volunteer reimbursement
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -14614,9 +13930,7 @@ the following rules apply:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, ss. 24, 168
 
@@ -14668,9 +13982,7 @@ Marginal note: Acquisition of used returnable containers
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -14772,9 +14084,7 @@ Marginal note: Supply on behalf of person not required to collect tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -14812,9 +14122,7 @@ Meaning of collective society
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 34, s. 415
 
@@ -15046,9 +14354,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -15096,9 +14402,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 43
 
@@ -15160,9 +14464,7 @@ Marginal note: Application for alternate collection method
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 43
 
@@ -15346,9 +14648,7 @@ Marginal note: Effect of approval for direct seller
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 43
 
@@ -15538,9 +14838,7 @@ Marginal note: Effect of approval for distributor
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 43
 
@@ -15642,9 +14940,7 @@ Marginal note: Products held at time of approval
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 43
 
@@ -15706,9 +15002,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 43
 
@@ -15756,9 +15050,7 @@ Meaning of specified service
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 32
 
@@ -15848,9 +15140,7 @@ Definition of specified supply
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 18, s. 13
 
@@ -16352,9 +15642,7 @@ Marginal note: Drop shipment — deemed supply
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -16392,9 +15680,7 @@ the particular person shall be deemed
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -16412,9 +15698,7 @@ Marginal note: Restriction on recovery
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2014, c. 20, s. 43
 
@@ -16434,9 +15718,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 31
 
@@ -16536,9 +15818,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -16610,9 +15890,7 @@ the following rules apply:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 46
 
@@ -16626,9 +15904,7 @@ Marginal note: Gift certificates
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 46
 
@@ -16670,9 +15946,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 34
 
@@ -16734,9 +16008,7 @@ Marginal note: Forfeiture, extinguished debt, etc.
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -17008,9 +16280,7 @@ Marginal note: Seizure and repossession
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -17236,9 +16506,7 @@ Marginal note: Supply to insurer on settlement of claim
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -17332,9 +16600,7 @@ Marginal note: Carrying on construction
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 37
 
@@ -17360,9 +16626,7 @@ Marginal note: Financial services – input tax credits
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -17446,9 +16710,7 @@ Marginal note: Definition of unit
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -17498,9 +16760,7 @@ Marginal note: Bets and games of chance
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -17560,9 +16820,7 @@ Marginal note: Prizes
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -17660,9 +16918,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 52
 
@@ -17730,9 +16986,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2023, c. 26, s. 118
 
@@ -17758,9 +17012,7 @@ the organization shall be deemed to have made an exempt supply to the person and
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -17772,9 +17024,7 @@ Marginal note: Government fees
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 53
 
@@ -17794,9 +17044,7 @@ the supply shall be deemed to have been made otherwise than in the course of a c
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 53
 
@@ -17928,9 +17176,7 @@ Marginal note: Conversion to residential use
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -17950,9 +17196,7 @@ Marginal note: Construction of mobile or floating home
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 55
 
@@ -18128,9 +17372,7 @@ Marginal note: Self-supply of single unit residential complex or residential con
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -18292,9 +17534,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 38
 
@@ -18312,9 +17552,7 @@ Marginal note: Non-substantial renovation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -18346,9 +17584,7 @@ Marginal note: New housing — assignment of agreement
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2022, c. 10, s. 52
 
@@ -18428,9 +17664,7 @@ Marginal note: Sale of real property
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -18474,9 +17708,7 @@ Marginal note: Incorrect statement
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -18494,9 +17726,7 @@ Marginal note: Prescribed property
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -18522,9 +17752,7 @@ Marginal note: Residential complex not capital property
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 59
 
@@ -18548,9 +17776,7 @@ Marginal note: Last acquisition or importation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 60
 
@@ -18566,9 +17792,7 @@ Marginal note: Intended and actual use
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -18596,9 +17820,7 @@ Marginal note: Appropriation to use as capital property
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 61
 
@@ -18620,9 +17842,7 @@ the extent to which the registrant changed the use of the property in commercial
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -18644,9 +17864,7 @@ Marginal note: Use in supply of financial services
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -18684,9 +17902,7 @@ Marginal note: Basic tax content of property of a municipality
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 64
 
@@ -18732,9 +17948,7 @@ Marginal note: Application
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -18786,9 +18000,7 @@ Marginal note: Application
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -18808,9 +18020,7 @@ Marginal note: Credit on sale of personal property of a municipality
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2004, c. 22, s. 34
 
@@ -18854,9 +18064,7 @@ Marginal note: Value of passenger vehicle
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -18978,9 +18186,7 @@ Marginal note: Improvement to passenger vehicle
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -19070,9 +18276,7 @@ Marginal note: Sale of passenger vehicle
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -19096,9 +18300,7 @@ Marginal note: Application
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -19194,9 +18396,7 @@ Marginal note: Financial institution making election for exempt supplies
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -19274,9 +18474,7 @@ Marginal note: Application
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -19330,9 +18528,7 @@ Marginal note: Individual ceasing use in commercial activities
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -19384,9 +18580,7 @@ Marginal note: Acquisition of capital real property by individual
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -19412,9 +18606,7 @@ Marginal note: Real property of certain public service bodies
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -19430,9 +18622,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -19482,9 +18672,7 @@ Marginal note: Election for real property of a public service body
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -19606,9 +18794,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -19682,9 +18868,7 @@ Marginal note: Residence indicators
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -19746,9 +18930,7 @@ Marginal note: Threshold amount
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -19804,9 +18986,7 @@ Marginal note: Specified supply — operator
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -19832,9 +19012,7 @@ Marginal note: Supply — Canada
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -19844,9 +19022,7 @@ Marginal note: Billing agent
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -19860,9 +19036,7 @@ Marginal note: Disclosure of tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -19888,9 +19062,7 @@ Marginal note: Restrictions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -19920,9 +19092,7 @@ Marginal note: Return
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -19962,9 +19132,7 @@ Marginal note: Definition of qualifying foreign currency
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -19974,9 +19142,7 @@ Marginal note: Prohibition
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -19986,9 +19152,7 @@ Marginal note: Information return — accommodation platform operator
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -20020,9 +19184,7 @@ Marginal note: Definition of specified recipient
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -20074,9 +19236,7 @@ Marginal note: Qualifying supply — operator
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -20098,9 +19258,7 @@ Marginal note: Notification and records — warehouse
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -20110,9 +19268,7 @@ Marginal note: Information return — operator
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 107
 
@@ -20124,9 +19280,7 @@ Marginal note: Imposition of goods and services tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -20160,9 +19314,7 @@ Meaning of commercial goods
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 198
 
@@ -20174,9 +19326,7 @@ Marginal note: Exception
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -20186,9 +19336,7 @@ Marginal note: Security
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 78
 
@@ -20228,9 +19376,7 @@ Marginal note: Import certificate
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 78
 
@@ -20242,9 +19388,7 @@ Marginal note: Payment of taxes
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -20258,9 +19402,7 @@ Marginal note: Deduction
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 200
 
@@ -20286,9 +19428,7 @@ Marginal note: Value of goods
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -20370,9 +19510,7 @@ Marginal note: Rebate for returned goods
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 81
 
@@ -20414,9 +19552,7 @@ Meaning of determination of the tax status
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -20730,9 +19866,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -20916,9 +20050,7 @@ Marginal note: Qualifying taxpayer
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 12, s. 62
 
@@ -20964,9 +20096,7 @@ Marginal note: Election
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 12, s. 62
 
@@ -20976,9 +20106,7 @@ Marginal note: Imposition of goods and services tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -21010,9 +20138,7 @@ Marginal note: Imposition of goods and services tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 12, s. 63
 
@@ -21166,9 +20292,7 @@ Marginal note: Tax in participating province
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 203
 
@@ -21192,9 +20316,7 @@ Marginal note: When tax payable
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 203
 
@@ -21210,9 +20332,7 @@ Marginal note: When tax payable
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 12, s. 65
 
@@ -21230,9 +20350,7 @@ Marginal note: Filing of returns and payment of tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -21354,9 +20472,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -21388,9 +20504,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 204
 
@@ -21404,9 +20518,7 @@ Marginal note: Carriers
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 204
 
@@ -21416,9 +20528,7 @@ Marginal note: In transit
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 204
 
@@ -21428,9 +20538,7 @@ Marginal note: Selected listed financial institutions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 204
 
@@ -21478,9 +20586,7 @@ Marginal note: Tax in participating province
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 204
 
@@ -21534,9 +20640,7 @@ Marginal note: Supply by unregistered non-resident
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 204
 
@@ -21586,9 +20690,7 @@ Marginal note: Imported commercial goods
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 204
 
@@ -21634,9 +20736,7 @@ Marginal note: Tax in participating province
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 204
 
@@ -21676,9 +20776,7 @@ Marginal note: Returns and payment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 204
 
@@ -21732,9 +20830,7 @@ Marginal note: Collection of tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -21830,9 +20926,7 @@ Meaning of inventory
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 86
 
@@ -21876,9 +20970,7 @@ Marginal note: Trust for amounts collected
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -21896,9 +20988,7 @@ Marginal note: Sale of account receivable
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 51
 
@@ -21932,9 +21022,7 @@ Marginal note: Disclosure of tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -21948,9 +21036,7 @@ Marginal note: Right of supplier to sue for tax remitted
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -21960,9 +21046,7 @@ Marginal note: No action for collection of tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 25, s. 135
 
@@ -22078,9 +21162,7 @@ Marginal note: Net tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -22240,9 +21322,7 @@ Marginal note: Meaning of specified supply
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, ss. 45, 207
 
@@ -22388,9 +21468,7 @@ Marginal note: Selected listed financial institutions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 208
 
@@ -22474,9 +21552,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2012, c. 31, s. 80
 
@@ -22590,9 +21666,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2012, c. 31, s. 80
 
@@ -22912,9 +21986,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -22928,9 +22000,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 18, s. 29
 
@@ -22938,9 +22008,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 55
 
@@ -23004,9 +22072,7 @@ Marginal note: Election for streamlined accounting
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -23104,9 +22170,7 @@ Marginal note: Calculation of net tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -23140,9 +22204,7 @@ Marginal note: Payment of net tax refund
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -23184,9 +22246,7 @@ Marginal note: Refund of payment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -23214,9 +22274,7 @@ Marginal note: Overpayment of refund or interest
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 92
 
@@ -23242,9 +22300,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 92
 
@@ -23318,9 +22374,7 @@ Marginal note: Bad debt — deduction from net tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -23336,9 +22390,7 @@ Marginal note: No adjustment of provincial component of tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 32, s. 21
 
@@ -23380,9 +22432,7 @@ Marginal note: Refund or adjustment of tax
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -23624,9 +22674,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 12, s. 71
 
@@ -23856,9 +22904,7 @@ Total tax amount
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 12, s. 71
 
@@ -23894,9 +22940,7 @@ the following rules apply:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 60
 
@@ -24018,9 +23062,7 @@ Meaning of specified amount
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -24072,9 +23114,7 @@ Marginal note: Deduction for rebate
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -24134,9 +23174,7 @@ Marginal note: Net tax where passenger vehicle leased
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -24220,9 +23258,7 @@ Marginal note: Food, beverages and entertainment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -24270,9 +23306,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 32, s. 23
 
@@ -24282,9 +23316,7 @@ Marginal note: Adjustment if property not exported or supplied
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 65
 
@@ -24316,9 +23348,7 @@ Marginal note: Adjustment if invalid use of export certificate
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2001, c. 15, s. 11
 
@@ -24354,9 +23384,7 @@ Marginal note: Adjustment if invalid use of export distribution centre certifica
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2001, c. 15, s. 11
 
@@ -24462,9 +23490,7 @@ Marginal note: Election for residential complex
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2008, c. 28, s. 75
 
@@ -24514,9 +23540,7 @@ Marginal note: First and second variant years
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 12, s. 72
 
@@ -24608,9 +23632,7 @@ Marginal note: Instalments
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -24666,9 +23688,7 @@ Marginal note: Filing required
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -24754,9 +23774,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1994, c. 9, s. 16
 
@@ -24810,9 +23828,7 @@ Marginal note: Authority for separate returns
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -24960,9 +23976,7 @@ Marginal note: Registration required
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -25018,9 +24032,7 @@ Marginal note: Registration
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -25092,9 +24104,7 @@ Marginal note: Cancellation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -25152,9 +24162,7 @@ Marginal note: Determination of fiscal quarters
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -25184,9 +24192,7 @@ Marginal note: Election for fiscal year
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -25226,9 +24232,7 @@ Marginal note: Fiscal year — selected listed financial institution
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2012, c. 31, s. 85
 
@@ -25272,9 +24276,7 @@ Marginal note: Reporting period of non-registrant
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -25312,9 +24314,7 @@ Marginal note: Election for fiscal months
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -25346,9 +24346,7 @@ Marginal note: Election for fiscal quarters
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -25376,9 +24374,7 @@ Marginal note: Election for fiscal years
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -25432,9 +24428,7 @@ Marginal note: Threshold amount for fiscal year
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -25462,9 +24456,7 @@ Marginal note: Form and filing of election
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -25490,9 +24482,7 @@ Marginal note: On becoming registrant
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -25540,9 +24530,7 @@ Marginal note: Non-resident rebate in respect of exported goods
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -25558,9 +24546,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 107
 
@@ -25598,9 +24584,7 @@ Marginal note: Restriction
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 107
 
@@ -25622,9 +24606,7 @@ Marginal note: Rebate for non-resident exhibitors
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 107
 
@@ -25704,9 +24686,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 107
 
@@ -25736,9 +24716,7 @@ Marginal note: Non-resident rebate respecting installation services
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 61
 
@@ -25760,9 +24738,7 @@ the following rules apply:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 107
 
@@ -26022,9 +24998,7 @@ Marginal note: Employees and partners
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -26186,9 +25160,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -26354,9 +25326,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 110
 
@@ -26476,9 +25446,7 @@ Meaning of relation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -26632,9 +25600,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -26686,9 +25652,7 @@ Marginal note: Rebate to owner of land leased for residential purposes
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 113
 
@@ -27124,9 +26088,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2001, c. 15, s. 16
 
@@ -27196,9 +26158,7 @@ Marginal note: Housing rebates — participating provinces
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 32, s. 28
 
@@ -27338,9 +26298,7 @@ Marginal note: Transitional rebate
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2006, c. 4, s. 29
 
@@ -27482,9 +26440,7 @@ Marginal note: Transitional rebate where section 254.1 applies
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2006, c. 4, s. 29
 
@@ -27574,9 +26530,7 @@ Marginal note: Transitional rebate for purchaser
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2006, c. 4, s. 29
 
@@ -27650,9 +26604,7 @@ Marginal note: Transitional rebate for builder
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2006, c. 4, s. 29
 
@@ -27794,9 +26746,7 @@ Marginal note: Transitional rebate — 2008 rate reduction
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 35, s. 194
 
@@ -27938,9 +26888,7 @@ Marginal note: Transitional rebate where section 254.1 applies — 2008 rate red
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 35, s. 194
 
@@ -28030,9 +26978,7 @@ Marginal note: Transitional rebate for purchaser — 2008 rate reduction
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 35, s. 194
 
@@ -28106,9 +27052,7 @@ Marginal note: Transitional rebate for builder — 2008 rate reduction
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 35, s. 194
 
@@ -28248,9 +27192,7 @@ Marginal note: Transitional rebate — 2008 rate reduction
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 35, s. 194
 
@@ -28392,9 +27334,7 @@ Marginal note: Transitional rebate where section 254.1 applies — 2008 rate red
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 35, s. 194
 
@@ -28484,9 +27424,7 @@ Marginal note: Transitional rebate for purchaser — 2008 rate reduction
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 35, s. 194
 
@@ -28560,9 +27498,7 @@ Marginal note: Transitional rebate for builder — 2008 rate reduction
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 35, s. 194
 
@@ -28618,9 +27554,7 @@ Marginal note: Non-registrant sale of real property
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -28654,9 +27588,7 @@ Marginal note: Sale of personal property by non-registrant municipality
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2004, c. 22, s. 38
 
@@ -28678,9 +27610,7 @@ Definition of legal aid plan
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -28772,9 +27702,7 @@ Definition of qualifying motor vehicle
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 75
 
@@ -28802,9 +27730,7 @@ the Minister shall, on application by the person filed within four years after t
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 75
 
@@ -29298,9 +28224,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -29434,9 +28358,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, ss. 69.1, 228
 
@@ -29468,9 +28390,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2011, c. 15, s. 12
 
@@ -29484,9 +28404,7 @@ Marginal note: Exports by a charity or a public institution
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -29546,9 +28464,7 @@ Marginal note: Rebate of payment made in error
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -30088,9 +29004,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 77
 
@@ -30116,9 +29030,7 @@ Marginal note: Rebate in respect of goods removed from a participating province
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 229
 
@@ -30130,9 +29042,7 @@ Marginal note: Rebate in respect of goods imported at a place in a province
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 229
 
@@ -30148,9 +29058,7 @@ Marginal note: Rebate in respect of intangible personal property or services sup
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 229
 
@@ -30194,9 +29102,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 229
 
@@ -30230,9 +29136,7 @@ Marginal note: Restriction
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 229
 
@@ -30244,9 +29148,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 229
 
@@ -30278,9 +29180,7 @@ Marginal note: Form and filing of application
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -30306,9 +29206,7 @@ Marginal note: Restriction on rebate
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -30340,9 +29238,7 @@ Marginal note: Restriction on rebate, etc.
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 80
 
@@ -30354,9 +29250,7 @@ Marginal note: Restriction on rebate
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2006, c. 4, s. 145
 
@@ -30380,9 +29274,7 @@ Marginal note: Idem
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 119
 
@@ -30392,9 +29284,7 @@ Marginal note: Rebates in respect of beverages in returnable containers
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 18, s. 45
 
@@ -30416,9 +29306,7 @@ Marginal note: Making an application
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2026, c. 2, s. 10
 
@@ -30500,9 +29388,7 @@ Marginal note: Definition of agreement of sale
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2026, c. 2, s. 10
 
@@ -30516,9 +29402,7 @@ Marginal note: Overpayment of rebate or interest
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -30592,9 +29476,7 @@ Marginal note: Bankruptcies
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -30680,9 +29562,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -30700,9 +29580,7 @@ Marginal note: Estate of a deceased individual
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -30744,9 +29622,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 73
 
@@ -30762,9 +29638,7 @@ Marginal note: Inter vivos trust
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -30776,9 +29650,7 @@ Marginal note: Distribution by trust
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -30822,9 +29694,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -30846,9 +29716,7 @@ Marginal note: Amalgamations
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -30864,9 +29732,7 @@ Marginal note: Winding-up
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -30962,9 +29828,7 @@ Marginal note: Partnerships
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, ss. 76, 232
 
@@ -31022,9 +29886,7 @@ Marginal note: Joint venture election
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -31240,9 +30102,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2001, c. 15, s. 19
 
@@ -31310,9 +30170,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 12, s. 76
 
@@ -31324,9 +30182,7 @@ Marginal note: Electronic funds transfer
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2014, c. 20, s. 49
 
@@ -31386,9 +30242,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -31420,9 +30274,7 @@ the following rule applies
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2006, c. 4, s. 32
 
@@ -31452,9 +30304,7 @@ the following rule applies
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 35, s. 195
 
@@ -31496,9 +30346,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2006, c. 4, s. 32
 
@@ -31526,9 +30374,7 @@ Marginal note: Minister’s duty
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -31562,9 +30408,7 @@ Marginal note: Inquiry
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -31604,9 +30448,7 @@ Marginal note: Regulations
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -31678,9 +30520,7 @@ Definition of new harmonized value-added tax system
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 234
 
@@ -31714,9 +30554,7 @@ Marginal note: Definition of electronic payment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -31750,9 +30588,7 @@ Meaning of electronic filing
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 77
 
@@ -31770,9 +30606,7 @@ Marginal note: Execution of documents
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -31830,9 +30664,7 @@ Marginal note: Interest
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -31856,9 +30688,7 @@ Marginal note: Failure to file a return
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2006, c. 4, s. 147
 
@@ -31868,9 +30698,7 @@ Marginal note: Failure to file by electronic transmission
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 32, s. 39
 
@@ -31880,9 +30708,7 @@ Marginal note: Penalty — electronic payment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2023, c. 26, s. 82
 
@@ -31892,9 +30718,7 @@ Marginal note: Minimum interest and penalty
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2006, c. 4, s. 147
 
@@ -31904,9 +30728,7 @@ Marginal note: Dishonoured instruments
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2006, c. 4, s. 147
 
@@ -31928,9 +30750,7 @@ Marginal note: Extension for returns
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -31952,9 +30772,7 @@ Marginal note: Waiving or cancelling interest
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 127
 
@@ -31970,9 +30788,7 @@ Marginal note: Demand for return
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -31984,9 +30800,7 @@ Marginal note: Failure to answer demand
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -31998,9 +30812,7 @@ Marginal note: Failure to provide information
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -32010,9 +30822,7 @@ Marginal note: Failure to provide information
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 32, s. 41
 
@@ -32038,9 +30848,7 @@ Marginal note: Failure to report actual amounts
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 12, s. 78
 
@@ -32080,9 +30888,7 @@ Marginal note: False statements or omissions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -32148,9 +30954,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 40, s. 121
 
@@ -32160,9 +30964,7 @@ Marginal note: Penalty
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 110
 
@@ -32208,9 +31010,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2022, c. 19, s. 61
 
@@ -32394,9 +31194,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 19, s. 70
 
@@ -32444,9 +31242,7 @@ Marginal note: Keeping books and records
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -32470,9 +31266,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -32516,9 +31310,7 @@ Marginal note: Inspections
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -32560,9 +31352,7 @@ Marginal note: Requirement to provide documents or information
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -32602,9 +31392,7 @@ Marginal note: Compliance order
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2001, c. 17, s. 258
 
@@ -32618,9 +31406,7 @@ Marginal note: Time period not to count
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2018, c. 27, s. 50
 
@@ -32670,9 +31456,7 @@ Marginal note: Search warrant
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -32690,9 +31474,7 @@ Marginal note: Warrant under Criminal Code
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2024, c. 17, s. 355
 
@@ -32712,9 +31494,7 @@ Marginal note: Things seized
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2024, c. 17, s. 355
 
@@ -32734,9 +31514,7 @@ Marginal note: Copies
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -32810,9 +31588,7 @@ Marginal note: Meaning of foreign-based information or document
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -32950,9 +31726,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -32966,9 +31740,7 @@ Marginal note: Information respecting non-resident persons
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -33312,9 +32084,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -33558,9 +32328,7 @@ Marginal note: Assessments
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -33610,9 +32378,7 @@ Marginal note: Assessment of rebate
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -33630,9 +32396,7 @@ Marginal note: Minimum amounts owed to Her Majesty
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2006, c. 4, s. 153
 
@@ -33744,9 +32508,7 @@ Marginal note: Period for assessment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -33808,9 +32570,7 @@ Marginal note: Minister not bound
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -33826,9 +32586,7 @@ Marginal note: Notice of assessment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -33840,9 +32598,7 @@ Marginal note: Amount deemed not assessed
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2014, c. 20, s. 51
 
@@ -33918,9 +32674,7 @@ Meaning of specified person
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -33938,9 +32692,7 @@ Marginal note: Appeal to Tax Court
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -33988,9 +32740,7 @@ Marginal note: Extension of time by Minister
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34050,9 +32800,7 @@ Marginal note: Extension of time by Tax Court
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34100,9 +32848,7 @@ Marginal note: Extension of time to appeal
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34120,9 +32866,7 @@ but no appeal under this section may be instituted after the expiration of ninet
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34142,9 +32886,7 @@ Marginal note: Limitation on appeals to the Tax Court
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 83
 
@@ -34156,9 +32898,7 @@ Marginal note: Institution of appeals
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34170,9 +32910,7 @@ Marginal note: Notice to Commissioner
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34196,9 +32934,7 @@ Marginal note: Disposition of appeal
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34222,9 +32958,7 @@ Marginal note: References to Tax Court
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34284,9 +33018,7 @@ Marginal note: Reference of common questions to Tax Court
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34298,9 +33030,7 @@ Marginal note: Statutory recovery rights only
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34400,9 +33130,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34428,9 +33156,7 @@ Marginal note: Security
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34448,9 +33174,7 @@ Marginal note: Assessment before collection
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34552,9 +33276,7 @@ Marginal note: Certificates
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34630,9 +33352,7 @@ Marginal note: Garnishment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34648,9 +33368,7 @@ Marginal note: Recovery by deduction or set-off
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34660,9 +33378,7 @@ Marginal note: Acquisition of debtor’s property
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34676,9 +33392,7 @@ Marginal note: Moneys seized from tax debtor
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34706,9 +33420,7 @@ Marginal note: Seizure of chattels
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34722,9 +33434,7 @@ Marginal note: Person leaving Canada
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34836,9 +33546,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 14, s. 36
 
@@ -34884,9 +33592,7 @@ Marginal note: Liability of directors
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -34926,9 +33632,7 @@ Marginal note: Compliance by unincorporated bodies
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35028,9 +33732,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35062,9 +33764,7 @@ Marginal note: Offences
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35118,9 +33818,7 @@ Marginal note: Offences
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35164,9 +33862,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 40, s. 123
 
@@ -35196,9 +33892,7 @@ Marginal note: Offence re confidential information
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35224,9 +33918,7 @@ Marginal note: Failure to pay, collect or remit taxes
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35236,9 +33928,7 @@ Marginal note: Officers of corporations, etc.
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35248,9 +33938,7 @@ Marginal note: Power to decrease punishment
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35272,9 +33960,7 @@ Marginal note: Information or complaint
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35306,9 +33992,7 @@ Marginal note: Service
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35322,9 +34006,7 @@ Marginal note: Sending by mail
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35418,9 +34100,7 @@ Marginal note: Proof of service by mail
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35598,9 +34278,7 @@ Marginal note: Transfer of real property before 1991
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35690,9 +34368,7 @@ Marginal note: Transfer of personal property before 1991
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35730,9 +34406,7 @@ Marginal note: Budget arrangements
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35748,9 +34422,7 @@ Marginal note: Progress payments
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35796,9 +34468,7 @@ Marginal note: Prepayment of rent and royalties
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35814,9 +34484,7 @@ Marginal note: Adjustments
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 138
 
@@ -35854,9 +34522,7 @@ Marginal note: Services before 1991
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35886,9 +34552,7 @@ Marginal note: Legal service performed before 1991
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 140
 
@@ -35928,9 +34592,7 @@ Marginal note: Transportation of individuals
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35958,9 +34620,7 @@ Marginal note: Freight transportation services
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -35986,9 +34646,7 @@ Meaning of funeral services
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -36006,9 +34664,7 @@ to the extent that the total of all amounts that were paid after August 1990 and
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -36044,9 +34700,7 @@ Marginal note: Transitional credit for small businesses
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 12
 
@@ -36084,9 +34738,7 @@ Marginal note: Transitional credit for taxi businesses
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1993, c. 27, s. 144
 
@@ -36116,9 +34768,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36174,9 +34824,7 @@ Marginal note: Real property
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36188,9 +34836,7 @@ Marginal note: Transfer of real property before implementation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36336,9 +34982,7 @@ Marginal note: Transfer of single unit residential complex after implementation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36484,9 +35128,7 @@ Marginal note: Transfer of personal property before implementation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36524,9 +35166,7 @@ Marginal note: Budget arrangements
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36598,9 +35238,7 @@ Marginal note: Prepayments of rent and royalties after specified pre-implementat
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36624,9 +35262,7 @@ for the purposes of subsection 165(2) or 218.1(1), as the case may be, the value
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 104
 
@@ -36640,9 +35276,7 @@ Marginal note: Adjustments
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36692,9 +35326,7 @@ Marginal note: Services substantially all performed before implementation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36730,9 +35362,7 @@ Marginal note: Legal service performed before implementation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36772,9 +35402,7 @@ Marginal note: Transportation of individuals
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36800,9 +35428,7 @@ Marginal note: Freight transportation services
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36828,9 +35454,7 @@ Meaning of funeral services
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36848,9 +35472,7 @@ Marginal note: Exclusive products held on implementation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -36870,9 +35492,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -37126,9 +35746,7 @@ Marginal note: Instalment base following implementation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 241
 
@@ -37148,9 +35766,7 @@ Marginal note: Election for shorter reporting period
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 106
 
@@ -37172,9 +35788,7 @@ Marginal note: Revocation of election for streamlined accounting
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2000, c. 30, s. 106
 
@@ -37288,9 +35902,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, Sch. I
 
@@ -37320,9 +35932,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, Sch. II
 
@@ -37364,9 +35974,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 7 (2nd Supp.), s. 54, c. 42 (2nd Supp.), s. 12, c. 12 (4th Supp.), s. 40
 
@@ -37984,9 +36592,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, Sch. III
 
@@ -38020,9 +36626,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. 12 (4th Supp.), s. 52
 
@@ -38126,9 +36730,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - R.S., 1985, c. E-15, Sch. IV
 
@@ -39180,9 +37782,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 18
 
@@ -40120,9 +38720,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 18
 
@@ -40272,9 +38870,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1990, c. 45, s. 18
 
@@ -40326,9 +38922,7 @@ Participating Province | Tax Rate
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 254
 
@@ -40566,9 +39160,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 254
 
@@ -40694,9 +39286,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 1997, c. 10, s. 254
 
