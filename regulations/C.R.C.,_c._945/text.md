@@ -212,9 +212,7 @@ Income Tax Regulations
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-2, s. 1
 
@@ -294,9 +292,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-471, s. 2
 
@@ -454,9 +450,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-331, s. 2
 
@@ -676,9 +670,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-2, s. 2
 
@@ -846,9 +838,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2016-30, s. 2
 
@@ -902,9 +892,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-449, s. 3
 
@@ -966,9 +954,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-19, s. 2
 
@@ -988,9 +974,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 49(F)
 
@@ -1036,9 +1020,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-692, s. 6
 
@@ -1060,9 +1042,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-941, s. 4
 
@@ -1090,9 +1070,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-941, s. 5
 
@@ -1226,9 +1204,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/87-718, s. 1
 
@@ -1278,9 +1254,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-535, s. 1
 
@@ -1298,9 +1272,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2020-106, s. 1
 
@@ -1360,9 +1332,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-909, s. 1
 
@@ -1468,9 +1438,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-939, s. 2
 
@@ -1582,9 +1550,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-487, s. 1
 
@@ -1632,9 +1598,7 @@ Marginal note: Requirement to file
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2003-5, s. 3
 
@@ -1668,9 +1632,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-165, s. 31(F)
 
@@ -1724,9 +1686,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 35, s. 72
 
@@ -1756,9 +1716,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2022, c. 19, s. 72
 
@@ -1832,9 +1790,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2013-199, s. 1
 
@@ -1918,9 +1874,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-20, s. 1
 
@@ -1954,9 +1908,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 50(F)
 
@@ -1964,9 +1916,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-866, s. 4
 
@@ -1998,9 +1948,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-160, s. 1
 
@@ -2034,9 +1982,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-165, s. 31(F)
 
@@ -2056,9 +2002,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-165, s. 31(F)
 
@@ -2074,9 +2018,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-165, s. 31(F)
 
@@ -2090,9 +2032,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-165, s. 31(F)
 
@@ -2128,9 +2068,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-502, s. 3
 
@@ -2170,9 +2108,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2005-123, s. 2
 
@@ -2200,9 +2136,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2024-231, s. 4
 
@@ -2224,9 +2158,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/84-948, s. 1
 
@@ -2268,9 +2200,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-936, s. 3(F)
 
@@ -2296,9 +2226,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-449, s. 4
 
@@ -2320,9 +2248,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-165, s. 31(F)
 
@@ -2350,9 +2276,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2022, c. 19, s. 76
 
@@ -2368,9 +2292,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-165, s. 31(F)
 
@@ -2378,9 +2300,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2005-264, s. 3
 
@@ -2408,9 +2328,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-160, s. 2
 
@@ -2440,9 +2358,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2000-62, s. 1
 
@@ -2462,9 +2378,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-866, s. 6
 
@@ -2484,9 +2398,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-348, s. 1
 
@@ -2506,9 +2418,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/82-182, s. 1
 
@@ -2554,9 +2464,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-160, s. 3
 
@@ -2586,9 +2494,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-160, s. 3
 
@@ -2604,9 +2510,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/87-512, s. 2
 
@@ -2618,9 +2522,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 78(F)
 
@@ -2670,9 +2572,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/89-519, s. 2
 
@@ -2728,9 +2628,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 35, s. 73
 
@@ -2818,9 +2716,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/89-519, s. 2
 
@@ -2834,9 +2730,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/89-519, s. 2
 
@@ -2876,9 +2770,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-455, s. 2
 
@@ -2904,9 +2796,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-455, s. 2
 
@@ -2930,9 +2820,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-527, s. 4
 
@@ -2944,9 +2832,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-527, s. 4
 
@@ -2960,9 +2846,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-527, s. 4
 
@@ -2992,9 +2876,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-21, s. 1
 
@@ -3020,9 +2902,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2000-9, s. 1
 
@@ -3110,9 +2990,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/82-499, s. 1
 
@@ -3158,9 +3036,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-341, s. 1
 
@@ -3174,9 +3050,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-865, s. 3
 
@@ -3206,9 +3080,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/82-499, s. 3
 
@@ -3342,9 +3214,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/82-499, s. 3
 
@@ -3384,9 +3254,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-865, s. 5
 
@@ -3602,9 +3470,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-865, s. 5
 
@@ -3726,9 +3592,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-865, s. 5
 
@@ -3806,9 +3670,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-865, s. 5
 
@@ -3826,9 +3688,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2011-188, s. 12(F)
 
@@ -3884,9 +3744,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-865, s. 5
 
@@ -3964,9 +3822,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 34, s. 380
 
@@ -4044,9 +3900,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-865, s. 5
 
@@ -4060,9 +3914,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -4096,9 +3948,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-772, s. 1
 
@@ -4122,9 +3972,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -4234,9 +4082,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-949, s. 1
 
@@ -4282,9 +4128,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-772, s. 2
 
@@ -4296,9 +4140,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-267, s. 2
 
@@ -4336,9 +4178,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, ss. 5(F), 57(F)
 
@@ -4348,9 +4188,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-302, s. 2
 
@@ -4368,9 +4206,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-949, s. 2
 
@@ -4392,9 +4228,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2017, c. 33, s. 87
 
@@ -4402,9 +4236,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -4428,9 +4260,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-949, s. 3
 
@@ -4442,9 +4272,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 57(F)
 
@@ -4496,9 +4324,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-949, s. 4
 
@@ -4524,9 +4350,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-326, s. 1
 
@@ -4548,9 +4372,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-949, s. 6
 
@@ -4566,9 +4388,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-949, s. 7
 
@@ -4592,9 +4412,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-949, s. 7
 
@@ -4610,9 +4428,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-949, s. 7
 
@@ -4628,9 +4444,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -4640,9 +4454,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -4658,9 +4470,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -4676,9 +4486,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 2, s. 96
 
@@ -4772,9 +4580,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-741, s. 1
 
@@ -4786,9 +4592,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-741, s. 1
 
@@ -4798,9 +4602,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -4822,9 +4624,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-268, s. 1
 
@@ -4840,9 +4640,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -4852,9 +4650,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -4862,9 +4658,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-140, s. 1
 
@@ -4884,9 +4678,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-265, s. 1
 
@@ -4924,9 +4716,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-377, s. 1
 
@@ -4982,9 +4772,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-20, s. 1
 
@@ -4998,9 +4786,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-377, s. 2
 
@@ -5012,9 +4798,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-424, s. 1
 
@@ -5026,9 +4810,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-424, s. 1
 
@@ -5044,9 +4826,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-424, s. 1
 
@@ -5058,9 +4838,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-424, s. 1
 
@@ -5070,9 +4848,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-302, s. 5
 
@@ -5082,9 +4858,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-424, s. 1
 
@@ -5096,9 +4870,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 50(F)
 
@@ -5110,9 +4882,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-656, s. 1
 
@@ -5130,9 +4900,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-302, s. 6
 
@@ -5142,9 +4910,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2017, c. 33, s. 90
 
@@ -5152,9 +4918,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-165, s. 4
 
@@ -5176,9 +4940,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-345, s. 1
 
@@ -5456,9 +5218,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-656, s. 2
 
@@ -5518,9 +5278,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-656, s. 3
 
@@ -5530,9 +5288,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 57(F)
 
@@ -7342,9 +7098,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-137, s. 1
 
@@ -7466,9 +7220,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-377, s. 7
 
@@ -7886,9 +7638,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-137, s. 2
 
@@ -7996,7 +7746,13 @@ History:
 
   - (l) referred to in paragraph 81(1)(c.3) of the Act.
 
-##### Partnership Property [NOTE: Application provisions are not included in the consolidated text see relevant amending Acts and regulations.] SOR/94-686, s. 78(F)
+##### Partnership Property
+
+History:
+
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
+
+- SOR/94-686, s. 78(F)
 
 - (1a) Where the taxpayer is a member of a partnership, the classes of property described in this Part and in Schedule II shall be deemed not to include any property that is an interest of the taxpayer in depreciable property that is partnership property of the partnership.
 
@@ -8320,9 +8076,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-377, s. 8
 
@@ -8438,7 +8192,13 @@ History:
 
 - (2f) In respect of properties otherwise included in Class 20 in Schedule II, a taxpayer may, by letter attached to the return of income of the taxpayer for a taxation year filed with the Minister in accordance with section 150 of the Act, elect to include in Class 1, 3 or 6 in Schedule II, as specified in the letter, all properties of Class 20 in Schedule II owned by the taxpayer at the commencement of the year.
 
-##### Transfers to Class 8, Class 10 or Class 43 [NOTE: Application provisions are not included in the consolidated text see relevant amending Acts and regulations.] SOR/2005-371, s. 3
+##### Transfers to Class 8, Class 10 or Class 43
+
+History:
+
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
+
+- SOR/2005-371, s. 3
 
 - (2g) For the purposes of this Part and Schedule II, where one or more properties of a taxpayer are included in a separate class pursuant to an election filed by the taxpayer in accordance with subsection 1101(5q), all the properties in that class immediately after the beginning of the taxpayer’s fifth taxation year beginning after the end of the first taxation year in which a property of the class became available for use by the taxpayer for the purposes of subsection 13(26) of the Act shall be transferred immediately after the beginning of that fifth taxation year from the separate class to the class in which the property would, but for the election, have been included.
 
@@ -8462,9 +8222,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-377, s. 9
 
@@ -9234,7 +8992,13 @@ History:
 
 - (12) For the purposes of Class 37 in Schedule II, amusement park means a park open to the public where amusements, rides and audio-visual attractions are permanently situated.
 
-##### Classes 43.1 and 43.2 — Energy Conservation Property [NOTE: Application provisions are not included in the consolidated text see relevant amending Acts and regulations.] SOR/2006-117, s. 4
+##### Classes 43.1 and 43.2 — Energy Conservation Property
+
+History:
+
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
+
+- SOR/2006-117, s. 4
 
 - (13) The definitions in this subsection apply for the purposes of this subsection, subsections (14) to (17) and Classes 43.1 and 43.2 in Schedule II.
 
@@ -9388,9 +9152,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-137, s. 3
 
@@ -9510,9 +9272,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/82-265, s. 5
 
@@ -9782,9 +9542,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2005-126, s. 3
 
@@ -9812,9 +9570,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/98-97, s. 3
 
@@ -9824,9 +9580,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-245, s. 1
 
@@ -9862,9 +9616,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-502, s. 3
 
@@ -10034,9 +9786,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-502, s. 4
 
@@ -10138,9 +9888,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-974, s. 4
 
@@ -10288,9 +10036,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-502, s. 5
 
@@ -10534,9 +10280,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-137, s. 4
 
@@ -10930,9 +10674,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-245, s. 5
 
@@ -11044,9 +10786,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-502, s. 7
 
@@ -11110,9 +10850,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 48
 
@@ -11122,9 +10860,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-974, s. 9
 
@@ -11148,9 +10884,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-179, s. 9
 
@@ -11162,9 +10896,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-502, s. 8
 
@@ -11250,9 +10982,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-245, s. 7
 
@@ -11278,9 +11008,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-974, s. 12
 
@@ -11292,9 +11020,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-79, s. 12
 
@@ -11310,9 +11036,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-974, s. 12
 
@@ -11328,9 +11052,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-733, s. 7
 
@@ -11340,9 +11062,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-174, s. 14
 
@@ -11374,9 +11094,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-423, s. 2
 
@@ -11406,9 +11124,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-423, s. 2
 
@@ -11534,9 +11250,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2000-327, s. 4
 
@@ -11568,9 +11282,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -11588,9 +11300,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -11600,9 +11310,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-165, s. 7
 
@@ -11712,9 +11420,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-425, s. 1
 
@@ -11746,9 +11452,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 2, s. 98
 
@@ -11756,9 +11460,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-269, s. 3
 
@@ -12096,9 +11798,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-425, s. 1
 
@@ -12138,9 +11838,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-425, s. 1
 
@@ -12156,9 +11854,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-269, s. 5
 
@@ -12264,9 +11960,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-425, s. 1
 
@@ -12334,9 +12028,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-425, s. 1
 
@@ -12384,9 +12076,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-425, s. 1
 
@@ -12402,9 +12092,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-269, s. 6
 
@@ -12574,9 +12262,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-269, s. 6
 
@@ -12610,9 +12296,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, ss. 69(F), 79(F)
 
@@ -12632,9 +12316,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 4
 
@@ -12646,9 +12328,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-725, s. 1
 
@@ -12698,9 +12378,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 48
 
@@ -12708,9 +12386,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1092, s. 9(F)
 
@@ -12770,9 +12446,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-377, s. 10
 
@@ -12790,9 +12464,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 48
 
@@ -12836,9 +12508,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, ss. 15(F), 50(F), 58(F), 70(F), 78(F)
 
@@ -12892,9 +12562,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, ss. 48, 78(F), 81(F)
 
@@ -12914,9 +12582,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-377, s. 11
 
@@ -12936,9 +12602,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/89-419, s. 1
 
@@ -12970,9 +12634,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, ss. 17(F), 81(F)
 
@@ -13398,9 +13060,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-316, s. 1
 
@@ -13468,9 +13128,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 34, s. 388
 
@@ -13478,9 +13136,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 34, s. 389
 
@@ -13504,9 +13160,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 34, s. 390
 
@@ -13540,9 +13194,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-140, s. 2
 
@@ -13556,9 +13208,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -13586,9 +13236,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-604, s. 1
 
@@ -13616,9 +13264,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-140, s. 3
 
@@ -13630,9 +13276,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-604, s. 2
 
@@ -13640,9 +13284,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 18(F)
 
@@ -13668,9 +13310,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-704, s. 1
 
@@ -13688,9 +13328,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-165, s. 14
 
@@ -13700,9 +13338,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -13726,9 +13362,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-704, ss. 2, 3
 
@@ -13776,9 +13410,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-347, s. 1
 
@@ -13804,9 +13436,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-604, s. 3
 
@@ -13814,9 +13444,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-322, s. 1
 
@@ -13824,9 +13452,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 62
 
@@ -13844,9 +13470,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-322, s. 2
 
@@ -13862,9 +13486,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-681, s. 1
 
@@ -14672,9 +14294,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-670, s. 4
 
@@ -14778,9 +14398,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-670, s. 4
 
@@ -14794,9 +14412,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-670, s. 4
 
@@ -14824,9 +14440,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-670, s. 4
 
@@ -14840,9 +14454,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-670, s. 4
 
@@ -14852,9 +14464,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-89, s. 1
 
@@ -14880,9 +14490,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-670, s. 4. SOR/94-686, s. 55(F)
 
@@ -14894,9 +14502,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-670, s. 4
 
@@ -14910,9 +14516,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-670, s. 4
 
@@ -14928,9 +14532,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-670, s. 4
 
@@ -15000,9 +14602,7 @@ where
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-661, s. 10
 
@@ -15180,9 +14780,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-661, s. 10
 
@@ -15290,9 +14888,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-661, s. 10
 
@@ -15374,9 +14970,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-162, s. 2
 
@@ -15400,9 +14994,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-449, s. 1
 
@@ -15432,9 +15024,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-772, s. 3
 
@@ -15476,9 +15066,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-799, s. 1
 
@@ -15500,9 +15088,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2010-93, s. 20
 
@@ -15554,9 +15140,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 81(F)
 
@@ -15572,9 +15156,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 81(F)
 
@@ -15612,9 +15194,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-302, s. 9
 
@@ -15630,9 +15210,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 29, s. 31
 
@@ -15664,9 +15242,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/97-494, s. 1
 
@@ -15696,9 +15272,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/97-494, s. 1
 
@@ -15800,9 +15374,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/97-494, s. 1
 
@@ -15836,9 +15408,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/97-494, s. 1
 
@@ -15850,9 +15420,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/97-494, s. 1
 
@@ -15866,9 +15434,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/97-494, s. 1
 
@@ -15886,9 +15452,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2001-164, s. 1
 
@@ -15996,9 +15560,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-749, s. 1
 
@@ -16052,9 +15614,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-749, s. 2
 
@@ -16124,9 +15684,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-749, s. 3
 
@@ -16162,9 +15720,7 @@ Marginal note: Special-purpose buildings
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-602, s. 1
 
@@ -16180,9 +15736,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-531, s. 1
 
@@ -16190,9 +15744,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-1, s. 1
 
@@ -16212,9 +15764,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/98-347, s. 1
 
@@ -16300,9 +15850,7 @@ Marginal note: Prescribed benefits
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2011-188, s. 16
 
@@ -16314,9 +15862,7 @@ Marginal note: Prescribed property
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2011-188, s. 16
 
@@ -16326,9 +15872,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-129, s. 1
 
@@ -16356,9 +15900,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-725, s. 3
 
@@ -16388,9 +15930,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-696, s. 9
 
@@ -16402,9 +15942,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-17, s. 8
 
@@ -16416,9 +15954,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-127, s. 1
 
@@ -16430,9 +15966,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-269, s. 1
 
@@ -16454,9 +15988,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-269, s. 2
 
@@ -16588,9 +16120,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-269, s. 3
 
@@ -16614,9 +16144,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2011, c. 24, s. 82
 
@@ -16624,9 +16152,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-140, s. 9(F), SOR/94-686, s. 51(F)
 
@@ -16648,9 +16174,7 @@ section 3501 shall not apply and the copy of the portion of the return, relating
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-140, s. 10
 
@@ -16662,9 +16186,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-411, s. 1
 
@@ -16686,9 +16208,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-488, s. 6
 
@@ -16710,9 +16230,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 2, s. 104
 
@@ -16748,9 +16266,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 51(F)
 
@@ -16758,9 +16274,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/87-632, s. 1
 
@@ -16792,9 +16306,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/87-632, s. 1
 
@@ -16846,9 +16358,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/87-632, s. 1
 
@@ -16870,9 +16380,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2022, c. 10, s. 40
 
@@ -16950,9 +16458,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-377, s. 12
 
@@ -16970,9 +16476,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-251, s. 1
 
@@ -16982,9 +16486,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-142, s. 2
 
@@ -17002,9 +16504,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -17014,9 +16514,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 48
 
@@ -17036,9 +16534,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-63, s. 1
 
@@ -17090,9 +16586,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/84-372, s. 2
 
@@ -17114,9 +16608,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-196, s. 4
 
@@ -17150,9 +16642,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 48
 
@@ -17166,9 +16656,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-131, s. 1
 
@@ -17212,9 +16700,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-137, s. 5
 
@@ -17330,9 +16816,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-131, s. 3
 
@@ -17422,9 +16906,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-880, s. 1
 
@@ -17446,9 +16928,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-696, s. 13
 
@@ -17498,9 +16978,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1136, s. 7
 
@@ -17538,9 +17016,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1136, s. 7
 
@@ -17550,9 +17026,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1136, s. 7
 
@@ -17564,9 +17038,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-165, s. 23
 
@@ -17680,9 +17152,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/89-463, s. 1
 
@@ -17700,9 +17170,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/89-463, s. 1
 
@@ -17712,9 +17180,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/95-244, s. 5
 
@@ -17724,9 +17190,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 48
 
@@ -17734,9 +17198,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -17800,9 +17262,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-268, s. 8
 
@@ -17824,9 +17284,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-284, s. 1
 
@@ -17860,9 +17318,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2001-216, s. 4
 
@@ -17880,9 +17336,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 34, s. 399
 
@@ -17890,9 +17344,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2001-216, s. 5
 
@@ -17900,9 +17352,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2001-216, s. 5
 
@@ -17918,9 +17368,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/98-453, s. 1
 
@@ -18008,9 +17456,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-696, s. 14
 
@@ -18098,9 +17544,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-470, s. 2
 
@@ -18118,9 +17562,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 40, s. 107
 
@@ -18424,9 +17866,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-725, s. 4
 
@@ -18568,9 +18008,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-725, s. 4
 
@@ -18602,9 +18040,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2005-264, s. 9
 
@@ -18618,9 +18054,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2005-264, s. 9
 
@@ -18634,9 +18068,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2000-62, s. 3
 
@@ -18808,9 +18240,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-390, s. 5
 
@@ -18894,9 +18324,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-390, s. 5
 
@@ -18992,9 +18420,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-390, s. 5
 
@@ -19066,9 +18492,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-390, s. 5
 
@@ -19128,9 +18552,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-390, s. 5
 
@@ -19156,9 +18578,7 @@ is of
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, ss. 79(F), 80(F)
 
@@ -19190,9 +18610,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/82-950, s. 1
 
@@ -19410,9 +18828,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-140, s. 12
 
@@ -19530,9 +18946,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-377, s. 13
 
@@ -19550,9 +18964,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 78(F)
 
@@ -19668,9 +19080,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-377, s. 14
 
@@ -19688,9 +19098,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-165, s. 25(F)
 
@@ -19706,9 +19114,7 @@ exceeds
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-325, s. 1
 
@@ -19726,9 +19132,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686. s. 79(F)
 
@@ -19818,9 +19222,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-325, s. 2
 
@@ -19848,9 +19250,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/84-948, s. 15
 
@@ -19864,9 +19264,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2011-188, s. 21]
 
@@ -19874,9 +19272,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/95-298, s. 3
 
@@ -19886,9 +19282,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-348, s. 2
 
@@ -19900,9 +19294,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-936, s. 5
 
@@ -19918,9 +19310,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/95-298, s. 4
 
@@ -19932,9 +19322,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2011, c. 24, s. 86
 
@@ -19942,9 +19330,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2004-82, s. 1
 
@@ -19978,9 +19364,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 48
 
@@ -20000,9 +19384,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 2, s. 108
 
@@ -20084,9 +19466,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-948, s. 1
 
@@ -20122,9 +19502,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 2, s. 110
 
@@ -20176,9 +19554,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-725, s. 6
 
@@ -20194,9 +19570,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-725, s. 6
 
@@ -20204,9 +19578,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -20272,9 +19644,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -20386,9 +19756,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -20508,9 +19876,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-141, s. 1
 
@@ -20628,9 +19994,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-141, s. 2
 
@@ -20680,9 +20044,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 34, s. 82
 
@@ -20758,9 +20120,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-913, s. 1
 
@@ -21254,9 +20614,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-141, s. 4
 
@@ -21304,9 +20662,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 79(F)
 
@@ -22822,9 +22178,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-211, s. 1
 
@@ -23112,9 +22466,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/97-505, s. 9
 
@@ -23124,9 +22476,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/89-135, s. 4
 
@@ -23174,9 +22524,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 34, ss. 48, 87
 
@@ -23222,9 +22570,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 34, s. 88
 
@@ -23234,9 +22580,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-325, s. 4
 
@@ -23250,9 +22594,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-680, s. 1
 
@@ -23262,9 +22604,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2001-187, s. 5
 
@@ -23272,9 +22612,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-130, s. 1
 
@@ -23320,9 +22658,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-946, s. 1
 
@@ -23454,9 +22790,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-130, s. 2
 
@@ -23548,9 +22882,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-174, s. 16
 
@@ -23808,9 +23140,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-86, s. 2
 
@@ -23892,9 +23222,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1136, s. 8
 
@@ -23956,9 +23284,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1136, s. 8
 
@@ -24084,9 +23410,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1136, s. 8
 
@@ -24106,9 +23430,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1136, s. 8
 
@@ -24146,9 +23468,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-607, s. 2
 
@@ -24182,9 +23502,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-285, s. 1
 
@@ -24204,9 +23522,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-78, s. 3
 
@@ -24224,9 +23540,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2001-187, s. 6
 
@@ -24238,9 +23552,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-13, s. 1
 
@@ -24260,9 +23572,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-13, s. 1
 
@@ -24292,9 +23602,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-13, s. 1
 
@@ -24306,9 +23614,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-206, s. 1
 
@@ -24324,9 +23630,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-289, s. 1
 
@@ -24334,9 +23638,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-346, s. 1
 
@@ -24348,9 +23650,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-245, s. 1
 
@@ -24424,9 +23724,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-118, s. 2
 
@@ -24440,9 +23738,7 @@ is prescribed as a class of persons described in the laws of a province.
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-116, s. 1
 
@@ -24450,9 +23746,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-346, s. 2
 
@@ -24464,9 +23758,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-288, s. 1
 
@@ -24478,9 +23770,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/89-551, s. 1
 
@@ -24536,9 +23826,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-540, s. 1
 
@@ -24582,9 +23870,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-397, s. 2
 
@@ -24596,9 +23882,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-396, s. 2
 
@@ -24630,9 +23914,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-540, s. 1
 
@@ -24670,9 +23952,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 40, s. 113
 
@@ -24692,9 +23972,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1136, s. 10
 
@@ -24716,9 +23994,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/84-948, s. 17
 
@@ -24740,9 +24016,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/89-551, s. 5
 
@@ -24768,9 +24042,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/89-551, s. 5
 
@@ -24780,9 +24052,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-398, s. 3
 
@@ -24796,9 +24066,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-102, s. 7
 
@@ -24806,9 +24074,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 34, s. 404
 
@@ -24818,9 +24084,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 34, s. 404
 
@@ -24828,9 +24092,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-311, s. 1
 
@@ -24844,9 +24106,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/81-541, s. 1
 
@@ -24896,9 +24156,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-128, s. 1
 
@@ -24918,9 +24176,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2021-127, s. 1
 
@@ -24968,9 +24224,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 6
 
@@ -25000,9 +24254,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2000-12, s. 2
 
@@ -25010,9 +24262,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-692, s. 1
 
@@ -25158,9 +24408,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-311, s. 4
 
@@ -25180,9 +24428,7 @@ is a prescribed offshore investment fund property of the taxpayer.
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-488, s. 10
 
@@ -25190,9 +24436,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-696, s. 18
 
@@ -25272,9 +24516,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-864, s. 1
 
@@ -25374,9 +24616,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-435, s. 4
 
@@ -25408,9 +24648,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/84-744, s. 1
 
@@ -25472,9 +24710,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1136, s. 12
 
@@ -25498,9 +24734,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2001-295, s. 6
 
@@ -25508,9 +24742,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-440, s. 1
 
@@ -25586,9 +24818,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-440, s. 2
 
@@ -25622,9 +24852,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/88-312, s. 3
 
@@ -25794,9 +25022,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-195, s. 1
 
@@ -25966,9 +25192,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2001-3, s. 2
 
@@ -26010,9 +25234,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 31, s. 17
 
@@ -26028,9 +25250,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/95-244, s. 6
 
@@ -26068,9 +25288,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-673, s. 4
 
@@ -26204,9 +25422,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-673, s. 4
 
@@ -26346,9 +25562,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-127, s. 1
 
@@ -26362,9 +25576,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2011-187, s. 1
 
@@ -26372,9 +25584,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 35, s. 80
 
@@ -26420,9 +25630,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2007-35, s. 1
 
@@ -26432,9 +25640,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2008-49, s. 1
 
@@ -26458,9 +25664,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/89-463, s. 2
 
@@ -26470,9 +25674,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/89-473, s. 2
 
@@ -26482,9 +25684,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/89-474, s. 1
 
@@ -26502,9 +25702,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-285, s. 2
 
@@ -26558,9 +25756,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-78, s. 4
 
@@ -26574,9 +25770,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-91, s. 3
 
@@ -26596,9 +25790,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-78, s. 4
 
@@ -26610,9 +25802,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-78, s. 4
 
@@ -26620,9 +25810,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-91, s. 5
 
@@ -26652,9 +25840,7 @@ the following rules apply:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-78, s. 4
 
@@ -26680,9 +25866,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-681, s. 3
 
@@ -26692,9 +25876,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-91, s. 7
 
@@ -26704,9 +25886,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-78, s. 4
 
@@ -26720,9 +25900,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-78, s. 4
 
@@ -26736,9 +25914,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-443, s. 3
 
@@ -26750,9 +25926,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-443, s. 3
 
@@ -26764,9 +25938,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-443, s. 3
 
@@ -26778,9 +25950,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-443, s. 3
 
@@ -26794,9 +25964,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-140, s. 14
 
@@ -26816,9 +25984,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-196, s. 5
 
@@ -26828,9 +25994,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/97-377, s. 5
 
@@ -26856,9 +26020,7 @@ except that, where the person is resident in a country with which the Government
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-140, s. 15
 
@@ -26882,9 +26044,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2000-62, s. 5
 
@@ -26892,9 +26052,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-311, s. 5
 
@@ -27028,9 +26186,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -27368,9 +26524,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -27614,9 +26768,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -27940,9 +27092,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -28226,9 +27376,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -28424,7 +27572,13 @@ History:
 
   - (b) no retirement benefits have been paid under the provision with respect to the individual (other than retirement benefits paid with respect to the individual’s spouse or common-law partner or former spouse or common-law partner as a consequence of a breakdown of their marriage or common-law partnership).
 
-##### Breakdown of Marriage or Common-law Partnership [NOTE: Application provisions are not included in the consolidated text see relevant amending Acts and regulations.] SOR/2001-188, s. 7
+##### Breakdown of Marriage or Common-law Partnership
+
+History:
+
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
+
+- SOR/2001-188, s. 7
 
 - (15) Where
 
@@ -28464,9 +27618,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-9, s. 8
 
@@ -28498,9 +27650,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -28584,9 +27734,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -28706,9 +27854,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -28888,9 +28034,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -28992,9 +28136,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-311, s. 8
 
@@ -29034,9 +28176,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-311, s. 8
 
@@ -29160,9 +28300,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-311, s. 8
 
@@ -29198,9 +28336,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-311, s. 8
 
@@ -29246,9 +28382,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29268,9 +28402,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29280,9 +28412,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29294,9 +28424,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-311, s. 9
 
@@ -29308,9 +28436,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29338,9 +28464,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29356,9 +28480,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29422,9 +28544,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-9, s. 16
 
@@ -29436,9 +28556,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-311, s. 12
 
@@ -29454,9 +28572,7 @@ each employer who participates in the plan for the benefit of the individual and
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29472,9 +28588,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29488,9 +28602,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29524,9 +28636,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29544,9 +28654,7 @@ the issuer shall, within 30 days after receipt of the request, complete those po
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29566,9 +28674,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29606,9 +28712,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29624,9 +28728,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29846,9 +28948,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -29994,9 +29094,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -30192,9 +29290,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -31108,9 +30204,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -31428,9 +30522,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -31584,9 +30676,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -31622,9 +30712,7 @@ History:
 
 - Post-retirement Survivor Benefits
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - SOR/2001-188, s. 17(E)
 
@@ -31638,9 +30726,7 @@ History:
 
 - Pre-retirement Survivor Benefits
 
-  - [NOTE: Application provisions are not included in the consolidated text
-
-  - see relevant amending Acts and regulations.]
+  - [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
   - SOR/2001-188, s. 17(E)
 
@@ -31944,9 +31030,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -32120,9 +31204,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -32142,9 +31224,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -32326,9 +31406,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -32342,9 +31420,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2007-212, s. 7
 
@@ -32510,9 +31586,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -32538,9 +31612,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -32570,9 +31642,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -32584,9 +31654,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -32658,9 +31726,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -32804,9 +31870,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -32870,9 +31934,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -33160,9 +32222,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -33182,9 +32242,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -33196,9 +32254,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -33208,9 +32264,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/92-51, s. 7
 
@@ -33308,9 +32362,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-298, s. 2
 
@@ -33346,9 +32398,7 @@ except that, where the corporation’s taxable income for the year is nil, the c
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-298, s. 2
 
@@ -33380,9 +32430,7 @@ where
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-298, s. 2
 
@@ -33402,9 +32450,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-298, s. 2
 
@@ -33416,9 +32462,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-298, s. 2
 
@@ -33560,9 +32604,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/96-475, s. 1
 
@@ -33616,9 +32658,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-140, s. 16
 
@@ -33644,9 +32684,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-565, s. 1
 
@@ -33660,9 +32698,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/93-565, s. 1
 
@@ -33690,9 +32726,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/95-202, s. 1
 
@@ -33704,9 +32738,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2003-83, s. 2
 
@@ -33716,9 +32748,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2020-207, s. 1
 
@@ -33860,9 +32890,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2020-107, s. 1
 
@@ -33944,9 +32972,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2020, c. 11, s. 4
 
@@ -33998,9 +33024,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 2, s. 118
 
@@ -34032,9 +33056,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 2, s. 118
 
@@ -34084,9 +33106,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 2, s. 118
 
@@ -34116,9 +33136,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 2, s. 118
 
@@ -34128,9 +33146,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 2, s. 118
 
@@ -34140,9 +33156,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2009, c. 2, s. 118
 
@@ -34156,9 +33170,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-91, s. 8
 
@@ -34208,9 +33220,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2016, c. 12, s. 83
 
@@ -34246,9 +33256,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2016, c. 12, s. 83
 
@@ -34286,9 +33294,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-222, s. 7
 
@@ -34314,9 +33320,7 @@ Marginal note: Inclusion
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-222, s. 7
 
@@ -34406,9 +33410,7 @@ Marginal note: Fixed payment obligation not in default
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-222, s. 7
 
@@ -34452,9 +33454,7 @@ Marginal note: Convertible obligation
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-222, s. 7
 
@@ -34500,9 +33500,7 @@ Marginal note: Obligations held at end of taxation year
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-222, s. 7
 
@@ -34540,9 +33538,7 @@ Marginal note: Definitions
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-222, s. 7
 
@@ -34596,9 +33592,7 @@ Marginal note: Transition amount
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-222, s. 7
 
@@ -34664,9 +33658,7 @@ Marginal note: Application of related election
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-222, s. 7
 
@@ -34748,9 +33740,7 @@ Marginal note: Allocation of residual portion
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-222, s. 7
 
@@ -34814,9 +33804,7 @@ Marginal note: Application
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-222, s. 7
 
@@ -34862,9 +33850,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2005-126, s. 5
 
@@ -34876,9 +33862,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2007, c. 35, s. 88
 
@@ -34890,9 +33874,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2011, c. 24, s. 99
 
@@ -34912,9 +33894,7 @@ Marginal note: Prescribed rights
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2010, c. 25, s. 87
 
@@ -34956,9 +33936,7 @@ Marginal note: Prescribed durable goods
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2016, c. 7, s. 60
 
@@ -35012,9 +33990,7 @@ Marginal note: Tax credit — air quality improvement
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2022, c. 5, s. 9
 
@@ -35148,9 +34124,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-331, s. 4
 
@@ -35280,9 +34254,7 @@ Property not included in any other class that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-22, s. 10
 
@@ -35332,9 +34304,7 @@ acquired by the taxpayer
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-427, s. 2
 
@@ -35396,9 +34366,7 @@ Property not included in any other class that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-949, s. 2
 
@@ -35490,9 +34458,7 @@ Property not included in any other class that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-949, s. 3
 
@@ -35542,9 +34508,7 @@ Property that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-22, s. 13
 
@@ -35624,9 +34588,7 @@ Property not included in Class 1, 2, 7, 9, 11, 17, 30, 57 or 58 that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-881, s. 1
 
@@ -35830,9 +34792,7 @@ and property (other than property included in Class 41, 41.1 or 41.2 or property
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-137, s. 6
 
@@ -35874,9 +34834,7 @@ Property that would otherwise be included in Class 10 that is a passenger vehicl
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/91-673, s. 5
 
@@ -35898,9 +34856,7 @@ Property not included in any other class that is used to earn rental income and 
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-22, s. 16
 
@@ -35976,9 +34932,7 @@ and property that would otherwise be included in another class in this Schedule 
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-137, s. 7
 
@@ -36016,9 +34970,7 @@ Property that is a leasehold interest and property acquired by a taxpayer that w
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-140, s. 21
 
@@ -36038,9 +34990,7 @@ Property that is a patent, franchise, concession or licence for a limited period
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-855, s. 2
 
@@ -36074,9 +35024,7 @@ Property of a taxpayer that, in respect of a business of the taxpayer,
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2016, c. 12, s. 84
 
@@ -36096,9 +35044,7 @@ except
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-140, s. 22
 
@@ -36136,9 +35082,7 @@ and property acquired after December 6, 1991 that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/83-340, s. 4
 
@@ -36176,9 +35120,7 @@ and property not included in any other class, acquired after May 25, 1976, that 
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/99-179, s. 13
 
@@ -36200,9 +35142,7 @@ Property that is a motion picture film acquired before May 26, 1976, except
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/95-244, s. 9(F)
 
@@ -36246,9 +35186,7 @@ Property acquired by the taxpayer after June 13, 1963 and before January 1, 1967
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, ss. 48, 79(F), 81(F)
 
@@ -36284,9 +35222,7 @@ Property that would otherwise be included in Class 3 or 6
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, s. 48
 
@@ -36306,9 +35242,7 @@ Property that would otherwise be included in Class 8 or 19
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, ss. 48, 81(F)
 
@@ -36328,9 +35262,7 @@ that is power-operated movable equipment designed for the purpose of excavating,
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-426, s. 6
 
@@ -36350,9 +35282,7 @@ Property that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/85-13, s. 2
 
@@ -36428,9 +35358,7 @@ and for the purposes of paragraphs (a) and (b)
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-146, s. 1
 
@@ -36460,9 +35388,7 @@ if the taxpayer was, on October 22, 1968, a corporation, commission or associati
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-686, ss. 48, 79(F)
 
@@ -36476,9 +35402,7 @@ Property that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/79-427, s. 3
 
@@ -36530,9 +35454,7 @@ and for the purposes of paragraphs (a) to (d),
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-146, s. 2
 
@@ -36604,9 +35526,7 @@ or that would be described in paragraphs (b) to (e) if in those paragraphs each 
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-137, s. 8
 
@@ -36676,9 +35596,7 @@ Property (other than property included in Class 41 solely because of paragraph (
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-22, s. 19
 
@@ -36722,9 +35640,7 @@ Property of a taxpayer that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-22, s. 20
 
@@ -36770,9 +35686,7 @@ and that was acquired by the taxpayer
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-146, s. 3
 
@@ -36798,9 +35712,7 @@ Property that is a multiple-unit residential building in Canada that would other
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-949, s. 4
 
@@ -36914,9 +35826,7 @@ but not including
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-114, s. 1
 
@@ -36948,9 +35858,7 @@ Property not included in any other class that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-140, s. 27
 
@@ -36960,9 +35868,7 @@ Property acquired after December 11, 1979 that is deemed to be depreciable prope
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/82-265, s. 6
 
@@ -36992,9 +35898,7 @@ and property not included in another class in this schedule that is a waterway o
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/82-265, s. 6
 
@@ -37004,9 +35908,7 @@ Property not included in Class 22 but that would otherwise be included in that c
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-22, s. 23
 
@@ -37016,9 +35918,7 @@ Property acquired after 1987 and before February 26, 1992 that is not included i
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-22, s. 23
 
@@ -37030,9 +35930,7 @@ Property acquired after 1987 and before 1990 that is a powered industrial lift t
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-22, s. 23
 
@@ -37146,9 +36044,7 @@ Property (other than property included in Class 41.1, 41.2, 57 or 58)
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/90-22, s. 23
 
@@ -37186,9 +36082,7 @@ Oil sands property (other than specified oil sands property or property included
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2011-9, s. 8
 
@@ -37204,9 +36098,7 @@ Property, other than specified oil sands property, eligible mine development pro
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2013, c. 40, s. 118
 
@@ -37222,9 +36114,7 @@ Property that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-140, s. 28
 
@@ -37244,9 +36134,7 @@ Property acquired after February 25, 1992 (other than property included in Class
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-169, s. 12
 
@@ -37606,9 +36494,7 @@ and property, other than reconditioned or remanufactured equipment, that would o
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/97-377, s. 13
 
@@ -37680,9 +36566,7 @@ Property that is acquired after February 22, 2005 and before 2025 (other than pr
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2006-117, s. 13
 
@@ -37700,9 +36584,7 @@ Property that is a patent, or a right to use patented information for a limited 
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/94-170, s. 5
 
@@ -37720,9 +36602,7 @@ Property acquired after March 22, 2004 and before March 19, 2007 (other than pro
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2005-414, s. 6
 
@@ -37736,9 +36616,7 @@ Property acquired after March 22, 2004 that is data network infrastructure equip
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2005-414, s. 6
 
@@ -37764,9 +36642,7 @@ Property that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2006-117, s. 14
 
@@ -37784,9 +36660,7 @@ Property acquired after February 22, 2005 that is a combustion turbine (includin
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2006-117, s. 14
 
@@ -37812,9 +36686,7 @@ Property (other than property included in Class 57 or 58) that is a pipeline, in
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2006-117, s. 14
 
@@ -37836,9 +36708,7 @@ Property acquired after March 18, 2007 that is general-purpose electronic data p
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-115, s. 11
 
@@ -37858,9 +36728,7 @@ Property acquired after March 18, 2007 that is a pipeline, including control and
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-115, s. 11
 
@@ -37890,9 +36758,7 @@ Property acquired by a taxpayer after January 27, 2009 and before February 2011 
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/2009-126, s. 11
 
@@ -37908,9 +36774,7 @@ Property acquired after 2015 and before 2026 (other than property included in Cl
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2015, c. 36, s. 26
 
@@ -37922,9 +36786,7 @@ Property that is a zero-emission vehicle that is not included in Class 16 or 55.
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2019, c. 29, s. 63
 
@@ -37934,9 +36796,7 @@ Property that is a zero-emission vehicle that would otherwise be included in Cla
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2019, c. 29, s. 63
 
@@ -37954,9 +36814,7 @@ Property that is acquired, and becomes available for use, by a taxpayer after Ma
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2021, c. 23, s. 93
 
@@ -38020,9 +36878,7 @@ Property that is part of a CCUS project of a taxpayer and that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2024, c. 15, s. 95
 
@@ -38066,9 +36922,7 @@ Property that is part of a CCUS project of a taxpayer, and that is
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2024, c. 15, s. 95
 
@@ -38084,9 +36938,7 @@ Intangible property (including property deemed to have been acquired under subse
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2024, c. 15, s. 95
 
@@ -38110,9 +36962,7 @@ Intangible property (including property deemed to have been acquired under subse
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - 2024, c. 15, s. 95
 
@@ -38152,9 +37002,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1092, s. 21(F)
 
@@ -38196,9 +37044,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1092, s. 22(F)
 
@@ -38274,9 +37120,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1092, s. 23(F)
 
@@ -38360,9 +37204,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/86-1092, s. 24(F)
 
@@ -44560,9 +43402,7 @@ Zulapa Mining Corporation Ltd. | Com. | .12
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/80-618, s. 8
 
@@ -44572,9 +43412,7 @@ History:
 
 History:
 
-- [NOTE: Application provisions are not included in the consolidated text
-
-- see relevant amending Acts and regulations.]
+- [NOTE: Application provisions are not included in the consolidated text; see relevant amending Acts and regulations.]
 
 - SOR/78-256, s. 1
 
