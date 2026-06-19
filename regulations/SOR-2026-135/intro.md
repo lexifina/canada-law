@@ -8,7 +8,7 @@ Registration 2026-06-19
 
 Certain Canned Vegetable Goods Surtax Order
 
-P.C. 2026-645 2026-6-19
+P.C. 2026-645 2026-06-19
 
 Whereas it appears to the satisfaction of the Governor in Council, on the basis of a report of the Minister of Finance, that the goods set out in Schedule 1 to the annexed Certain Canned Vegetable Goods Surtax Order are being imported under such conditions as to cause or threaten serious injury to domestic producers of like or directly competitive goods;
 
