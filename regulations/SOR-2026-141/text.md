@@ -8,7 +8,7 @@ Registration 2026-06-22
 
 Railway Personnel Training and Qualifications Regulations
 
-P.C. 2026-630 2026-6-22
+P.C. 2026-630 2026-06-22
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Transport with respect to the provisions of the annexed Railway Personnel Training and Qualifications Regulations other than section 23 and on the recommendation of the President of the King’s Privy Council for Canada with respect to that section 23, makes the annexed Railway Personnel Training and Qualifications Regulations under
 
@@ -516,7 +516,7 @@ Marginal note: Second anniversary of publication
 
 The following schedule is not in force.
 
-SCHEDULE(Subsection 10(1))
+SCHEDULE (Subsection 10(1))
 
 Knowledge-Based Training
 
