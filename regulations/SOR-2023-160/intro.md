@@ -8,7 +8,7 @@ Registration 2023-07-07
 
 Certain Russian Goods Remission Order
 
-P.C. 2023-712 2023-7-6
+P.C. 2023-712 2023-07-06
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, makes the annexed Certain Russian Goods Remission Order under section 115a of the Customs Tariffb.
 
