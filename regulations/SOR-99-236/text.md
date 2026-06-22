@@ -8,7 +8,7 @@ Registration 1999-06-04
 
 Sulphur in Gasoline Regulations
 
-P.C. 1999-1023 1999-6-4
+P.C. 1999-1023 1999-06-04
 
 Whereas, pursuant to subsection 48(1) of the Canadian Environmental Protection Acta, the Minister of the Environment published in the Canada Gazette, Part I, on October 31, 1998, a copy of the proposed Sulphur in Gasoline Regulations, substantially in the form set out in the annexed regulations, and persons were given an opportunity to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
