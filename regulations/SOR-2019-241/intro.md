@@ -8,7 +8,7 @@ Registration 2019-06-25
 
 Exit Information Regulations
 
-P.C. 2019-905 2019-6-22
+P.C. 2019-905 2019-06-22
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Public Safety and Emergency Preparedness, pursuant to subsections 8.1(8)a, 92(2)b, 93(5)b and 109.1(3)c and paragraph 164(1)(j) of the Customs Actd, makes the annexed Exit Information Regulations.
 
