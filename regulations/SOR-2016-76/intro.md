@@ -8,7 +8,7 @@ Registration 2016-04-15
 
 Former Members of Parliament Counting of Service Regulations
 
-P.C. 2016-229 2016-4-15
+P.C. 2016-229 2016-04-15
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Public Safety and Emergency Preparedness, pursuant to paragraphs 26(a)a, (d)b and (t) and subsection 27(2)c of the Royal Canadian Mounted Police Superannuation Actd, makes the annexed Former Members of Parliament Counting of Service Regulations.
 
