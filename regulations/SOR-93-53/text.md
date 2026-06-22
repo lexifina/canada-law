@@ -8,7 +8,7 @@ Registration 1993-02-04
 
 Regulations Respecting Fishing and Fish Habitat in General and the Payment of Penalty and Forfeiture Proceeds Under the Fisheries Act
 
-P.C. 1993-186 1993-2-4
+P.C. 1993-186 1993-02-04
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Fisheries and Oceans, pursuant to sections 8, 43* and 79.7** and subsection 87(2) of the Fisheries Act, is pleased hereby to revoke the Fishways Obstructions Removal Regulations, C.R.C., c. 814, and the Penalties and Forfeitures Proceeds Regulations, C.R.C., c. 827, and to make the annexed Regulations respecting fishing and fish habitat in general and the payment of penalty and forfeiture proceeds under the Fisheries Act, in substitution therefor, effective February 24, 1993.
 
@@ -1180,11 +1180,17 @@ History:
 
 PART I / PARTIE I
 
+[Image: Fisheries Patrol-Boat pennant, with specifications, in the shape of a triangle that is sideways with the end pointing towards the right. The pennant has a white maple leaf on a black background on the left side, and on the right side on a white background, a crown above a fish in a circle surrounded by maple leaves with the word Canada below.]
+
 PART II / PARTIE II
+
+[Image: Crown above a fish in a circle surrounded by maple leaves with the word Canada below with colour specifications listed.]
 
 ## SCHEDULE III / ANNEXE III (Section 41 / article 41)
 
 Inspection Pennant / Fanion d’inspection
+
+[Image: Inspection pennant, with specifications, in the shape of a triangle that is sideways with the end pointing towards the right. The pennant is divided into four parts with the letters NW in the top left part.]
 
 ## SCHEDULE IV (Section 41)
 
@@ -1225,6 +1231,8 @@ Item | Contracting Party
 ## SCHEDULE V (Section 41)
 
 Inspector’s Identification Card
+
+[Image: Inspector’s Identification Card form]
 
 ## SCHEDULE VI
 
