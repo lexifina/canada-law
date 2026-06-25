@@ -8,7 +8,7 @@ Registration 2026-07-15
 
 Order Designating the President of the King’s Privy Council for Canada as the Minister Responsible for the Invest in Canada Act
 
-P.C. 2026-676 2026-6-25
+P.C. 2026-676 2026-06-25
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, under section 3 of the Invest in Canada Acta,
 
