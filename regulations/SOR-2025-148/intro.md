@@ -8,7 +8,7 @@ Registration 2025-06-26
 
 Order Imposing a Surtax on the Importation of Certain Steel Goods
 
-P.C. 2025-534 2025-6-26
+P.C. 2025-534 2025-06-26
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance and the Minister of Foreign Affairs, makes the annexed Order Imposing a Surtax on the Importation of Certain Steel Goods under paragraphs 53(2)(d) and 79(a)a of the Customs Tariffb.
 
