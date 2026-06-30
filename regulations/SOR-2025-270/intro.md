@@ -8,7 +8,7 @@ Registration 2025-12-12
 
 Prohibition of Certain Toxic Substances Regulations, 2025
 
-P.C. 2025-921 2025-12- 11
+P.C. 2025-921 2025-12-11
 
 Whereas, under subsection 332(1)a of the Canadian Environmental Protection Act, 1999b, the Minister of the Environment published in the Canada Gazette, Part I, on May 14, 2022, a copy of the proposed Prohibition of Certain Toxic Substances Regulations, 2025 under the title Prohibition of Certain Toxic Substances Regulations, 2022 and persons were given an opportunity to file comments with respect to the proposed Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
