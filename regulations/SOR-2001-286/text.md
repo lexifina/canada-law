@@ -8,7 +8,7 @@ Registration 2001-08-01
 
 Transportation of Dangerous Goods Regulations
 
-P.C. 2001-1366 2001-8-1
+P.C. 2001-1366 2001-08-01
 
 Whereas, pursuant to 30(1) of the Transportation of Dangerous Goods Act, 1992a, a copy of the proposed Transportation of Dangerous Goods Regulations, substantially in the annexed form, was published in the Canada Gazette, Part I, on August 7, 1999 and a reasonable opportunity was afforded to interested persons to make representations to the Minister with respect to the proposed Regulations;
 
@@ -1034,6 +1034,8 @@ History:
 
 - (5) The mark is a square on point, and the line forming the square on point must be at least 2 mm wide. The top and bottom portions must be black and the central portion must be white or a contrasting colour. Each side of the mark must be at least 100 mm long. The letter “Y” may be displayed in the centre of the mark if the limited quantity is in compliance with the ICAO Technical Instructions. If the size of the means of containment so requires, the length of each side may be reduced to not less than 50 mm, provided that the mark remains clearly visible.
 
+- [Image: Black square on point with a white centered horizontal band.] | [Image: Black square on point, with the black capitalized letter “Y” over a white centered horizontal band.]
+
 - (6) [Repealed, SOR/2026-112, s. 14]
 
 - (7) [Repealed, SOR/2026-112, s. 14]
@@ -1108,7 +1110,7 @@ History:
 
 - (3) Parts 3 to 8 and 17 do not apply to the offering for transport, handling or transporting of dangerous goods in excepted quantities if each means of containment is marked on one side, other than a side on which it is intended to rest or to be stacked during transport, with the excepted quantities mark illustrated below.
 
-- Excepted Quantities Mark
+- Excepted Quantities Mark [Image: White square with red hatching around the edge. Top centred red stylized capital “E” enclosed in a circle with the three cross bars of the letter E touching the perimeter of the circle. Below the “E”, on the lower half, is one centred black asterisk with two centred black asterisks underneath.]
 
 - Black or red: Hatching around edge of square and symbol
 
@@ -5198,7 +5200,7 @@ History:
 
 #### Class 1, Explosives
 
-Classes 1.1, 1.2 and 1.3 Orange square on point with, in black: a line inside running parallel to the edge, the exploding bomb symbol in the top corner and the number “1” in the bottom corner underneath two horizontally-centred asterisks above one horizontally-centred asterisk. Label and Placard
+Classes 1.1, 1.2 and 1.3 Orange square on point with, in black: a line inside running parallel to the edge, the exploding bomb symbol in the top corner and the number “1” in the bottom corner underneath two horizontally-centred asterisks above one horizontally-centred asterisk. [Image: Description of Classes 1.1, 1.2 and 1.3 label and placard.] Label and Placard
 
 Black: Symbol, numbers, letter and line inside edge
 
@@ -5210,7 +5212,7 @@ Symbol: exploding bomb
 
 * place for the compatibility group letter – to be left blank if label or placard is required to be displayed for dangerous goods not included in Class 1
 
-Class 1.4 Orange square on point with, in black: a line inside running parallel to the edge, the number “1.4” in the top corner, and the number “1” in the bottom corner under a horizontally-centred asterisk. | Class 1.5 Orange square on point with, in black: a line inside running parallel to the edge, the number “1.5” in the top corner, and the number “1” in the bottom corner under a horizontally-centred asterisk. | Class 1.6 Orange square on point with, in black: a line inside running parallel to the edge, the number “1.6” in the top corner, and the number “1” in the bottom corner under a horizontally-centred asterisk.
+Class 1.4 Orange square on point with, in black: a line inside running parallel to the edge, the number “1.4” in the top corner, and the number “1” in the bottom corner under a horizontally-centred asterisk. [Image: Description of Class 1.4 label and placard.] | Class 1.5 Orange square on point with, in black: a line inside running parallel to the edge, the number “1.5” in the top corner, and the number “1” in the bottom corner under a horizontally-centred asterisk. [Image: Description of Class 1.5 label and placard.] | Class 1.6 Orange square on point with, in black: a line inside running parallel to the edge, the number “1.6” in the top corner, and the number “1” in the bottom corner under a horizontally-centred asterisk. [Image: Description of Class 1.6 label and placard.]
 
 Label and Placard
 
@@ -5222,7 +5224,7 @@ Orange: Background
 
 #### Class 2, Gases
 
-Class 2.1, Flammable Gases Red square on point with, in white: a line inside running parallel to the edge, the flame symbol in the top corner and the number “2” in the bottom corner. Label and Placard
+Class 2.1, Flammable Gases Red square on point with, in white: a line inside running parallel to the edge, the flame symbol in the top corner and the number “2” in the bottom corner. [Image: Description of Class 2.1 label and placard.] Label and Placard
 
 Black or White: Symbol, number and line inside edge
 
@@ -5230,7 +5232,7 @@ Red: Background
 
 Symbol: Flame
 
-Class 2.2, Non-flammable, Non-toxic Gases Green square on point with, in black or in white: a line inside running parallel to the edge, the gas-cylinder symbol in the top corner and the number “2” in the bottom corner. Label and Placard
+Class 2.2, Non-flammable, Non-toxic Gases Green square on point with, in black or in white: a line inside running parallel to the edge, the gas-cylinder symbol in the top corner and the number “2” in the bottom corner. [Image: Description of Class 2.2 label and placard.] Label and Placard
 
 Black or White: Symbol, number and line inside edge
 
@@ -5238,7 +5240,7 @@ Green: Background
 
 Symbol: Gas cylinder
 
-Class 2.3, Toxic Gases White square on point with, in black: a line inside running parallel to the edge, the skull-and-crossbones symbol in the top corner and the number “2” in the bottom corner. Label and Placard
+Class 2.3, Toxic Gases White square on point with, in black: a line inside running parallel to the edge, the skull-and-crossbones symbol in the top corner and the number “2” in the bottom corner. [Image: Description of Class 2.3 label and placard.] Label and Placard
 
 Black: Symbol, number and line inside edge
 
@@ -5246,7 +5248,7 @@ White: Background
 
 Symbol: Skull and crossbones
 
-Class 2.3, Toxic-by-Inhalation Gases White square on point with, in black: a line inside running parallel to the edge, a square on point in the top corner the words “INHALATION HAZARD” in the centre and the number “2” in the bottom corner. In white, the skull-and-crossbones symbol in the black square on point. Label and Placard
+Class 2.3, Toxic-by-Inhalation Gases White square on point with, in black: a line inside running parallel to the edge, a square on point in the top corner the words “INHALATION HAZARD” in the centre and the number “2” in the bottom corner. In white, the skull-and-crossbones symbol in the black square on point. [Image: Description of Class 2.3 label and placard specific to toxic by inhalation gases.] Label and Placard
 
 Black: Number, text, line inside edge and a square on point in the top corner
 
@@ -5256,7 +5258,7 @@ Symbol: Skull and crossbones
 
 Text: “INHALATION HAZARD”
 
-White square on point with, in black: a line inside running parallel to the edge, the gas-cylinder symbol in the top corner, the number “1005” in the centre of the square and the number “2” in the bottom corner. Placard for UN1005, ANHYDROUS AMMONIA
+White square on point with, in black: a line inside running parallel to the edge, the gas-cylinder symbol in the top corner, the number “1005” in the centre of the square and the number “2” in the bottom corner. [Image: Description of placard for UN1005, ANHYDROUS AMMONIA.] Placard for UN1005, ANHYDROUS AMMONIA
 
 Black: Numbers, symbol and line inside edge
 
@@ -5264,7 +5266,7 @@ White: Background
 
 Symbol: Gas cylinder
 
-Oxidizing Gases Yellow square on point with, in black: a line inside running parallel to the edge, the symbol of a flame over a circle (underlined flaming letter “o”) in the top corner and the number “2” in the bottom corner. Label and Placard
+Oxidizing Gases Yellow square on point with, in black: a line inside running parallel to the edge, the symbol of a flame over a circle (underlined flaming letter “o”) in the top corner and the number “2” in the bottom corner. [Image: Description of label and placard specific to oxidizing gases.] Label and Placard
 
 Black: Symbol, number and line inside edge
 
@@ -5274,7 +5276,7 @@ Symbol: Flame over a circle (underlined flaming letter “o”)
 
 #### Class 3, Flammable Liquids
 
-Class 3, Flammable Liquids Red square on point with, in black or white: a line inside running parallel to the edge, the flame symbol in the top corner and the number “3” in the bottom corner. Label and Placard
+Class 3, Flammable Liquids Red square on point with, in black or white: a line inside running parallel to the edge, the flame symbol in the top corner and the number “3” in the bottom corner. [Image: Description of Class 3 label and placard.] Label and Placard
 
 Black or White: Symbol, number and line inside edge
 
@@ -5284,7 +5286,7 @@ Symbol: Flame
 
 #### Class 4, Flammable Solids; Substances Liable to Spontaneous Combustion; Substances That on Contact with Water Emit Flammable Gases (Water-reactive Substances)
 
-Class 4.1, Flammable Solids White square on point with seven red vertical stripes resulting in 13 red and white stripes of equal width. In black: a line inside running parallel to the edge, the flame symbol in the top corner and the number “4” in the bottom corner. Label and Placard
+Class 4.1, Flammable Solids White square on point with seven red vertical stripes resulting in 13 red and white stripes of equal width. In black: a line inside running parallel to the edge, the flame symbol in the top corner and the number “4” in the bottom corner. [Image: Description of Class 4.1 label and placard.] Label and Placard
 
 Black: Symbol, number and line inside edge
 
@@ -5294,7 +5296,7 @@ White: Background
 
 Symbol: Flame
 
-Class 4.2, Substances Liable to Spontaneous Combustion Square on point with the upper half in white and the lower half in red. In black: a line inside running parallel to the edge, the flame symbol in the top corner and the number “4” in the bottom corner. Label and Placard
+Class 4.2, Substances Liable to Spontaneous Combustion Square on point with the upper half in white and the lower half in red. In black: a line inside running parallel to the edge, the flame symbol in the top corner and the number “4” in the bottom corner. [Image: Description of Class 4.2 label and placard.] Label and Placard
 
 Black: Symbol, number and line inside edge
 
@@ -5304,7 +5306,7 @@ White: Upper half of background
 
 Symbol: Flame
 
-Class 4.3, Water-reactive Substances Blue square on point with, in black or white: a line inside running parallel to the edge, the flame symbol in the top corner and the number “4” in the bottom corner. Label and Placard
+Class 4.3, Water-reactive Substances Blue square on point with, in black or white: a line inside running parallel to the edge, the flame symbol in the top corner and the number “4” in the bottom corner. [Image: Description of Class 4.3 label and placard.] Label and Placard
 
 Black or White: Symbol, number and line inside edge
 
@@ -5314,7 +5316,7 @@ Symbol: Flame
 
 #### Class 5, Oxidizing Substances and Organic Peroxides
 
-Class 5.1, Oxidizing Substances Yellow square on point with, in black: a line inside running parallel to the edge, the symbol of a flame over a circle (underlined flaming letter “o”) in the top corner and the number “5.1” in the bottom corner. Label and Placard
+Class 5.1, Oxidizing Substances Yellow square on point with, in black: a line inside running parallel to the edge, the symbol of a flame over a circle (underlined flaming letter “o”) in the top corner and the number “5.1” in the bottom corner. [Image: Description of Class 5.1 label and placard.] Label and Placard
 
 Black: Symbol, number and line inside edge
 
@@ -5322,7 +5324,7 @@ Yellow: Background
 
 Symbol: Flame over a circle (underlined flaming letter “o”)
 
-Class 5.2, Organic Peroxides Square on point with the upper half in red and the lower half in yellow. In black: a line inside running parallel to the edge and the number “5.2” in the bottom corner. In black or white: the flame symbol on the upper half. Label and Placard
+Class 5.2, Organic Peroxides Square on point with the upper half in red and the lower half in yellow. In black: a line inside running parallel to the edge and the number “5.2” in the bottom corner. In black or white: the flame symbol on the upper half. [Image: Description of Class 5.2 label and placard.] Label and Placard
 
 Black: Number and line inside edge
 
@@ -5336,7 +5338,7 @@ Symbol: Flame
 
 #### Class 6, Toxic and Infectious Substances
 
-Class 6.1, Toxic Substances White square on point with, in black: a line inside running parallel to the edge, the-skull-and-crossbones symbol in the top corner and the number “6” in the bottom corner. Label and Placard
+Class 6.1, Toxic Substances White square on point with, in black: a line inside running parallel to the edge, the-skull-and-crossbones symbol in the top corner and the number “6” in the bottom corner. [Image: Description of Class 6.1 label and placard.] Label and Placard
 
 Black: Symbol, number and line inside edge
 
@@ -5344,7 +5346,7 @@ White: Background
 
 Symbol: Skull and crossbones
 
-Class 6.1, Toxic-by-Inhalation Substances White square on point with, in black: a line inside running parallel to the edge, a square on point in the top corner, the words “INHALATION HAZARD” in the centre and the number “6” in the bottom corner. In white: the skull-and-crossbones-symbol in the black square on point. Label and Placard
+Class 6.1, Toxic-by-Inhalation Substances White square on point with, in black: a line inside running parallel to the edge, a square on point in the top corner, the words “INHALATION HAZARD” in the centre and the number “6” in the bottom corner. In white: the skull-and-crossbones-symbol in the black square on point. [Image: Description of Class 6.1 label and placard specific to toxic by inhalation substances.] Label and Placard
 
 Black: Number, text, line inside edge and square on point in the top corner
 
@@ -5354,7 +5356,7 @@ Symbol: Skull and crossbones
 
 Text: “INHALATION HAZARD”
 
-Class 6.2, Infectious Substances White square on point with, in black: a line inside running parallel to the edge, the biohazard symbol (three crescents superimposed on a circle) in the top corner and the number “6” in the bottom corner underneath bilingual text that reads as follows: “INFECTIOUS IN CASE OF DAMAGE OR LEAKAGE IMMEDIATELY NOTIFY LOCAL AUTHORITIES AND CANUTEC 613-996-6666 / INFECTIEUX EN CAS DE DOMMAGE OU DE FUITE COMMUNIQUER IMMÉDIATEMENT AVEC LES AUTORITÉS LOCALES ET CANUTEC 613-996-6666”. Label
+Class 6.2, Infectious Substances White square on point with, in black: a line inside running parallel to the edge, the biohazard symbol (three crescents superimposed on a circle) in the top corner and the number “6” in the bottom corner underneath bilingual text that reads as follows: “INFECTIOUS IN CASE OF DAMAGE OR LEAKAGE IMMEDIATELY NOTIFY LOCAL AUTHORITIES AND CANUTEC 613-996-6666 / INFECTIEUX EN CAS DE DOMMAGE OU DE FUITE COMMUNIQUER IMMÉDIATEMENT AVEC LES AUTORITÉS LOCALES ET CANUTEC 613-996-6666”. [Image: Description of Class 6.2 label.] Label
 
 Black: Symbol, number, text and line inside edge
 
@@ -5368,7 +5370,7 @@ INFECTIOUS IN CASE OF DAMAGE OR LEAKAGE IMMEDIATELY NOTIFY LOCAL AUTHORITIES AND
 
 CANUTEC 613-996-6666
 
-Class 6.2, Infectious Substances White square on point with, in black: a line inside running parallel to the edge, the biohazard symbol (three crescents superimposed on a circle) in the top corner and the number “6” in the bottom corner. Placard
+Class 6.2, Infectious Substances White square on point with, in black: a line inside running parallel to the edge, the biohazard symbol (three crescents superimposed on a circle) in the top corner and the number “6” in the bottom corner. [Image: Description of Class 6.2 placard .] Placard
 
 Black: Symbol, number and line inside edge
 
@@ -5378,7 +5380,7 @@ Symbol: Three crescents superimposed on a circle
 
 #### Class 7, Radioactive Material
 
-Class 7, Radioactive Material Category I – White White square on point with, in black: a line inside running parallel to the edge, a horizontal line dividing the square (excluding the border) in half, the radioactivity (trefoil) symbol in the upper half and text in the lower half. In the lower half, the word “RADIOACTIVE” in the upper part followed by a red vertical bar and, underneath, bilingual text that reads as follows: “CONTENTS — CONTENU; ACTIVITY — ACTIVITÉ”. The number “7” in the bottom corner. Label and Optional Placard
+Class 7, Radioactive Material Category I – White White square on point with, in black: a line inside running parallel to the edge, a horizontal line dividing the square (excluding the border) in half, the radioactivity (trefoil) symbol in the upper half and text in the lower half. In the lower half, the word “RADIOACTIVE” in the upper part followed by a red vertical bar and, underneath, bilingual text that reads as follows: “CONTENTS — CONTENU; ACTIVITY — ACTIVITÉ”. The number “7” in the bottom corner. [Image: Description of Class 7 label and placard, category I – white.] Label and Optional Placard
 
 Black: Symbol, number, text, line inside edge and horizontal line dividing the square (excluding the border) in half
 
@@ -5390,7 +5392,7 @@ Symbol: Radioactive trefoil
 
 Text under the word “RADIOACTIVE”: CONTENTSCONTENU ACTIVITYACTIVITÉ
 
-Class 7, Radioactive Material Category II – Yellow White square on point with, in black: a line inside running parallel to the edge, a horizontal line dividing the square (excluding the border) in half, the radioactivity (trefoil) symbol in the upper half and text in the lower half. In the lower half, the word “RADIOACTIVE” in the upper part followed by two red vertical bars and, underneath, bilingual text that reads as follows: “CONTENTS — CONTENU, ACTIVITY — ACTIVITÉ — INDICE DE TRANSPORT INDEX”. In the lower half, the number “7” in the bottom corner and an empty square above the number “7”. Yellow upper half (excluding the border). Label and Optional Placard
+Class 7, Radioactive Material Category II – Yellow White square on point with, in black: a line inside running parallel to the edge, a horizontal line dividing the square (excluding the border) in half, the radioactivity (trefoil) symbol in the upper half and text in the lower half. In the lower half, the word “RADIOACTIVE” in the upper part followed by two red vertical bars and, underneath, bilingual text that reads as follows: “CONTENTS — CONTENU, ACTIVITY — ACTIVITÉ — INDICE DE TRANSPORT INDEX”. In the lower half, the number “7” in the bottom corner and an empty square above the number “7”. Yellow upper half (excluding the border). [Image: Description of Class 7 label and placard, category II – yellow.] Label and Optional Placard
 
 Black: Symbol, number, text, line inside edge and horizontal line dividing the square (excluding the border) in half
 
@@ -5404,7 +5406,7 @@ Symbol: Radioactive trefoil
 
 The text and shape under the word “RADIOACTIVE”: CONTENTSCONTENU ACTIVITYACTIVITÉ INDICE DE TRANSPORT INDEX
 
-Class 7, Radioactive Material Category III – Yellow White square on point with, in black: a line inside running parallel to the edge, a horizontal line dividing the square (excluding the border) in half, the radioactivity (trefoil) symbol in the upper half and text in the lower half. In the lower half, the word “RADIOACTIVE” in the upper part followed by three red vertical bars and, underneath, bilingual text that reads as follows: “CONTENTS — CONTENU, ACTIVITY — ACTIVITÉ — INDICE DE TRANSPORT INDEX”. In the lower half, the number “7” in the bottom corner and an empty square above the number “7”. Yellow upper half (excluding the border). Label and Optional Placard
+Class 7, Radioactive Material Category III – Yellow White square on point with, in black: a line inside running parallel to the edge, a horizontal line dividing the square (excluding the border) in half, the radioactivity (trefoil) symbol in the upper half and text in the lower half. In the lower half, the word “RADIOACTIVE” in the upper part followed by three red vertical bars and, underneath, bilingual text that reads as follows: “CONTENTS — CONTENU, ACTIVITY — ACTIVITÉ — INDICE DE TRANSPORT INDEX”. In the lower half, the number “7” in the bottom corner and an empty square above the number “7”. Yellow upper half (excluding the border). [Image: Description of Class 7 label and placard, category III – yellow.] Label and Optional Placard
 
 Black: Symbol, number, text, line inside edge and horizontal line dividing the square (excluding the border) in half
 
@@ -5418,7 +5420,7 @@ Symbol: Radioactive trefoil
 
 The text and shape under the word “RADIOACTIVE”: CONTENTSCONTENU ACTIVITYACTIVITÉ INDICE DE TRANSPORT INDEX
 
-Class 7, Radioactive Material White square on point with, in black: a line inside running parallel to the edge, a horizontal line dividing the square (excluding the border) in half, the radioactivity (trefoil) symbol in the upper half. In the lower half, the word “RADIOACTIVE” in the upper part and the number “7” in the bottom corner. Yellow upper half (excluding the border). Placard
+Class 7, Radioactive Material White square on point with, in black: a line inside running parallel to the edge, a horizontal line dividing the square (excluding the border) in half, the radioactivity (trefoil) symbol in the upper half. In the lower half, the word “RADIOACTIVE” in the upper part and the number “7” in the bottom corner. Yellow upper half (excluding the border). [Image: Description of Class 7 placard.] Placard
 
 Black: Symbol, number, text, line inside edge and horizontal line dividing the square (excluding the border) in half
 
@@ -5430,7 +5432,7 @@ Symbol: Radioactive trefoil
 
 Optional text: “RADIOACTIVE”
 
-Class 7, Fissile Material White square on point with, in black: a line inside running parallel to the edge, a horizontal line dividing the square (excluding the border) in half, the word “FISSILE” in the upper half, the words “CRITICALITY SAFETY INDEX” in a rectangle in the lower half and the number “7” in the bottom corner. Label
+Class 7, Fissile Material White square on point with, in black: a line inside running parallel to the edge, a horizontal line dividing the square (excluding the border) in half, the word “FISSILE” in the upper half, the words “CRITICALITY SAFETY INDEX” in a rectangle in the lower half and the number “7” in the bottom corner. [Image: Description of Class 7 label specific to fissile material.] Label
 
 Black: Number, text, outline of rectangle in lower half, line through centre of label and line inside edge
 
@@ -5442,7 +5444,7 @@ FISSILE CRITICALITY SAFETY INDEX
 
 #### Class 8, Corrosives
 
-Class 8, Corrosives White square on point with, in black: a line inside running parallel to the edge, the lower half (excluding the border) and a symbol consisting of liquid spilling from two transparent test tubes and corroding a hand and metal bar in the upper half. In white: the border and the number “8” in the bottom corner. Label and Placard
+Class 8, Corrosives White square on point with, in black: a line inside running parallel to the edge, the lower half (excluding the border) and a symbol consisting of liquid spilling from two transparent test tubes and corroding a hand and metal bar in the upper half. In white: the border and the number “8” in the bottom corner. [Image: Description of Class 8 label and placard.] Label and Placard
 
 White: Number, upper half and border
 
@@ -5452,7 +5454,7 @@ Symbol: Liquid spilling from two transparent test tubes and corroding a hand and
 
 #### Class 9, Miscellaneous Products, Substances or Organisms
 
-Class 9, Miscellaneous Products, Substances or Organisms White square on point with, in black: a line inside the edge, seven vertical stripes in the upper half resulting in 13 black and white stripes of equal width. Also in black: the number “9” in the bottom corner and the underlining of the number. Label and Placard
+Class 9, Miscellaneous Products, Substances or Organisms White square on point with, in black: a line inside the edge, seven vertical stripes in the upper half resulting in 13 black and white stripes of equal width. Also in black: the number “9” in the bottom corner and the underlining of the number. [Image: Description of Class 9 label and placard.] Label and Placard
 
 Black: Seven vertical stripes in the upper half, symbol, number, underlining and line inside edge
 
@@ -5460,7 +5462,7 @@ White: Background
 
 Number 9 underlined
 
-Class 9, Lithium Batteries White square on point with seven black vertical stripes in the upper half resulting in 13 black and white stripes of equal width. Also in black: a line inside running parallel to the edge, a group of batteries (one damaged and emitting flame) in the lower half, the number “9” in the bottom corner and the underlining. Label
+Class 9, Lithium Batteries White square on point with seven black vertical stripes in the upper half resulting in 13 black and white stripes of equal width. Also in black: a line inside running parallel to the edge, a group of batteries (one damaged and emitting flame) in the lower half, the number “9” in the bottom corner and the underlining. [Image: Description of Class 9 label specific to lithium batteries.] Label
 
 Black: Seven vertical stripes in the upper half, symbol, number, underlining and line inside edge
 
@@ -5472,7 +5474,7 @@ Number 9 underlined
 
 ### Other Placards
 
-Danger Placard Placard
+Danger Placard [Image: Red square on point presenting the word “DANGER” in black over a vertically centered white band.] Placard
 
 Black: Text
 
@@ -5484,7 +5486,7 @@ The symbol is the word DANGER, with each letter at least 50 mm high and at least
 
 ### Signs
 
-Elevated Temperature Sign
+Elevated Temperature Sign [Image: Equilateral triangle, presenting a red thermometer in the center, on white background and red borders.]
 
 Red: Symbol and border
 
@@ -5494,7 +5496,7 @@ Size: Equilateral triangle with sides of at least 250 mm in length
 
 The symbol is a thermometer.
 
-Fumigation Sign
+Fumigation Sign [Image: White rectangle with black text and symbols, presenting the word “DANGER” centered above one skull and crossbones and underneath the following text: THIS UNIT IS UNDER FUMIGATION WITH (FUMIGANT NAME) APPLIED ON (DATE) (TIME) VENTILATED ON (DATE) DO NOT ENTER.]
 
 Black: Symbol and text
 
@@ -5510,7 +5512,7 @@ The additional text under the symbol is: THIS UNIT IS UNDER FUMIGATION WITH * AP
 
 ### Marks
 
-Marine Pollutant Mark
+Marine Pollutant Mark [Image: White square on point, presenting a dead fish and a tree over a black pond.]
 
 Black: Symbol
 
@@ -5520,7 +5522,7 @@ Size: For small means of containment, a square on point with each side at least 
 
 The symbol is a fish and a tree.
 
-Category B Mark
+Category B Mark [Image: White square on point, presenting “UN3373” in black in the center.]
 
 Black: Letters and numbers at least 6 mm high and line at least 2 mm wide
 
@@ -5528,7 +5530,7 @@ White: Background, except that the background may be the colour of the means of 
 
 Size: Square on point with each side at least 50 mm in length
 
-Lithium Battery Mark White rectangle with red border hatching and, in black: a group of batteries (one damaged and emitting flame) above a horizontally-centred asterisk.
+Lithium Battery Mark White rectangle with red border hatching and, in black: a group of batteries (one damaged and emitting flame) above a horizontally-centred asterisk. [Image: Description of lithium battery mark.]
 
 * Replace with UN number(s)
 
@@ -5544,7 +5546,7 @@ Symbol: A group of batteries, one damaged and emitting flame, above the UN numbe
 
 ### Panels
 
-Orange Panel
+Orange Panel [Image: Orange rectangle, presenting a black asterisk in the center.]
 
 Black: Numbers and border
 
