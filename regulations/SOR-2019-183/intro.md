@@ -8,7 +8,7 @@ Registration 2019-06-04
 
 Preclearance in Canada Regulations
 
-P.C. 2019-736 2019-6-3
+P.C. 2019-736 2019-06-03
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Public Safety and Emergency Preparedness and the Minister of Transport, makes the annexed Preclearance in Canada Regulations pursuant to
 
