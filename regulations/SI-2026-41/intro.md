@@ -8,7 +8,7 @@ Registration 2026-07-29
 
 Order Transferring from the Department of Public Safety and Emergency Preparedness to the Department of Employment and Social Development the Control and Supervision of the Supply Chains Act Taskforce
 
-P.C. 2026-702 2026-7-9
+P.C. 2026-702 2026-07-09
 
 Her Excellency the Governor General in Council, on the recommendation of the Prime Minister, under paragraph 2(a)a of the Public Service Rearrangement and Transfer of Duties Actb, transfers from the Department of Public Safety and Emergency Preparedness to the Department of Employment and Social Development the control and supervision of that portion of the federal public administration in the Department of Public Safety and Emergency Preparedness known as the Supply Chains Act Taskforce.
 
