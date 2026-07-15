@@ -8,7 +8,7 @@ Registration 2002-06-11
 
 Immigration and Refugee Protection Regulations
 
-C.P. 2002-997 2002-06- 11
+C.P. 2002-997 2002-06-11
 
 Whereas, pursuant to subsection 5(2) of the Immigration and Refugee Protection Acta, the Minister of Citizenship and Immigration has caused a copy of the proposed Immigration and Refugee Protection Regulations to be laid before each House of Parliament, substantially in the form set out in the annexed Regulations;
 
