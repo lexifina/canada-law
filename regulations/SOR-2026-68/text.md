@@ -8,7 +8,7 @@ Registration 2026-04-16
 
 College of Immigration and Citizenship Consultants Regulations
 
-P.C. 2026-326 2026-4-16
+P.C. 2026-326 2026-04-16
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Citizenship and Immigration, makes the annexed College of Immigration and Citizenship Consultants Regulations under subsections 81(1) and (2)a and section 88 of the College of Immigration and Citizenship Consultants Actb.
 
