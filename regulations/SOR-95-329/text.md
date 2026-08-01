@@ -8,7 +8,7 @@ Registration 1995-07-17
 
 Canada Student Financial Assistance Regulations
 
-P.C. 1995-1121 1995-7-17
+P.C. 1995-1121 1995-07-17
 
 His Excellency the Governor General in Council, on the recommendation of the Minister of Employment and Immigration and the Treasury Board, pursuant to section 15 of the Canada Student Financial Assistance Act*, is pleased hereby to make the annexed Regulations respecting the making of loans and the provision of other forms of financial assistance to students, effective August 1, 1995.
 
