@@ -8,7 +8,7 @@ Registration 2026-06-22
 
 Foreign Influence Transparency and Accountability Regulations
 
-P.C. 2026-642 2026-6-22
+P.C. 2026-642 2026-06-22
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Public Safety and Emergency Preparedness, makes the annexed Foreign Influence Transparency and Accountability Regulations under sections 22 and 27 of the Foreign Influence Transparency and Accountability Acta.
 
