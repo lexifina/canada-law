@@ -8,7 +8,7 @@ Registration 2021-02-26
 
 Cross-border Movement of Hazardous Waste and Hazardous Recyclable Material Regulations
 
-P.C. 2021-93 2021-2-26
+P.C. 2021-93 2021-02-26
 
 Whereas, pursuant to subsection 332(1)a of the Canadian Environmental Protection Act, 1999b, the Minister of the Environment published in the Canada Gazette, Part I, on December 15, 2018 a copy of the proposed Cross-border Movement of Hazardous Waste and Hazardous Recyclable Material Regulations, substantially in the annexed form, and persons were given an opportunity to file comments with respect to the proposed Regulations or to file a notice of objection requesting that a board of review be established and stating the reasons for the objection;
 
