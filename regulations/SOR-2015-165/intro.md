@@ -8,7 +8,7 @@ Registration 2015-06-19
 
 Regulations Implementing the United Nations Resolutions on South Sudan
 
-P.C. 2015-849 2015-6-18
+P.C. 2015-849 2015-06-18
 
 Whereas the Security Council of the United Nations, acting under Article 41 of the Charter of the United Nations, adopted Resolution 2206 (2015) on March 3, 2015;
 
