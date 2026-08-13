@@ -8,7 +8,7 @@ Registration 2014-06-19
 
 Regulations Implementing the United Nations Resolutions on the Central African Republic
 
-P.C. 2014-815 2014-6-18
+P.C. 2014-815 2014-06-18
 
 Whereas the Security Council of the United Nations, acting under Article 41 of the Charter of the United Nations, adopted Resolution 2127 (2013) on December 5, 2013, Resolution 2134 (2014) on January 28, 2014 and Resolution 2149 (2014) on April 10, 2014;
 
