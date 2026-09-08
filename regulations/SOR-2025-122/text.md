@@ -8,7 +8,7 @@ Registration 2025-04-16
 
 United States Surtax Remission Order (2025)
 
-P.C. 2025-466 2025-4-16
+P.C. 2025-466 2025-04-16
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance, makes the annexed United States Surtax Remission Order (2025) under section 115a of the Customs Tariffb.
 
