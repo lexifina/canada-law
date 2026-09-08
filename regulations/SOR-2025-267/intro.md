@@ -8,7 +8,7 @@ Registration 2025-12-11
 
 Steel Derivative Goods Surtax Order
 
-P.C. 2025-917 2025-12- 11
+P.C. 2025-917 2025-12-11
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance and the Minister of Foreign Affairs, makes the annexed Steel Derivative Goods Surtax Order under subsection 53(2)a and paragraph 79(a)b of the Customs Tariffc.
 
