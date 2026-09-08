@@ -8,7 +8,7 @@ Registration 2025-03-12
 
 United States Surtax Order (Steel and Aluminum 2025)
 
-P.C. 2025-398 2025-3-12
+P.C. 2025-398 2025-03-12
 
 Her Excellency the Governor General in Council, on the recommendation of the Minister of Finance and the Minister of Foreign Affairs, makes the annexed United States Surtax Order (Steel and Aluminum 2025) under subsection 53(2)a and paragraph 79(a)b of the Customs Tariffc.
 
