@@ -8,7 +8,7 @@ Registration 2024-02-19
 
 Canada–Newfoundland and Labrador Offshore Area Petroleum Operations Framework Regulations
 
-P.C. 2024-143 2024-2-19
+P.C. 2024-143 2024-02-19
 
 Whereas, under subsection 150(1) of the Canada–Newfoundland and Labrador Atlantic Accord Implementation Acta, a copy of the proposed Canada–Newfoundland and Labrador Offshore Area Petroleum Operations Framework Regulations, substantially in the annexed form, was published in the Canada Gazette, Part I, on June 18, 2022 and a reasonable opportunity was afforded to interested persons to make representations to the Minister of Natural Resources with respect to the proposed Regulations;
 
