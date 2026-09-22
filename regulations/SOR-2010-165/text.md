@@ -8,7 +8,7 @@ Registration 2010-07-22
 
 Special Economic Measures (Iran) Regulations
 
-P.C. 2010-952 2010-7-22
+P.C. 2010-952 2010-07-22
 
 Whereas the Governor in Council is of the opinion that the situation in Iran constitutes a grave breach of international peace and security that has resulted or is likely to result in a serious international crisis;
 
