@@ -8,7 +8,7 @@ Registration 2026-10-07
 
 Order in Council Directing that the Annual Report of the Canadian Nuclear Safety Commission and the Annual Report of the Canada Energy Regulator Board of Directors Be Discontinued
 
-P.C. 2026-867 2026-9-25
+P.C. 2026-867 2026-09-25
 
 Whereas it appears to the Governor in Council that the annual report of the Canadian Nuclear Safety Commission, required by section 72 of the Nuclear Safety and Control Acta to be laid before both Houses of Parliament, and the annual report of the Canada Energy Regulator Board of Directors, required by subsection 18(1) of the Canadian Energy Regulator Actb to be laid before both Houses of Parliament, contain the same information as or less information than is contained in the Public Accounts or in any estimates of expenditures submitted to Parliament;
 
