@@ -99,6 +99,7 @@ Every version of each Act is read back from git, with `tools/on_date.py`, on the
 the official text: file by file with the text parsed from the version, and word for word with all the words of the
 version's text, read independently of the parser. `tools/test_repo.py` checks that the commands above work. The results
 are in [`REPRODUCE.md`](REPRODUCE.md).
+- [vulnerabilities/](vulnerabilities/): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
 
 ## Files
 
@@ -151,3 +152,7 @@ licensed under the Open Government Licence - Canada.
 of Canada. The official consolidation is on the Justice Laws Website; for all purposes of interpreting and applying
 the law, the Department of Justice refers users to the Acts as passed by Parliament and the regulations as registered.
 The history, commit messages, tables and tools are released under [CC0 1.0](LICENSE).
+
+## Visualisations
+
+- [visualisations/](visualisations/): charts drawn from this repository. Not drawn yet.
