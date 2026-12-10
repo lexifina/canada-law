@@ -60013,7 +60013,16 @@
     "sha256": "a6dde3fea04ff4289e8e4f49696427caa9ccb06386f2ef759b6780fd3b8d1026",
     "kind": "consolidation"
    }
+  ],
+  "U-0.45": [
+   {
+    "from": "2026-10-29",
+    "commit": "855cdfc65207a6906c414e09a77d7f93267c5356",
+    "file": "eng/acts/U-0.45.xml",
+    "sha256": "14a0140414fe75907d798f8d177df09f7070e063e537e48b21efcd6d619d1050",
+    "kind": "consolidation"
+   }
   ]
  },
- "read_up_to": "0507465393c224c0491fc8c17c88340217acc656"
+ "read_up_to": "855cdfc65207a6906c414e09a77d7f93267c5356"
 }

@@ -5873,3 +5873,4 @@ added. Nothing before the first day is in the record.
 | [SOR-2014-291](SOR-2014-291/README.md) | Commissioner’s Standing Orders (Conduct) | Justice Canada XML repository (laws-lois-xml) | 2014-11-28 | 2022-11-29 | 2 | 2026-11-03 |
 | [SOR-2014-44](SOR-2014-44/README.md) | Freezing Assets of Corrupt Foreign Officials (Ukraine) Regulations | Justice Canada XML repository (laws-lois-xml) | 2019-03-04 | 2021-06-17 | 2 | 2026-11-03 |
 | [SOR-2014-60](SOR-2014-60/README.md) | Special Economic Measures (Ukraine) Regulations | Justice Canada XML repository (laws-lois-xml) | 2020-01-29 | 2024-05-31 | 9 | 2026-11-03 |
+| [U-0.45](U-0.45/README.md) | Ukrainian Heritage Month Act | Justice Canada XML repository (laws-lois-xml) | 2026-10-29 | 2026-10-29 | 1 | 2026-12-10 |
