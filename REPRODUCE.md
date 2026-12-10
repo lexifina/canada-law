@@ -426,8 +426,7 @@ These choices were made when the tool was written, after looking at the data. Th
 
 ## What an AI model did
 
-The first build (2026-10-28) and each append were made in **Claude Code**, Anthropic's coding tool, by the model
-**Claude Opus 5.5** (model id `claude-opus-5-5`), working from briefs by the user at Lexifina.
+The first build (2026-10-28) and each append were made by an AI model, working from briefs by the user at Lexifina.
 
 The model:
 
