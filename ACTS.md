@@ -5874,3 +5874,6 @@ added. Nothing before the first day is in the record.
 | [SOR-2014-44](SOR-2014-44/README.md) | Freezing Assets of Corrupt Foreign Officials (Ukraine) Regulations | Justice Canada XML repository (laws-lois-xml) | 2019-03-04 | 2021-06-17 | 2 | 2026-11-03 |
 | [SOR-2014-60](SOR-2014-60/README.md) | Special Economic Measures (Ukraine) Regulations | Justice Canada XML repository (laws-lois-xml) | 2020-01-29 | 2024-05-31 | 9 | 2026-11-03 |
 | [U-0.45](U-0.45/README.md) | Ukrainian Heritage Month Act | Justice Canada XML repository (laws-lois-xml) | 2026-10-29 | 2026-10-29 | 1 | 2026-12-10 |
+| [SI-2026-60](SI-2026-60/README.md) | Order Acknowledging Receipt of the Assessment Done Under Subsection 23(1) of the Species at Risk Act (Striped Bass) | Justice Canada XML repository (laws-lois-xml) | 2026-10-23 | 2026-10-23 | 1 | 2026-12-10 |
+| [SI-2026-61](SI-2026-61/README.md) | List of Wildlife Species at Risk (Decision Not to Add the Striped Bass) Order | Justice Canada XML repository (laws-lois-xml) | 2026-10-23 | 2026-10-23 | 1 | 2026-12-10 |
+| [SOR-2026-204](SOR-2026-204/README.md) | Remission Order in Respect of Canadian Dental Care Plan Eligibility Issues | Justice Canada XML repository (laws-lois-xml) | 2026-09-25 | 2026-09-25 | 1 | 2026-12-10 |

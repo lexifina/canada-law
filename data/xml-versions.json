@@ -60022,6 +60022,33 @@
     "sha256": "14a0140414fe75907d798f8d177df09f7070e063e537e48b21efcd6d619d1050",
     "kind": "consolidation"
    }
+  ],
+  "SI-2026-60": [
+   {
+    "from": "2026-10-23",
+    "commit": "855cdfc65207a6906c414e09a77d7f93267c5356",
+    "file": "eng/regulations/SI-2026-60.xml",
+    "sha256": "2062b0c77cef6803e72333f24ddeb1fcc8df7e58ab1e19ec4b6c8af33c2d616d",
+    "kind": "consolidation"
+   }
+  ],
+  "SI-2026-61": [
+   {
+    "from": "2026-10-23",
+    "commit": "855cdfc65207a6906c414e09a77d7f93267c5356",
+    "file": "eng/regulations/SI-2026-61.xml",
+    "sha256": "550aa2d9d953b5808ed2a805a897984b66946b6e696c1ad68e7ff3053ad78f3a",
+    "kind": "consolidation"
+   }
+  ],
+  "SOR-2026-204": [
+   {
+    "from": "2026-09-25",
+    "commit": "855cdfc65207a6906c414e09a77d7f93267c5356",
+    "file": "eng/regulations/SOR-2026-204.xml",
+    "sha256": "b6edc499d767ea51295b099f10280bfc0153ce8f6941fd5fafca6f7fbf2d0563",
+    "kind": "consolidation"
+   }
   ]
  },
  "read_up_to": "855cdfc65207a6906c414e09a77d7f93267c5356"
