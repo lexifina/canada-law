@@ -106,7 +106,7 @@ are in [`REPRODUCE.md`](REPRODUCE.md).
 ## Files
 
 Each Act or regulation is a folder named by its consolidated number or registration number (`P-8.6/`, `A-1/`, `C-46/`,
-`SOR-2019-84/`). Each section is one file, named by
+`SOR-2019-84/`). The whole layout is in [`STRUCTURE.md`](STRUCTURE.md). Each section is one file, named by
 its number with the whole part padded to three digits: `P-8.6/s-007.md` is section 7, `P-8.6/s-004.01.md` section 4.01.
 Inside a file:
 
