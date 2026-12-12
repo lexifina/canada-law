@@ -2,9 +2,11 @@
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Canada's federal law, which global-law reads at `canada/federal/acts/`.
 
-Federal Acts of Canada as a git repository: each amending law is one commit, credited to that law and dated the day its
+Federal Acts and regulations of Canada as a git repository (972 Acts and 4,900 regulations, 7,000-odd commits, versions
+dated from 2002 to 2026): each amending law is one commit, credited to that law and dated the day its
 change took effect, at noon in Ottawa. The text is the English consolidated text published by the Department of Justice
-Canada. The record grows Act by Act; the Acts it holds and the period each covers are in [`ACTS.md`](ACTS.md).
+Canada. The record grows Act by Act; the Acts and regulations it holds and the period each covers are in [`ACTS.md`](ACTS.md). The Constitution Acts, 1867
+to 1982 are in [`constitution/`](constitution/README.md), English and French.
 
 - **PIPEDA (P-8.6) and the Access to Information Act (A-1)**: every point-in-time version on the
   [Justice Laws Website](https://laws-lois.justice.gc.ca) since 2002-2003.
@@ -103,7 +105,8 @@ are in [`REPRODUCE.md`](REPRODUCE.md).
 
 ## Files
 
-Each Act is a folder named by its consolidated number (`P-8.6/`, `A-1/`, `C-46/`). Each section is one file, named by
+Each Act or regulation is a folder named by its consolidated number or registration number (`P-8.6/`, `A-1/`, `C-46/`,
+`SOR-2019-84/`). Each section is one file, named by
 its number with the whole part padded to three digits: `P-8.6/s-007.md` is section 7, `P-8.6/s-004.01.md` section 4.01.
 Inside a file:
 
@@ -132,6 +135,7 @@ table), and `schedule-form-<n>.md` each form. A repealed section stays, as the c
 
 ## How it is built
 
+`data/` holds the tables the tools read (`acts.csv`, `versions.json`, `xml-versions.json`, `law-titles.json`).
 `tools/build.py` writes the history of P-8.6 and A-1. Each further Act is added from the XML repository on top of
 the published history by `tools/append.py` (with `tools/xmlsource.py`), with the same parser, the same rules and the
 same commit messages (`tools/lawtext.py`), and checked by `tools/check_xml.py`; the method, the checks and
