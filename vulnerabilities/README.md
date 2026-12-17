@@ -1,6 +1,6 @@
 # Vulnerabilities
 
-Possible drafting mistakes in this law, each checked by hand against the official text. global-law's detectors have not been run on this repository yet; what is listed here was reported and checked one by one. See also [global-law: vulnerabilities/](https://github.com/lexifina/global-law/tree/main/vulnerabilities) and [tax-code-search](https://github.com/lexifina/tax-code-search), which holds these as records `CT-CA-1` to `CT-CA-35`.
+Possible drafting mistakes in this law, each checked by hand against the official text. global-law's detectors have not been run on this repository yet; what is listed here was reported and checked one by one. See also [global-law: vulnerabilities/](https://github.com/lexifina/global-law/tree/main/vulnerabilities) and [tax-code-search](https://github.com/lexifina/tax-code-search), which holds these as records `CT-CA-1` to `CT-CA-35`. The records as contributed are in [`data/global-law-49.jsonl`](data/global-law-49.jsonl).
 
 ## Unbalanced parentheses and malformed labels in the Income Tax Act and Income Tax Regulations
 
