@@ -2,8 +2,91 @@
 
 <https://laws-lois.justice.gc.ca/eng/regulations/SOR-2009-321/>
 
-The current consolidation in Justice Canada's XML repository, in force from 2015-06-17: the oldest version available in this record for now. The text is one file (the reader could not split it into sections).
+The current consolidation in Justice Canada's XML repository, in force from 2015-06-17: the oldest version available in this record for now.
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
-| Whole text | [text.md](text.md) | 0 |  |
+| Title and long title | [intro.md](intro.md) | 0 |  |
+| s. 1 | [s-001.md](s-001.md) | 0 |  |
+| s. 2 | [s-002.md](s-002.md) | 0 |  |
+| s. 3 | [s-003.md](s-003.md) | 0 |  |
+| s. 4 | [s-004.md](s-004.md) | 0 |  |
+| s. 5 | [s-005.md](s-005.md) | 0 |  |
+| s. 6 | [s-006.md](s-006.md) | 0 |  |
+| s. 7 | [s-007.md](s-007.md) | 0 |  |
+| s. 11 | [s-011.md](s-011.md) | 0 |  |
+| s. 12 | [s-012.md](s-012.md) | 0 |  |
+| s. 13 | [s-013.md](s-013.md) | 0 |  |
+| s. 14 | [s-014.md](s-014.md) | 0 |  |
+| s. 15 | [s-015.md](s-015.md) | 0 |  |
+| s. 16 | [s-016.md](s-016.md) | 0 |  |
+| s. 17 | [s-017.md](s-017.md) | 0 |  |
+| s. 18 | [s-018.md](s-018.md) | 0 |  |
+| s. 19 | [s-019.md](s-019.md) | 0 |  |
+| s. 20 | [s-020.md](s-020.md) | 0 |  |
+| s. 37 | [s-037.md](s-037.md) | 0 |  |
+| s. 38 | [s-038.md](s-038.md) | 0 |  |
+| s. 39 | [s-039.md](s-039.md) | 0 |  |
+| s. 40 | [s-040.md](s-040.md) | 0 |  |
+| s. 41 | [s-041.md](s-041.md) | 0 |  |
+| s. 42 | [s-042.md](s-042.md) | 0 |  |
+| s. 43 | [s-043.md](s-043.md) | 0 |  |
+| s. 44 | [s-044.md](s-044.md) | 0 |  |
+| s. 45 | [s-045.md](s-045.md) | 0 |  |
+| s. 46 | [s-046.md](s-046.md) | 0 |  |
+| s. 47 | [s-047.md](s-047.md) | 0 |  |
+| s. 53 | [s-053.md](s-053.md) | 0 |  |
+| s. 54 | [s-054.md](s-054.md) | 0 |  |
+| s. 55 | [s-055.md](s-055.md) | 0 |  |
+| s. 56 | [s-056.md](s-056.md) | 0 |  |
+| s. 57 | [s-057.md](s-057.md) | 0 |  |
+| s. 58 | [s-058.md](s-058.md) | 0 |  |
+| s. 59 | [s-059.md](s-059.md) | 0 |  |
+| s. 65 | [s-065.md](s-065.md) | 0 |  |
+| s. 66 | [s-066.md](s-066.md) | 0 |  |
+| s. 67 | [s-067.md](s-067.md) | 0 |  |
+| s. 68 | [s-068.md](s-068.md) | 0 |  |
+| s. 69 | [s-069.md](s-069.md) | 0 |  |
+| s. 70 | [s-070.md](s-070.md) | 0 |  |
+| s. 71 | [s-071.md](s-071.md) | 0 |  |
+| s. 72 | [s-072.md](s-072.md) | 0 |  |
+| s. 73 | [s-073.md](s-073.md) | 0 |  |
+| s. 74 | [s-074.md](s-074.md) | 0 |  |
+| s. 75 | [s-075.md](s-075.md) | 0 |  |
+| s. 76 | [s-076.md](s-076.md) | 0 |  |
+| s. 77 | [s-077.md](s-077.md) | 0 |  |
+| s. 78 | [s-078.md](s-078.md) | 0 |  |
+| s. 79 | [s-079.md](s-079.md) | 0 |  |
+| s. 80 | [s-080.md](s-080.md) | 0 |  |
+| s. 81 | [s-081.md](s-081.md) | 0 |  |
+| s. 82 | [s-082.md](s-082.md) | 0 |  |
+| s. 83 | [s-083.md](s-083.md) | 0 |  |
+| s. 84 | [s-084.md](s-084.md) | 0 |  |
+| s. 85 | [s-085.md](s-085.md) | 0 |  |
+| s. 86 | [s-086.md](s-086.md) | 0 |  |
+| s. 87 | [s-087.md](s-087.md) | 0 |  |
+| s. 88 | [s-088.md](s-088.md) | 0 |  |
+| s. 89 | [s-089.md](s-089.md) | 0 |  |
+| s. 90 | [s-090.md](s-090.md) | 0 |  |
+| s. 91 | [s-091.md](s-091.md) | 0 |  |
+| s. 92 | [s-092.md](s-092.md) | 0 |  |
+| s. 93 | [s-093.md](s-093.md) | 0 |  |
+| s. 94 | [s-094.md](s-094.md) | 0 |  |
+| s. 95 | [s-095.md](s-095.md) | 0 |  |
+| s. 96 | [s-096.md](s-096.md) | 0 |  |
+| s. 97 | [s-097.md](s-097.md) | 0 |  |
+| s. 98 | [s-098.md](s-098.md) | 0 |  |
+| s. 99 | [s-099.md](s-099.md) | 0 |  |
+| s. 100 | [s-100.md](s-100.md) | 0 |  |
+| s. 101 | [s-101.md](s-101.md) | 0 |  |
+| s. 102 | [s-102.md](s-102.md) | 0 |  |
+| s. 103 | [s-103.md](s-103.md) | 0 |  |
+| s. 104 | [s-104.md](s-104.md) | 0 |  |
+| s. 106 | [s-106.md](s-106.md) | 0 |  |
+| s. 107 | [s-107.md](s-107.md) | 0 |  |
+| s. 108 | [s-108.md](s-108.md) | 0 |  |
+| s. 109 | [s-109.md](s-109.md) | 0 |  |
+| s. 110 | [s-110.md](s-110.md) | 0 |  |
+| s. 111 | [s-111.md](s-111.md) | 0 |  |
+| Schedule 1 | [schedule-1.md](schedule-1.md) | 0 |  |
+| Schedule 2 | [schedule-2.md](schedule-2.md) | 0 |  |
