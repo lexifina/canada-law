@@ -162,7 +162,7 @@ Possible drafting mistakes in this law, each checked by hand against the officia
 
 ## References to repealed provisions in the Income Tax Act and the Excise Tax Act
 
-28 provisions that still refer to a provision the consolidation shows as repealed (23 in the Income Tax Act, 5 in the Excise Tax Act). Each passage and each "[Repealed, ...]" note is word for word in Justice Canada's XML this repository holds and in the newest XML, so the files here keep them as published. Several such references are kept on purpose, so that the provision still works for amounts or years governed by the repealed text; the reference is real either way. Two are plainly deliberate (ITA s. 56(1)(c.2): "as it applies"; ITA s. 138(12): "had not been enacted"). Reported in [global-law#47](https://github.com/lexifina/global-law/issues/47) by Evengrey (@evengrey); checked on 2026-12-17.
+28 provisions that still refer to a provision the consolidation shows as repealed (23 in the Income Tax Act, 5 in the Excise Tax Act). Each passage and each "[Repealed, ...]" note is word for word in Justice Canada's XML this repository holds and in the newest XML, so the files here keep them as published. Several such references are kept on purpose, so that the provision still works for amounts or years governed by the repealed text; the reference is real either way. Two are plainly deliberate (ITA s. 56(1)(c.2): "as it applies"; ITA s. 138(12): "had not been enacted"). Reported in [global-law#47](https://github.com/lexifina/global-law/issues/47) by Evengrey (@evengrey); checked on 2026-12-17. The records as contributed are in [`data/global-law-47.jsonl`](data/global-law-47.jsonl).
 
 | Provision | Fault | File | Official | Record |
 | --- | --- | --- | --- | --- |
