@@ -32,7 +32,12 @@ python -X utf8 tools/check_xml.py --xml ../laws-lois-xml --repo ../rebuilt --act
 reads a version and writes the commits; `tools/build.py` is the first build's script as it was on 2026-10-28);
 `tools/xmlsource.py` reads the versions from the XML repository; `tools/append.py` appends; `tools/check_xml.py` checks
 the appended Acts; `tools/check_repo.py` checks P-8.6 and A-1 against the point-in-time pages (it needs those pages,
-which `tools/build.py` reads).
+which `tools/build.py` reads). `lawtext.whole_text` writes `text.md`, the whole text of a law held as one file, and
+`tools/correct.py` appends the corrections of 2026-12-17 (below):
+
+```sh
+python -X utf8 tools/correct.py --xml ../laws-lois-xml --upto 855cdfc65207 --repo ../rebuilt [--dry-run]
+```
 
 ## Sources
 
@@ -78,6 +83,7 @@ Each batch was appended to the published head named here, read the XML repositor
 | 24 (2026-11-03) | `aefae978c9f0` | `0507465393c2` | SOR-2008-180, SOR-2008-186, SOR-2008-222, SOR-2008-248, SOR-2008-97, SOR-2009-17, SOR-2009-257, SOR-2009-271, SOR-2009-92, SOR-2010-117, SOR-2010-148, SOR-2010-150, SOR-2010-282, SOR-2010-65, SOR-2010-69, SOR-2010-83, SOR-2010-91, SOR-2010-99, SOR-2011-10, SOR-2011-100, SOR-2011-131, SOR-2011-17, SOR-2011-180, SOR-2011-51, SOR-2011-86, SOR-2011-99, SOR-2012-134, SOR-2012-160, SOR-2012-17, SOR-2012-170, SOR-2012-18, SOR-2012-23, SOR-2012-24, SOR-2012-247, SOR-2012-253, SOR-2012-281, SOR-2012-282, SOR-2012-294, SOR-2013-1, SOR-2013-138, SOR-2013-139, SOR-2013-209, SOR-2013-82, SOR-2013-88, SOR-2014-176, SOR-2014-200, SOR-2014-213, SOR-2014-233, SOR-2014-235, SOR-2014-254, SOR-2014-255, SOR-2014-275, SOR-2014-281, SOR-2014-289, SOR-2014-291, SOR-2014-44, SOR-2014-60 | 165 | 0 | 165 | 4347 | 1188322 | 0 | 6/6 |
 | 25 (2026-12-10) | `9b24748c6d81` | `855cdfc65207` | U-0.45 | 1 | 1 | 1 | 3 | 260 | 0 | 3/6 |
 | 26 (2026-12-10) | `19d555e4074e` | `855cdfc65207` | SI-2026-60, SI-2026-61, SOR-2026-204 | 3 | 3 | 3 | 7 | 1412 | 0 | 3/6 |
+| Corrections (2026-12-17) | `b34806b535e4` | `855cdfc65207` | 2,804 laws (below) | 3,013 | 0 | 7,042 | - | 42,867,835 | 0 | 6/6 |
 
 Batch 1:
 
@@ -231,6 +237,33 @@ Batches 25 and 26 (2026-12-10):
 - The update changed 54 instruments this record holds (19 Acts, 35 regulations). 12 read back unchanged and have no later version (A-1, B-4, C-8, F-11.7, M-0.2, M-0.8, M-13, P-21, SOR-2002-22, SOR-2002-35, SOR-2012-256, SOR-91-620). 19 have a new version dated on or before the newest day this record holds for them, which `tools/append.py` treats as a correction and does not write; they wait for a correction pass: B-1.01, B-9.89, C-15.31, C-38.8, F-11.65, F-11.67, I-3.3, R-9, SOR-2009-321, SOR-2011-79, SOR-2012-134, SOR-2019-286, SOR-2019-319, SOR-2020-260, SOR-2026-34, SOR-88-430, SOR-93-246, SOR-97-138, SOR-98-5. 23 have an earlier state in the XML repository that the reader cannot parse (a historical note or a list outside a section, or the file order): E-15, L-2, R-7.36, C.R.C.,_c._1041, C.R.C.,_c._1274, C.R.C.,_c._1296, C.R.C.,_c._870, C.R.C.,_c._945, C.R.C.,_c._986, SI-83-72, SOR-2000-217, SOR-2002-227, SOR-2002-359, SOR-2002-36, SOR-2012-230, SOR-2013-211, SOR-2018-144, SOR-2025-242, SOR-83-807, SOR-91-155, SOR-96-332, SOR-97-229, SOR-98-282.
 - Checks on the appended repository: 4 versions file by file, 0 mismatches (10 files); 4 word for word, 0 mismatches (1672 words). tools/test_repo.py 3 of 6, as on the head before these batches: the 3 that fail concern earlier commits (3 commits with no In-force trailer, a commit by Lexifina that is not a documentation commit, and the README's 2019 example for A-1).
 
+Corrections (2026-12-17):
+
+- An audit of the whole repository against Justice Canada's XML found text the reader made wrongly: 106 laws held as
+  one line of text (`text.md`), the alternative text of images left out (289 places in 86 more laws), a heading's
+  historical note glued to the heading, two registration days with a space inside (`1992-5 -14`), the day of the
+  order that made a regulation unpadded (`P.C. 2000-354 2000-3-23`; the site prints `2000-03-23`), and the editorial
+  note `[NOTE: Application provisions ...; see relevant amending Acts and regulations.]` split by the transform into
+  two items. The reader was put right (`b34806b535e4`, see "the Acts from the XML repository" and decisions 12 and 13).
+- `tools/correct.py` then read every version `main` held of every law again (7,042 versions of 5,870 laws; P-8.6 and A-1,
+  from the point-in-time pages, are not affected) and appended, for each law with a version the reader now makes
+  differently, a correction commit for each version from the first one affected, oldest first, each holding that
+  version's whole act (`Kind: correction`, `Corrects: <law> <from>..<to>`, `Supersedes:` the commit that held the
+  version, `Reason:` the faults corrected), the last with an open range (the text in force now, at the tip): 3,012
+  commits for 2,804 laws (30,443 files): padded order days 2,690 laws, images 102, the split note 4 (772 files of the
+  Income Tax Act, the Income Tax Regulations, the Excise Tax Act and the Income Tax Application Rules), headings and their notes 10; of the 106 one-line laws,
+  70 into one file per section and 36 into `text.md` in the line format. One documentation commit then gives the 70 a
+  README.md listing their files. Every other version read back unchanged: no other law needed a correction.
+- Checks: `tools/correct.py --dry-run` on the corrected `main` finds nothing to correct (every version of every law,
+  read as `tools/on_date.py` reads it, is exactly the files the reader makes); the 106 former one-line laws have the
+  same words in the same order as the whole text (`check_repo.official_words`); `tools/check_xml.py` on the Income
+  Tax Act, 32 versions file by file and 29 consolidations word for word (42,867,835 words), 0 mismatches. The audit's
+  own scan, run again on the corrected `main` (reading `[Image: ...]` as the image's text), finds no one-line law, no
+  image text left out, no glued heading note and no split note; it still lists what the official text itself has
+  (see `vulnerabilities/`), the transform's own layout (a fraction printed `a ÷ b`, B-7's provision labels printed
+  twice, as on the site) and lines where an image's alternative text stands next to its caption in the page's order
+  rather than the XML's. tools/test_repo.py 6 of 6.
+
 ## How the text and the commits are derived: P-8.6 and A-1 (first build, 2026-10-28)
 
 Everything below is done by `tools/build.py`, deterministically.
@@ -355,11 +388,22 @@ above.
   unofficial consolidated number after an annual chapter), the day of assent written in full (`2000-04-13`), the list
   that holds a section with subsections marked as a section, no full stop after a historical note, and the
   "Related Provisions" and "Amendments Not in Force" schedules and the list of recent amending Acts left out (the
-  point-in-time text has none of them). The rest is as the transform makes it.
+  point-in-time text has none of them). The rest is as the transform makes it. Since 2026-12-17 (the corrections
+  below) also: the day of the order that made a regulation padded as the site prints it (`P.C. 2000-354 2000-03-23`,
+  `C.P. 2002-997 2002-06-11`), a space inside a day's parts left out (`Registration 1992-05-14`, not `1992-5 -14`); an
+  image written as its alternative text, `[Image: ...]` (the transform's blank lines in forms, `Leader` images, give
+  nothing); a heading's historical note read as a note (`History:` and its items), not glued to the heading; a
+  heading's label, title and originating reference kept words apart where the heading is read inside a block; text the
+  transform leaves outside any element, a list's own text and a schedule heading's other lines kept; a table inside a
+  table cell read once, as that cell's text; and the transform's extension function for tables shown as lists given
+  (decision 12). Justice Canada's transform prints a provision heading with its label again (B-7:
+  `Section 1` / `Section 1 Original members`), as the site does; that is kept.
 - **Notes.** Historical notes of the older Acts also cite the Revised Statutes of 1970 (`R.S., c. B-2, s. 1`), list
   several citations in one item separated by `;`, or hold an editorial note (`[NOTE: Application provisions are not
   included in the consolidated text; ...]`). These are read as citations of `R.S.C. 1970, c. ...`, as separate
-  citations, and as no citation. A schedule labelled other than `SCHEDULE <n>` (`SCHEDULE TO PART XX.1`, `FORM 5.0031`)
+  citations, and as no citation. The transform splits every item on `;` (template `splitHN`), also inside the
+  editorial note, which it prints as two items with one bracket each; since 2026-12-17 an item that opens a `[` it does
+  not close is joined to the next with `; ` again, so the note is one item, as written. A schedule labelled other than `SCHEDULE <n>` (`SCHEDULE TO PART XX.1`, `FORM 5.0031`)
   is `schedule-to-part-xx.1.md`, `schedule-form-5.0031.md`; such files are ordered schedules to a Part, then other
   schedules, then forms, by number.
 - **Causes, dates and messages** as above, per Act: the first version is committed by the publisher; then one commit
@@ -425,10 +469,15 @@ These choices were made when the tool was written, after looking at the data. Th
     row first, then row by row for a horizontal list, and down each column in turn for a vertical one (an entry's
     column is its `colname`, else where its span starts, else its place in the row). The column order is inferred
     from the attribute's name; it puts the one alphabetical vertical list (C.R.C., c. 1038) in alphabetical order. It
-    affects 8 regulations, 3 of them with vertical lists (C.R.C., c. 1038, SI/86-137, SOR/88-600).
+    affects 8 regulations, 3 of them with vertical lists (C.R.C., c. 1038, SI/86-137, SOR/88-600). The function is
+    `xmlsource.list_from_table` (in `tools/` since 2026-12-17).
 13. **Whole text where the reader loses words.** Before an Act or regulation is added as its current text, its files
     are checked word for word against the whole text. If the reader by section loses words, it is one file
-    (`text.md`) in the usual line format; if that loses words too, one file holding the whole visible text as one line.
+    (`text.md`) in the usual line format (`lawtext.whole_text`: the lines the reader makes for each part of the text,
+    in document order, not divided into files); if that loses words too, one file holding the whole visible text as one
+    line. The 106 laws so stored lost words to faults of the reader, put right on 2026-12-17; the corrections of that
+    day put 70 of them into one file per section and 36 into `text.md` in the line format (see below), and no law is
+    now held as one line.
 14. **Order of the Acts:** the most-cited Acts first (Criminal Code, Income Tax Act, Canada Labour Code, Bank Act, ...),
     then all other Acts, then the regulations.
 

@@ -18,7 +18,8 @@ to 1982 are in [`constitution/`](constitution/README.md), English and French.
   version available" (`Record:` trailer). Its earlier versions, from the XML repository's history (2021 on), then
   follow behind it as labelled correction commits (`Kind: correction`, `Corrects: <act> <from>..<to>`, one per
   version, oldest first, each holding that version's whole act), and one more correction restores the text in force
-  now at the tip (`Supersedes:` the current-text commit). `tools/on_date.py` and the shared correction reader both
+  now at the tip (`Supersedes:` the current-text commit); text the reader made wrongly is put right the same way, every
+  version it held from the first one affected (2026-12-17, `tools/correct.py`). `tools/on_date.py` and the shared correction reader both
   read each version on its days. A version is credited to the amending law its historical notes name, where one law
   explains every file it changed; otherwise to the publisher, with `Candidate:` trailers. An
   Act whose text the reader cannot split into sections is one file, `text.md`, holding the whole text in the same
@@ -101,7 +102,7 @@ Every version of each Act is read back from git, with `tools/on_date.py`, on the
 the official text: file by file with the text parsed from the version, and word for word with all the words of the
 version's text, read independently of the parser. `tools/test_repo.py` checks that the commands above work. The results
 are in [`REPRODUCE.md`](REPRODUCE.md).
-- [vulnerabilities/](vulnerabilities/): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. The detectors have not been run yet; it lists 35 unbalanced parentheses in the Income Tax Act and Regulations, as published, reported and checked by hand.
+- [vulnerabilities/](vulnerabilities/): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. The detectors have not been run yet; it lists, as published and checked against Justice Canada's XML, 35 unbalanced parentheses in the Income Tax Act and Regulations, 109 other faults in the official text (unbalanced parentheses and brackets, malformed labels, misprints) and 28 references to repealed provisions in the Income Tax Act and the Excise Tax Act.
 
 ## Files
 
@@ -120,7 +121,8 @@ Inside a file:
 - the last block is the historical note: `History:` and one citation per line.
 
 `intro.md` holds the title, chapter, assent and long title; `schedule-<n>.md` each schedule (one line per row of a
-table), and `schedule-form-<n>.md` each form. A repealed section stays, as the consolidation prints it:
+table), and `schedule-form-<n>.md` each form. An image in the text is its alternative text, `[Image: ...]`. A
+repealed section stays, as the consolidation prints it:
 `[Repealed, 2015, c. 32, s. 6]`. Each folder's `README.md` lists its provisions and how often each changed.
 
 ## What it does not show
