@@ -17,7 +17,8 @@ and a few shared files. The folders follow the Justice Laws Website's own addres
   with the French text in `fr/`. See its `README.md`.
 - `data/`: tables the tools read (`acts.csv`, `versions.json`, `xml-versions.json`, `law-titles.json`).
 - `tools/`: the build, append, check and reading scripts (`on_date.py` reads a law on a given day).
-- `vulnerabilities/` and `visualisations/`: each holds only a `README.md`; nothing has been run or drawn yet.
+- `vulnerabilities/`: drafting mistakes in the law as published, checked by hand (so far 35 unbalanced parentheses in
+  the Income Tax Act and Regulations); `visualisations/` holds only a `README.md`, nothing drawn yet.
 
 Until 2026-12-17 every Act and regulation folder was at the top of the repository (`I-3.3/`, `SOR-2000-1/`). The commit
 `Layout: Acts in acts/, regulations in regulations/` moved them, file for file, with no change to any text, so commits

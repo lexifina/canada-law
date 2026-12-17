@@ -101,7 +101,7 @@ Every version of each Act is read back from git, with `tools/on_date.py`, on the
 the official text: file by file with the text parsed from the version, and word for word with all the words of the
 version's text, read independently of the parser. `tools/test_repo.py` checks that the commands above work. The results
 are in [`REPRODUCE.md`](REPRODUCE.md).
-- [vulnerabilities/](vulnerabilities/): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
+- [vulnerabilities/](vulnerabilities/): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. The detectors have not been run yet; it lists 35 unbalanced parentheses in the Income Tax Act and Regulations, as published, reported and checked by hand.
 
 ## Files
 
