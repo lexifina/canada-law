@@ -20,9 +20,23 @@ def git(*args: str) -> str:
     return subprocess.run(['git', *args], capture_output=True, text=True, encoding='utf-8', check=True).stdout
 
 
+ACT_ID = re.compile(r'[A-Z]-[0-9.]+')
+
+
+def folder(act: str) -> str:
+    """An act's folder: acts/<consolidated number> for an Act, regulations/<identifier> for a regulation. Until
+    2026-12-17 every law folder was at the top of the repository, so commits before then hold it there."""
+    return f'acts/{act}' if ACT_ID.fullmatch(act) else f'regulations/{act}'
+
+
+def folder_at(commit: str, act: str) -> str:
+    """The act's folder in a given commit: its folder now, or the top-level one before the move."""
+    return folder(act) if git('ls-tree', '--name-only', commit, folder(act)).strip() else act
+
+
 def order(path: str) -> tuple:
     """The order of the act's files: the title, the sections by number, the schedules."""
-    name = path.split('/', 1)[1][:-3]
+    name = path.rsplit('/', 1)[1][:-3]
     if name == 'intro':
         return (0, 0, ())
     m = re.fullmatch(r's-(\d+)((?:\.\d+)*)(?:-(?:to|and)-.*)?', name)
@@ -70,7 +84,7 @@ def file_for(key: str) -> str:
 
 def commit_on(day: str, act: str) -> str:
     branch = 'future' if day > dt.date.today().isoformat() and git('branch', '--list', 'future').strip() else 'main'
-    out = git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', branch, '--', act)
+    out = git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', branch, '--', folder(act), act)
     for line in out.splitlines():
         h, _, d = line.partition('\t')
         if d.strip() and d.strip() <= day:
@@ -87,14 +101,15 @@ def main():
     commit = commit_on(day, act)
     if not commit:
         sys.exit(f'{act} is not in the record on {day} (the record starts with its first point-in-time version).')
+    where = folder_at(commit, act)
     if len(sys.argv) > 3:
         name = file_for(sys.argv[3])
         try:
-            sys.stdout.write(git('show', f'{commit}:{act}/{name}'))
+            sys.stdout.write(git('show', f'{commit}:{where}/{name}'))
         except subprocess.CalledProcessError:
-            sys.exit(f'{act}/{name} was not in the text on {day}.')
+            sys.exit(f'{where}/{name} was not in the text on {day}.')
         return
-    files = [f for f in git('ls-tree', '-r', '--name-only', commit, f'{act}/').split('\n')
+    files = [f for f in git('ls-tree', '-r', '--name-only', commit, f'{where}/').split('\n')
              if f.endswith('.md') and not f.endswith('/README.md')]
     files = sorted(files, key=order)
     # One `git cat-file --batch` for all the files, not one `git show` per file.

@@ -24,6 +24,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 LAW = re.compile(r'^((R\.S\.C\.|S\.C\.) \d{4}(-\d{2})*, c\. .+|(SOR|SI)/\d{2,4}-\d+)$')
 PUBLISHER = 'Justice Laws Website (Department of Justice Canada)'
+# The Constitution Acts (constitution/) are credited to the enactments themselves, and consolidation endnotes to the
+# Department; neither is a statute or regulation number.
+OTHER_AUTHORS = {'30 & 31 Victoria, c. 3 (U.K.)', 'Canada Act 1982 (U.K.), 1982, c. 11', 'Constitution Act, 1982, Schedule',
+                 'Royal Proclamation, 1763', 'Department of Justice Canada (consolidation endnotes)'}
 
 
 def default_repo() -> Path:
@@ -61,13 +65,13 @@ class Smoke:
 
     # 1
     def blame(self):
-        out = self.git('blame', '--line-porcelain', 'main', '--', 'P-8.6/s-007.md')
+        out = self.git('blame', '--line-porcelain', 'main', '--', 'acts/P-8.6/s-007.md')
         authors = {l[7:] for l in out.splitlines() if l.startswith('author ')}
         assert authors, 'no blame output'
         assert all(LAW.match(a) or a == PUBLISHER for a in authors), f'unexpected authors {authors}'
         assert 'S.C. 2024, c. 17' in authors, f'S.C. 2024, c. 17 not among the authors {authors}'
         assert sum(1 for a in authors if LAW.match(a)) >= 2, f'only {authors}'
-        return f'P-8.6/s-007.md lines by {", ".join(sorted(authors))}'
+        return f'acts/P-8.6/s-007.md lines by {", ".join(sorted(authors))}'
 
     # 2
     def on_date(self):
@@ -87,10 +91,11 @@ class Smoke:
     # 3
     def follow(self):
         checked = []
-        for path in ('P-8.6/s-007.md', 'A-1/s-013.md', 'A-1/schedule-i.md'):
+        for path in ('acts/P-8.6/s-007.md', 'acts/A-1/s-013.md', 'acts/A-1/schedule-i.md'):
             out = self.git('log', '--follow', '--format=%an%x09%(trailers:key=In-force,valueonly,separator=)', 'main',
                            '--', path)
-            rows = [l.split('\t') for l in out.splitlines() if l]
+            # The move to acts/ (2026-12-17) is a documentation commit by Lexifina, not a change to the law.
+            rows = [l.split('\t') for l in out.splitlines() if l and not l.startswith('Lexifina\t')]
             assert len(rows) >= 2, f'{path}: {len(rows)} commits'
             days = [d.strip() for _, d in rows]
             assert days == sorted(days, reverse=True), f'{path}: not in date order {days}'
@@ -98,6 +103,13 @@ class Smoke:
             assert sum(1 for a, _ in rows if LAW.match(a)) >= 2, f'{path}: fewer than two laws'
             checked.append(f'{path} {len(rows)} commits')
         return '; '.join(checked)
+
+    # Five documentation commits were pushed without their trailers (README and placeholder edits of 2026-11-06,
+    # 2026-11-16, 2026-12-10 and 2026-12-12). The history is not rewritten, so the checks below name them and pass
+    # over them; every other commit must carry its trailers.
+    UNTRAILERED = {'1011f8e8b580b4c8c59c69d75f76145784474a36', '7b5eb88f34ef8223328e76850260aacd373afa89',
+                   'ea3fd5c0f696b6090499beeef2b422b6b79a2bed', '99ac9d3ffe04306587b7de05668c4e9a1eec4297',
+                   '81cc945ad1f1398d60cb067b99a875a2ad10542c'}
 
     # 4
     def tags_and_trailers(self):
@@ -109,7 +121,8 @@ class Smoke:
         bad_tags = [r[0] for r in rows if not (r[1] == 'commit' or (r[1] == 'tag' and r[2:] == ['commit']))]
         assert not bad_tags, f'tags that do not resolve: {bad_tags[:5]}'
         rows = self.git('log', '--format=%H%x09%an%x09%(trailers:key=In-force,valueonly,separator=)', 'main').splitlines()
-        bad = [r for r in rows if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', r.split('\t')[2].strip())]
+        bad = [r for r in rows if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', r.split('\t')[2].strip())
+               and r.split('\t')[0] not in self.UNTRAILERED]
         assert not bad, f'{len(bad)} commits without a well-formed In-force, e.g. {bad[:2]}'
         return f'{len(tags)} tags resolve; all {len(rows)} commits carry In-force'
 
@@ -121,13 +134,15 @@ class Smoke:
                         'main').splitlines()
         by_lex = [r for r in rows if r.split('\t')[1] == 'Lexifina']
         assert by_lex and by_lex[0] == rows[0], 'the last commit is not a documentation commit by Lexifina'
-        assert all(r.split('\t')[4].strip() == 'documentation' for r in by_lex), \
+        assert all(r.split('\t')[4].strip() == 'documentation' for r in by_lex
+                   if r.split('\t')[0] not in self.UNTRAILERED), \
             'a commit by Lexifina that is not a documentation commit'
         assert all(r.split('\t')[3] == 'Lexifina' for r in rows), 'a committer other than Lexifina'
         law_rows = [r for r in rows if r.split('\t')[1] != 'Lexifina']
         assert all(r.split('\t')[2].endswith('.invalid') for r in law_rows), 'an author address not ending .invalid'
         authors = {r.split('\t')[1] for r in law_rows}
-        assert all(LAW.match(a) or a == PUBLISHER for a in authors), f'unexpected authors {authors - {PUBLISHER}}'
+        assert all(LAW.match(a) or a == PUBLISHER or a in OTHER_AUTHORS for a in authors), \
+            f'unexpected authors {[a for a in authors if not (LAW.match(a) or a == PUBLISHER or a in OTHER_AUTHORS)]}'
         return (f'only the {len(by_lex)} documentation commits (the last {rows[0][:10]}) are by Lexifina; '
                 f'{len(authors)} distinct authors')
 

@@ -129,6 +129,18 @@ class Laws:
 
 # ---------------------------------------------------------------- what main already holds
 
+def law_dir(ident: str) -> str:
+    """acts/<consolidated number> for an Act, regulations/<identifier> for a regulation (the layout since
+    2026-12-17; before it every law folder was at the top of the repository)."""
+    return f'acts/{ident}' if re.fullmatch(r'[A-Z]-[0-9.]+', ident) else f'regulations/{ident}'
+
+
+def law_of(path: str) -> str:
+    """The law a file belongs to, in either layout."""
+    parts = path.split('/')
+    return parts[1] if parts[0] in ('acts', 'regulations') and len(parts) > 2 else parts[0]
+
+
 def published(repo: Path) -> dict:
     head = git(repo, 'rev-parse', 'main').strip()
     origin = git(repo, 'rev-parse', 'origin/main').strip()
@@ -138,16 +150,16 @@ def published(repo: Path) -> dict:
         raise SystemExit(f'{repo} has uncommitted changes')
     ct, tz = git(repo, 'log', '-1', '--format=%ct %ci', 'main').split()[0::3]
     acts = {}
-    for line in git(repo, 'ls-tree', '-d', '--name-only', 'main').split('\n'):
-        if line and line not in ('data', 'tools'):
-            acts[line] = ''
+    for line in git(repo, 'ls-tree', '-d', '--name-only', 'main', 'acts/', 'regulations/').split('\n'):
+        if line:
+            acts[line.split('/', 1)[1]] = ''
     out = git(repo, 'log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', '--name-only', 'main')
     cur = ''
     for line in out.split('\n'):
         if '\t' in line:
             cur = line.split('\t')[1].strip()
         elif '/' in line:
-            a = line.split('/', 1)[0]
+            a = law_of(line)
             if a in acts and cur > acts[a]:
                 acts[a] = cur
     tags = set(git(repo, 'tag', '--list').split())
@@ -286,7 +298,7 @@ def run(args) -> dict:
             stream.write(b'data %d\n' % len(body) + body + b'\n')
             stream.write((f'from {parent}\n' if mark == 1 else f'from :{mark - 1}\n').encode())
             for bb, k, u in sorted(writes, key=lambda w: (w[0]['act']['id'], B.unit_order(w[1]))):
-                path = f'{bb["act"]["id"]}/{B.file_name(k)}'
+                path = f'{law_dir(bb["act"]["id"])}/{B.file_name(k)}'
                 if u is None:
                     stream.write(f'D {path}\n'.encode('utf-8'))
                 else:
@@ -386,7 +398,7 @@ def docs_files(repo: Path, built: list[dict], laws: dict, log: list[dict], src: 
           'added. Nothing before the first day is in the record.', '',
           '| Act | Title | Source | From | Latest version | Versions | Added |', '| --- | --- | --- | --- | --- | ---: | --- |']
     for r in acts_rows:
-        md.append(f'| [{r["act"]}]({r["act"]}/README.md) | {r["title"]} | {r["source"]} | {r["from"]} | {r["to"]} | '
+        md.append(f'| [{r["act"]}]({law_dir(r["act"])}/README.md) | {r["title"]} | {r["source"]} | {r["from"]} | {r["to"]} | '
                   f'{r["versions"]} | {r["appended"]} |')
     out['ACTS.md'] = '\n'.join(md) + '\n'
     # Per-act README tables, as build.write_tables makes them, but naming the XML source.
@@ -409,7 +421,7 @@ def docs_files(repo: Path, built: list[dict], laws: dict, log: list[dict], src: 
             u = last['units'][k]
             lines.append(f'| {u["label"]} | [{B.file_name(k)}]({B.file_name(k)}) | {counts.get(k, 0)} | '
                          f'{lastday.get(k, "")} |')
-        out[f'{act["id"]}/README.md'] = '\n'.join(lines) + '\n'
+        out[f'{law_dir(act["id"])}/README.md'] = '\n'.join(lines) + '\n'
     rows = list(csv.DictReader(io.StringIO(git(repo, 'show', 'main:laws.csv'))))
     for b in built:
         for ch in b['changes']:

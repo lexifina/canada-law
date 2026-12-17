@@ -34,15 +34,15 @@ This is not an official version (see [Licence](#licence)).
 | The whole Access to Information Act as it stood on 1 January 2010 | `python tools/on_date.py 2010-01-01 A-1` |
 | Schedule I of the Access to Information Act on 1 January 2005 | `python tools/on_date.py 2005-01-01 A-1 schedule-i` |
 | What did s. 320.14 of the Criminal Code say on 1 January 2024? | `python tools/on_date.py 2024-01-01 C-46 320.14` |
-| Which law wrote each line of PIPEDA s. 7? | `git blame P-8.6/s-007.md` |
-| Every change to s. 13 of the Access to Information Act, with the law and the day | `git log --follow A-1/s-013.md` |
-| Every change to the Criminal Code since 2021, with the law and the day | `git log --format="%(trailers:key=In-force,valueonly,separator=) %an %s" -- C-46` |
+| Which law wrote each line of PIPEDA s. 7? | `git blame acts/P-8.6/s-007.md` |
+| Every change to s. 13 of the Access to Information Act, with the law and the day | `git log --follow acts/A-1/s-013.md` |
+| Every change to the Criminal Code since 2021, with the law and the day | `git log --format="%(trailers:key=In-force,valueonly,separator=) %an %s" -- acts/C-46 C-46` |
 | Everything one law changed | `git show --stat sc/2024-c16` |
 | What changed in PIPEDA on one day | `git show --stat P-8.6/2015-06-18` |
 | The amending laws with all their dates | [`laws.csv`](laws.csv) |
 | Changes where two laws were possible (credited to neither) | `git log --grep="credited to neither"` |
 | Changes credited by date only | `git log --grep="Evidence: date only"` |
-| Laws that amended the Access to Information Act in 2019 | `git log --format="%an %s" --since=2019-01-01T00:00:00-05:00 --until=2019-12-31T23:59:59-05:00 -- A-1` |
+| Laws that amended the Access to Information Act in 2019 | `git log --format="%an %s" --since-as-filter=2019-01-01T00:00:00-05:00 --until=2019-12-31T23:59:59-05:00 -- acts/A-1 A-1` |
 
 ## The dates, and which one we use
 
@@ -105,9 +105,12 @@ are in [`REPRODUCE.md`](REPRODUCE.md).
 
 ## Files
 
-Each Act or regulation is a folder named by its consolidated number or registration number (`P-8.6/`, `A-1/`, `C-46/`,
-`SOR-2019-84/`). The whole layout is in [`STRUCTURE.md`](STRUCTURE.md). Each section is one file, named by
-its number with the whole part padded to three digits: `P-8.6/s-007.md` is section 7, `P-8.6/s-004.01.md` section 4.01.
+Each Act is a folder in `acts/` named by its consolidated number (`acts/P-8.6/`, `acts/A-1/`, `acts/C-46/`), and each
+regulation a folder in `regulations/` named by its chapter or registration number (`regulations/SOR-2019-84/`,
+`regulations/C.R.C.,_c._945/`), as the Justice Laws Website addresses them; until 2026-12-17 these folders were at the
+top of the repository, so older commits hold them there. The whole layout is in [`STRUCTURE.md`](STRUCTURE.md). Each
+section is one file, named by its number with the whole part padded to three digits: `acts/P-8.6/s-007.md` is section 7,
+`acts/P-8.6/s-004.01.md` section 4.01.
 Inside a file:
 
 - the headings of the Part, Division and subheadings that begin with the section are `##`, `###` and `####` lines;

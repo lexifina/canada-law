@@ -68,15 +68,19 @@ def tool(repo: str, *args: str) -> subprocess.CompletedProcess:
 
 def files_at(repo: str, commit: str, slug: str) -> dict[str, str]:
     """The act's files at a commit, read with one ls-tree and one cat-file --batch (not one git show per file)."""
-    out = subprocess.run(['git', 'ls-tree', '-r', commit, f'{slug}/'], cwd=repo, capture_output=True,
-                         text=True, encoding='utf-8').stdout.split('\n')
+    # acts/<id>/ or regulations/<id>/; before 2026-12-17 the folder was at the top of the repository.
+    for where in (f'acts/{slug}', f'regulations/{slug}', slug):
+        out = subprocess.run(['git', 'ls-tree', '-r', commit, f'{where}/'], cwd=repo, capture_output=True,
+                             text=True, encoding='utf-8').stdout.split('\n')
+        if any(out):
+            break
     blobs = []
     for line in out:
         if not line:
             continue
         info, f = line.split('\t', 1)
         if f.endswith('.md') and not f.endswith('/README.md'):
-            blobs.append((f[len(slug) + 1:], info.split()[2]))
+            blobs.append((f[len(where) + 1:], info.split()[2]))
     if not blobs:
         return {}
     data = subprocess.run(['git', 'cat-file', '--batch'], cwd=repo, input=''.join(f'{sha}\n' for _, sha in blobs).encode(),

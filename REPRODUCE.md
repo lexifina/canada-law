@@ -235,7 +235,7 @@ Batches 25 and 26 (2026-12-10):
 
 Everything below is done by `tools/build.py`, deterministically.
 
-- **Text.** Each act is a folder named by its consolidated number (`P-8.6/`, `A-1/`). Each section is one file named
+- **Text.** Each act is a folder named by its consolidated number, built at the top of the repository (`P-8.6/`, `A-1/`) and moved, file for file, to `acts/` (regulations to `regulations/`) on 2026-12-17 (see `STRUCTURE.md`); `tools/build.py` rebuilds the history before the move, so it writes the top-level folders. Each section is one file named
   after the site's section anchor, its whole part padded to three digits: `s-4.01` is `P-8.6/s-004.01.md`; a group the
   site prints as one ("52 to 57 [Amendments]") is `s-052-to-057.md`. The headings (Part, Division, subheading) that
   begin with a section are `##`, `###` and `####` lines at the top of its file, by the heading's level on the page.
