@@ -60,20 +60,35 @@ BLOCKS = {'p', 'li', 'ul', 'ol', 'dl', 'dt', 'dd', 'div', 'figure', 'figcaption'
           'aside'}
 
 
+def image_text(x) -> str:
+    """An image in the text (a symbol, a sign, a drawing in a form) as its alternative text, '[Image: ...]', the words
+    the publisher gives for it (the XML's AlternateText, the page's alt). The transform's blank lines in forms (class
+    Leader..., alt 'blank line') are not images of the text and give nothing, as before 2026-12-17."""
+    if x.tag != 'img' or any(c.startswith('Leader') for c in classes(x)):
+        return ''
+    alt = clean(x.get('alt') or '')
+    return f'[Image: {alt}]' if alt else ''
+
+
 def inline_text(e) -> str:
-    """All the text of an element as the page shows it, block boundaries as spaces."""
+    """All the text of an element as the page shows it, block boundaries as spaces; an image as its alternative
+    text (image_text)."""
     parts = []
 
     def walk(x):
         if not isinstance(x.tag, str) or 'wb-invisible' in classes(x):
             return
-        if x.tag == 'br' or x.tag in BLOCKS:
+        if x.tag == 'dt' and 'FormulaTerm' not in classes(x):
+            return      # the index of a defined term, which the definition repeats (as in flow), also inside a table
+        if x.tag == 'img':
+            parts.append(image_text(x))
+        if x.tag == 'br' or x.tag in BLOCKS or is_heading_part(x):
             parts.append(' ')
         parts.append(x.text or '')
         for c in x:
             walk(c)
             parts.append(c.tail or '')
-        if x.tag in BLOCKS:
+        if x.tag in BLOCKS or is_heading_part(x):
             parts.append(' ')
     parts.append(e.text or '')
     for c in e:
@@ -85,7 +100,8 @@ def inline_text(e) -> str:
 def table_lines(t, depth: int) -> list[tuple[int, str]]:
     """A table as one line per row, the cells separated by ' | ' (empty cells dropped)."""
     out = []
-    for tr in t.iter('tr'):
+    # Only this table's rows: a table inside a cell is read as part of that cell's text, not again as rows here.
+    for tr in [r for r in t.iter('tr') if next(r.iterancestors('table'), None) is t]:
         cells = [inline_text(td) for td in tr if isinstance(td.tag, str) and td.tag in ('td', 'th')]
         row = ' | '.join(c for c in cells if c)
         if row:
@@ -98,6 +114,8 @@ def marginal_text(e) -> str:
         out = []
         if isinstance(x.tag, str) and 'wb-invisible' in classes(x):
             return ''
+        if x.tag == 'img':
+            out.append(image_text(x))
         out.append(x.text or '')
         for c in x:
             out.append(walk(c))
@@ -137,10 +155,29 @@ def flow(e, depth: int) -> list[tuple[int, str]]:
         if x.tag == 'p' and 'MarginalNote' in cls:
             out.append((d, f'Marginal note: {marginal_text(x)}'))
             return
+        if TOLERANT and x.tag == 'ul' and 'HistoricalNote' in cls:
+            # A historical note inside a block (a heading's note within a section): one item per citation, read as
+            # history_lines reads them (a bracketed note the transform split is joined again).
+            out.extend((d + 1, i) for i in history_items(x))
+            return
         if x.tag in ('ul', 'ol', 'dl'):
+            # Text directly in a list, outside its items (a historical note the transform prints as a list with no
+            # items, '1992, c. 53, Preamble; ...'), is a line one level deeper, like an item.
+            loose: list[str] = [x.text or '']
+
+            def flush_loose():
+                t = clean(''.join(loose))
+                loose.clear()
+                if t:
+                    out.append((d + 1, t))
             for c in x:
-                if isinstance(c.tag, str):
+                if isinstance(c.tag, str) and c.tag in BLOCKS:
+                    flush_loose()
                     walk(c, d + 1)
+                else:
+                    loose.append(inline_text_keep(c))
+                loose.append(c.tail or '')
+            flush_loose()
             return
         if x.tag in BLOCKS:
             flush(d)
@@ -167,11 +204,24 @@ def inline_text_keep(x) -> str:
     (class wb-invisible: 'Footnote', 'Return to footnote') is left out, as the page does not show it."""
     if not isinstance(x.tag, str) or 'wb-invisible' in classes(x):
         return ''
-    parts = [x.text or '']
+    parts = [image_text(x), x.text or '']
     for c in x:
         parts.append(inline_text_keep(c))
         parts.append(c.tail or '')
+    if is_heading_part(x):
+        # A heading's label and title ('ANNEX I', 'Nations Eligible ...') are shown on lines of their own: they are
+        # words apart, also where the heading is read inside a block (a schedule within a schedule).
+        return ' ' + ''.join(parts) + ' '
     return ''.join(parts)
+
+
+HEADING_PARTS = {'scheduleLabel', 'OriginatingRef', 'scheduleTitleText'}
+
+
+def is_heading_part(x) -> bool:
+    """The parts of a heading the page shows on lines of their own: its label ('PART I', class HLabel, HLabel1, ...), its
+    title (HTitleText, HTitleText1, ...), a schedule's label, title and originating reference."""
+    return any(c in HEADING_PARTS or re.fullmatch(r'HLabel\d*|HTitleText\d*', c) for c in classes(x))
 
 
 def render(lines: list[tuple[int, str]]) -> str:
@@ -180,7 +230,9 @@ def render(lines: list[tuple[int, str]]) -> str:
         if d < 0:
             out.append('#' * (-d) + ' ' + t)
         elif d == 0:
-            out.append(t)
+            # A line of text that begins like a list item or a heading ('- and -' in a form, '#### | ####' boxes for
+            # digits) is escaped, '\- and -', so it is not read as one.
+            out.append('\\' + t if re.match(r'(#+ |- )', t) else t)
         else:
             out.append('  ' * (d - 1) + '- ' + t)
     return '\n\n'.join(out) + '\n'
@@ -194,10 +246,23 @@ def heading_text(h) -> str:
     space."""
     parts = [h.text or '']
     for c in h:
-        if isinstance(c.tag, str) and 'wb-invisible' not in classes(c):
+        if TOLERANT and c.tag == 'a' and c.find('.//sup') is not None and parts[-1].strip():
+            parts[-1] += inline_text_keep(c)    # a footnote's mark is printed against the word before it
+        elif isinstance(c.tag, str) and 'wb-invisible' not in classes(c) and 'HistoricalNote' not in classes(c):
             parts.append(inline_text_keep(c))
         parts.append(c.tail or '')
     return clean(' '.join(p for p in parts if p.strip()))
+
+
+def heading_lines(h) -> list[tuple[int, str]]:
+    """A heading as a line ('## PART I ...'), then the historical note the XML attaches to it, if any, as the
+    historical notes of sections are written ('History:' and one item per citation), not glued to the heading's
+    words."""
+    out = [(-HEADING_LEVEL[h.tag], heading_text(h))]
+    for c in h:
+        if isinstance(c.tag, str) and 'HistoricalNote' in classes(c):
+            out.extend(history_lines(c))
+    return out
 
 
 def section_key(num: str) -> str:
@@ -226,9 +291,44 @@ def schedule_key(label: str) -> str:
 
 def history_lines(e) -> list[tuple[int, str]]:
     """A historical note: a line 'History:' and one list item per citation, as the page lists them."""
+    items = history_items(e)
+    return [(0, 'History:')] + [(1, i) for i in items] if items else []
+
+
+def history_items(e) -> list[str]:
+    """The items of a historical note (one per citation)."""
     items = [inline_text(li) for li in e.iter('li') if 'HistoricalNoteSubItem' in classes(li)]
     items = [i for i in items if i]
-    return [(0, 'History:')] + [(1, i) for i in items] if items else []
+    if not items and inline_text(e):
+        items = [inline_text(e)]    # a note the transform prints as a list with no items: one item, as printed
+    # Justice Canada's transform (LIMS2HTML.xsl, template splitHN) makes one item per ';' of a note, also inside a
+    # bracketed editorial note: '[NOTE: Application provisions are not included in the consolidated text; see relevant
+    # amending Acts and regulations.]' becomes two items, each with one bracket. An item that opens a '[' it does not
+    # close is joined to the next ones with the '; ' the split took out, until the bracket closes (if it never closes,
+    # the items stay as they are).
+    joined: list[str] = []
+    i = 0
+    while i < len(items):
+        j, t = i, items[i]
+        while t.count('[') > t.count(']') and j + 1 < len(items):
+            j += 1
+            t += '; ' + items[j]
+        if t.count('[') > t.count(']'):
+            j, t = i, items[i]
+        joined.append(t)
+        i = j + 1
+    return joined
+
+
+def tails_as_paragraphs(parent):
+    """Text the transform leaves between two blocks of the text (a form's caption 'Form' after a section; the words of
+    an order after the opening), which is not inside any element, becomes a paragraph of its own where it stands."""
+    for c in list(parent):
+        if isinstance(c.tag, str) and (c.tail or '').strip():
+            p = lhtml.Element('p')
+            p.text = c.tail
+            c.tail = None
+            c.addnext(p)
 
 
 def read_version(raw: bytes) -> dict:
@@ -240,6 +340,8 @@ def read_version(raw: bytes) -> dict:
     if len(tops) != 1:
         raise SystemExit('page layout changed: no single wb-txthl block')
     top = tops[0]
+    if TOLERANT:
+        tails_as_paragraphs(top)
     units: dict[str, dict] = {}
     order: list[str] = []
     pending: list[tuple[int, str]] = []
@@ -272,7 +374,7 @@ def read_version(raw: bytes) -> dict:
             opening()['lines'].extend(flow(c, 0))
             continue
         if c.tag in HEADING_LEVEL:
-            pending.append((-HEADING_LEVEL[c.tag], heading_text(c)))
+            pending.extend(heading_lines(c))
             continue
         if c.tag == 'p' and ('MarginalNote' in cls or 'MarginalNoteDefinedTerm' in cls):
             pending.append((0, f'Marginal note: {marginal_text(c)}'))
@@ -312,6 +414,8 @@ def read_version(raw: bytes) -> dict:
                 u = unit(schedule_key(label), re.sub(r'^SCHEDULE', 'Schedule', label), 'schedule')
                 u['lines'] = pending[:]
                 pending.clear()
+                if TOLERANT:
+                    tails_as_paragraphs(s)
                 for x in s:
                     if not isinstance(x.tag, str):
                         continue
@@ -320,9 +424,13 @@ def read_version(raw: bytes) -> dict:
                     elif x.tag == 'header':
                         for h in x:
                             if isinstance(h.tag, str) and h.tag in HEADING_LEVEL:
-                                u['lines'].append((-HEADING_LEVEL[h.tag], heading_text(h)))
+                                u['lines'].extend(heading_lines(h))
+                            elif TOLERANT and isinstance(h.tag, str) and 'HistoricalNote' in classes(h):
+                                u['lines'].extend(history_lines(h))    # the note of a schedule's heading
+                            elif TOLERANT and isinstance(h.tag, str):
+                                u['lines'].extend(flow(h, 0))          # another line of the heading
                     elif x.tag in HEADING_LEVEL:
-                        u['lines'].append((-HEADING_LEVEL[x.tag], heading_text(x)))
+                        u['lines'].extend(heading_lines(x))
                     else:
                         u['lines'].extend(flow(x, 0))
             cur = None
@@ -342,6 +450,55 @@ def read_version(raw: bytes) -> dict:
         u['text'] = render(u['lines'] + u['history'])
         u['cites'] = cites_of(u)
     return {'units': units, 'order': order, 'info': info}
+
+
+def whole_lines(top) -> list[tuple[int, str]]:
+    """The whole text of a version as (depth, text) lines in document order, for a law read_version cannot split into
+    sections: the same lines, in the same order, without dividing them into files."""
+    out: list[tuple[int, str]] = []
+    for c in top:
+        if not isinstance(c.tag, str):
+            continue
+        cls = classes(c)
+        if c.tag == 'div' and 'info' in cls:
+            continue
+        if c.tag in HEADING_LEVEL:
+            out.extend(heading_lines(c))
+        elif c.tag == 'div' and 'HistoricalNote' in cls:
+            out.extend(history_lines(c))
+        elif c.tag == 'section' and c.xpath('./div[contains(concat(" ", @class, " "), " Schedule ")]'):
+            for s in c:
+                if not isinstance(s.tag, str):
+                    continue
+                tails_as_paragraphs(s)
+                for x in s:
+                    if not isinstance(x.tag, str):
+                        continue
+                    if x.tag == 'div' and 'HistoricalNote' in classes(x):
+                        out.extend(history_lines(x))
+                    elif x.tag == 'header':
+                        for h in x:
+                            if isinstance(h.tag, str) and h.tag in HEADING_LEVEL:
+                                out.extend(heading_lines(h))
+                            elif isinstance(h.tag, str) and 'HistoricalNote' in classes(h):
+                                out.extend(history_lines(h))
+                            elif isinstance(h.tag, str):
+                                out.extend(flow(h, 0))
+                    elif x.tag in HEADING_LEVEL:
+                        out.extend(heading_lines(x))
+                    else:
+                        out.extend(flow(x, 0))
+        else:
+            out.extend(flow(c, 0))
+    return out
+
+
+def whole_text(raw: bytes) -> str:
+    """text.md: the whole version in the usual line format (see whole_lines)."""
+    doc = lhtml.fromstring(raw.decode('utf-8'))
+    top = doc.get_element_by_id('wb-cont').xpath('./section/div[contains(concat(" ", @class, " "), " wb-txthl ")]')[0]
+    tails_as_paragraphs(top)
+    return render(whole_lines(top))
 
 
 # ---------------------------------------------------------------- citations

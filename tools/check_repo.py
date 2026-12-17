@@ -36,15 +36,37 @@ def official_words(raw: bytes) -> list[str]:
     doc = lhtml.fromstring(raw.decode('utf-8'))
     top = doc.get_element_by_id('wb-cont').xpath('./section/div[contains(concat(" ", @class, " "), " wb-txthl ")]')[0]
 
+    # The ';' Justice Canada's transform takes out of a historical note when it splits one bracketed note into two items
+    # ('[NOTE: ... consolidated text' / 'see relevant ...]') is put back, as the parser puts it back
+    # (lawtext.history_lines).
+    for ul in top.xpath('.//ul[contains(concat(" ", @class, " "), " HistoricalNote ")]'):
+        items = [li for li in ul if isinstance(li.tag, str) and 'HistoricalNoteSubItem' in (li.get('class') or '').split()]
+        texts = [lawtext.clean(li.text_content()) for li in items]
+        i = 0
+        while i < len(items):
+            j, t = i, texts[i]
+            while t.count('[') > t.count(']') and j + 1 < len(items):
+                j += 1
+                t += '; ' + texts[j]
+            if t.count('[') <= t.count(']'):
+                for li in items[i + 1:j + 1]:
+                    li.text = '; ' + (li.text or '')
+            else:
+                j = i
+            i = j + 1
+
     def text(e) -> str:
         if not isinstance(e.tag, str):
             return e.tail or ''
+        if e.tag == 'img':      # an image as its alternative text, '[Image: ...]' (lawtext.image_text)
+            t = lawtext.image_text(e)
+            return (f' {t} ' if t else '') + (e.tail or '')
         cls = (e.get('class') or '').split()
         if (e.tag == 'dt' and 'FormulaTerm' not in cls) or 'wb-invisible' in cls or 'info' in cls:
             return e.tail or ''
         # Inline elements join the words around them as the page shows them; block elements (and the spans that
         # hold a heading's label and title, shown on lines of their own) separate words.
-        gap = ' ' if e.tag in BLOCKS or HEADING_PARTS & set(cls) else ''
+        gap = ' ' if e.tag in BLOCKS or HEADING_PARTS & set(cls) or lawtext.is_heading_part(e) else ''
         return gap + (e.text or '') + ''.join(text(c) for c in e) + gap + (e.tail or '')
     top.tail = None
     return TOKEN.findall(text(top).replace('­', ''))
@@ -56,6 +78,7 @@ def repo_words(text: str) -> list[str]:
         if l.strip() == 'History:':
             continue
         l = re.sub(r'^\s*(#+ |- )', '', l)
+        l = re.sub(r'^\\(?=#+ |- )', '', l)     # a line of text escaped so it is not read as a list item or heading
         l = re.sub(r'^Marginal note: ', '', l)
         lines.append(l.replace(' | ', ' '))
     return TOKEN.findall(' '.join(lines))

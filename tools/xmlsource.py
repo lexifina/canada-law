@@ -38,8 +38,9 @@ XSL_PATCHES = [
     ('<xsl:text>S.C </xsl:text>', '<xsl:text>S.C. </xsl:text>'),
     ('      <xsl:apply-templates select="preceding-sibling::ConsolidatedNumber"/>\n', ''),
 ]
-PARSE_VERSION = 'fix-1'   # change whenever fix() or html() changes
-DAY = re.compile(r'(?<![0-9])([0-9]{4})-([0-9]{1,2})-([0-9]{1,2})(?![0-9])')
+PARSE_VERSION = 'fix-2'   # change whenever fix() or html() changes
+DAY = re.compile(r'(?<![0-9])([0-9]{4})\s*-\s*([0-9]{1,2})\s*-\s*([0-9]{1,2})(?![0-9])')
+ORDER_DAY = re.compile(r'(?<![0-9])[0-9]{4}\s*-\s*[0-9]{1,2}\s*-\s*[0-9]{1,2}\s*$')
 
 
 def xgit(xrepo: Path, *args: str, binary: bool = False):
@@ -59,6 +60,7 @@ class Source:
                 raise SystemExit(f'the transform changed: {a!r} occurs {xsl.count(a)} times')
             xsl = xsl.replace(a, b)
         self.xsl_sha = hashlib.sha256(xsl.encode('utf-8')).hexdigest()
+        etree.FunctionNamespace('urn:custom-extensions')['CreateListFromTable'] = list_from_table
         self.xslt = etree.XSLT(etree.fromstring(xsl.encode('utf-8')))
         # The parse cache key: the transform, the parser (lawtext.py) and the layout fixes (PARSE_VERSION).
         self.code = self.xsl_sha + hashlib.sha256((HERE / 'lawtext.py').read_bytes()).hexdigest() + PARSE_VERSION +             str(B.TOLERANT)
@@ -116,6 +118,42 @@ class Source:
         return lhtml.tostring(wrap, encoding='utf-8')
 
 
+def list_from_table(_context, tgroups, direction) -> list:
+    """The transform's extension function CGext:CreateListFromTable (a function of Justice Canada's own site, not
+    published with the transform): a table marked `list-direction` is shown as a list. Each non-empty cell is an item
+    (`li`, which the transform prints as a list item): the heading row first, then row by row for a horizontal list,
+    and down each column in turn for a vertical one. An entry's column is its `colname`, else the column its span
+    starts in (`namest`), else its place in the row; columns are in the order of the table's `colspec`s, and a name
+    with no `colspec` by the number in it."""
+    import copy
+    direction = (direction[0] if isinstance(direction, list) and direction else direction) or 'horizontal'
+    out = etree.Element('List')
+    for tg in tgroups:
+        names = [c.get('colname') for c in tg.findall('colspec') if c.get('colname')]
+
+        def col(entry, pos):
+            name = entry.get('colname') or entry.get('namest')
+            if name in names:
+                return names.index(name)
+            if name and re.search(r'\d+', name):
+                return int(re.search(r'\d+', name).group()) - 1
+            return pos
+        head = [e for r in tg.findall('thead/row') for e in r.findall('entry')]
+        body = [[(col(e, i), e) for i, e in enumerate(r.findall('entry'))] for r in tg.findall('tbody/row')]
+        if str(direction).lower().startswith('v'):
+            cells = [e for c in sorted({c for row in body for c, _ in row}) for row in body for c2, e in row if c2 == c]
+        else:
+            cells = [e for row in body for _, e in row]
+        for e in head + cells:
+            if not ''.join(e.itertext()).strip():
+                continue
+            li = etree.SubElement(out, 'li')
+            li.text = e.text
+            for c in e:
+                li.append(copy.deepcopy(c))
+    return [out]
+
+
 def cls(e) -> list[str]:
     return (e.get('class') or '').split() if isinstance(e.tag, str) else []
 
@@ -129,13 +167,23 @@ def fix(top):
         sec.remove(d)
         if not [x for x in sec if isinstance(x.tag, str)]:
             sec.getparent().remove(sec)
-    # Days in the opening lines are printed padded on the site (2000-04-13), not 2000-4-13.
+    # Days in the opening lines are printed padded on the site (2000-04-13), not 2000-4-13; a space the XML has inside
+    # a day's parts ('<MM>5 </MM>', '<DD> 11</DD>') is not printed (the site: 'Registration 1992-05-14').
+    def pad(v: str) -> str:
+        return DAY.sub(lambda m: f'{m[1]}-{int(m[2]):02d}-{int(m[3]):02d}', v)
     for p in top.xpath('.//p[@class="AssentedTo" or @class="RegistrationDate"]'):
         for e in p.iter():
             for attr in ('text', 'tail'):
                 v = getattr(e, attr)
                 if v and not (e is p and attr == 'tail'):
-                    setattr(e, attr, DAY.sub(lambda m: f'{m[1]}-{int(m[2]):02d}-{int(m[3]):02d}', v))
+                    setattr(e, attr, pad(v))
+    # The order that made a regulation ('P.C. 2000-354 2000-3-23', the RegulationMakerOrder): the transform prints it
+    # as bare text at the end of the opening section, its day unpadded; the site prints the day padded
+    # ('P.C. 2000-354 2000-03-23', SI/2000-16; 'C.P. 2002-997 2002-06-11', SOR/2002-227).
+    for sec in top.xpath('./section[contains(concat(" ",@class," ")," intro ")]'):
+        for e in sec:
+            if isinstance(e.tag, str) and e.tail and ORDER_DAY.search(e.tail):
+                e.tail = pad(e.tail)
     for c in top:
         # A section with subsections: the site marks its list 'Section ProvisionList'.
         if isinstance(c.tag, str) and c.tag == 'ul' and cls(c) == ['ProvisionList'] and \
@@ -195,10 +243,11 @@ def unit_days(raw: bytes) -> dict[str, str]:
     return out
 
 
-def versions(src: Source, rel: str, problems: list[str]) -> list[dict]:
-    """The file's consolidated versions, oldest first, with the provisions' own in-force days between snapshots."""
+def versions(src: Source, rel: str, problems: list[str], states: list[dict] | None = None) -> list[dict]:
+    """The file's consolidated versions, oldest first, with the provisions' own in-force days between snapshots (from
+    states, the file's states up to a given one, when given)."""
     snaps = []
-    for st in src.states(rel):
+    for st in (src.states(rel) if states is None else states):
         a = root_attrs(st['raw'])
         day = a.get('lims:lastAmendedDate') or a.get('lims:pit-date')
         if not day:
