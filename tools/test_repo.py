@@ -133,12 +133,16 @@ class Smoke:
         rows = self.git('log', '--format=%H%x09%an%x09%ae%x09%cn%x09%(trailers:key=Kind,valueonly,separator=)',
                         'main').splitlines()
         by_lex = [r for r in rows if r.split('\t')[1] == 'Lexifina']
-        assert by_lex and by_lex[0] == rows[0], 'the last commit is not a documentation commit by Lexifina'
+        # A contributor whose report is taken in authors the documentation commit that adds it (Contributed-by), so
+        # GitHub lists them as a contributor; such commits are documentation, committed by Lexifina.
+        docs = [r for r in rows if r.split('\t')[4].strip() == 'documentation']
+        assert by_lex and docs and docs[0] == rows[0], 'the last commit is not a documentation commit'
         assert all(r.split('\t')[4].strip() == 'documentation' for r in by_lex
                    if r.split('\t')[0] not in self.UNTRAILERED), \
             'a commit by Lexifina that is not a documentation commit'
         assert all(r.split('\t')[3] == 'Lexifina' for r in rows), 'a committer other than Lexifina'
-        law_rows = [r for r in rows if r.split('\t')[1] != 'Lexifina']
+        law_rows = [r for r in rows if r.split('\t')[1] != 'Lexifina'
+                    and r.split('\t')[4].strip() != 'documentation']
         assert all(r.split('\t')[2].endswith('.invalid') for r in law_rows), 'an author address not ending .invalid'
         authors = {r.split('\t')[1] for r in law_rows}
         assert all(LAW.match(a) or a == PUBLISHER or a in OTHER_AUTHORS for a in authors), \
