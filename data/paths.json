@@ -9,7 +9,10 @@
 "tools/check_repo.py",
 "tools/test_repo.py",
 "corpus.json",
-"STRUCTURE.md"
+"STRUCTURE.md",
+"README.md",
+"ACTS.md",
+"REPRODUCE.md"
 ],
 "place": [
 [
