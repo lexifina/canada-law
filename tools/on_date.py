@@ -82,12 +82,69 @@ def file_for(key: str) -> str:
     return key if key.endswith('.md') else f'{key}.md'
 
 
+SPAN = re.compile(r'(?:(.*\S)\s+)?(\d{4}-\d{2}-\d{2})\.\.(\d{4}-\d{2}-\d{2})')
+
+
+def closed_corrections(branch: str, names: list[str]) -> list[tuple[str, str, str, list[str]]]:
+    """(commit, from, to, Files) of the correction commits touching the act whose Corrects line closes its range
+    (<act> <from>..<to>), oldest first. Such a commit is no version of its own: its files are laid over the version in
+    force on the days of its range only (files_on), as tools/on.py and global-law's tools/law.py read it."""
+    out = git('log', '--no-merges', '--grep=^Kind: *correction', '--format=%H%x1f%(trailers:key=Corrects,valueonly,'
+              'separator=%x1e)%x1f%(trailers:key=Files,valueonly,separator=%x1e)%x1d', branch, '--', *names)
+    found = []
+    for rec in out.split('\x1d'):
+        h, cor, named = (rec.strip('\n').split('\x1f') + ['', ''])[:3]
+        for line in cor.split('\x1e'):
+            m = SPAN.fullmatch(line.strip())
+            if h and m:
+                found.append((h, m.group(2), m.group(3), [p.strip() for p in named.split('\x1e') if p.strip()]))
+    return found[::-1]
+
+
+def files_on(day: str, where: str, commit: str | None, names: list[str], fixes: list) -> dict[str, str]:
+    """{path: blob id} of the act's files (under `where`, its folder in `commit`) on the day: the commit's, then each
+    closed-range correction holding the day, oldest first: the files it names (Files:, else the files it changes),
+    under whichever name the act had in that correction, or absent where its tree lacks them."""
+    def ls(c: str, *paths: str) -> dict[str, str]:
+        out = {}
+        for entry in git('-c', 'core.quotePath=false', 'ls-tree', '-r', c, '--', *paths).splitlines():
+            meta, _, p = entry.partition('\t')
+            out[p] = meta.split()[2]
+        return out
+
+    def here(p: str) -> str | None:
+        for n in names:
+            if p == n or p.startswith(n + '/'):
+                return where + p[len(n):]
+        return None
+    files = ls(commit, f'{where}/') if commit else {}
+    for h, a, b, named in fixes:
+        if not a <= day <= b:
+            continue
+        if not named:
+            named = git('-c', 'core.quotePath=false', 'diff-tree', '-r', '--no-renames', '--no-commit-id',
+                        '--name-only', f'{h}^', h, '--', *names).split('\n')
+        named = [p for p in named if p and here(p)]
+        have = ls(h, *named) if named else {}
+        for p in named:
+            if p in have:
+                files[here(p)] = have[p]
+            else:
+                files.pop(here(p), None)
+    return files
+
+
+_FIXES: list = []
+
+
 def commit_on(day: str, act: str) -> str:
     branch = 'future' if day > dt.date.today().isoformat() and git('branch', '--list', 'future').strip() else 'main'
     out = git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', branch, '--', folder(act), act)
+    _FIXES[:] = closed_corrections(branch, [folder(act), act])
+    skip = {f[0] for f in _FIXES}
     for line in out.splitlines():
         h, _, d = line.partition('\t')
-        if d.strip() and d.strip() <= day:
+        if h not in skip and d.strip() and d.strip() <= day:
             return h
     return ''
 
@@ -99,21 +156,20 @@ def main():
     day, act = sys.argv[1], sys.argv[2]
     dt.date.fromisoformat(day)
     commit = commit_on(day, act)
-    if not commit:
+    if not commit and not any(a <= day <= b for _, a, b, _ in _FIXES):
         sys.exit(f'{act} is not in the record on {day} (the record starts with its first point-in-time version).')
-    where = folder_at(commit, act)
+    where = folder_at(commit, act) if commit else folder(act)
+    blobs = files_on(day, where, commit, [folder(act), act], _FIXES)
     if len(sys.argv) > 3:
         name = file_for(sys.argv[3])
-        try:
-            sys.stdout.write(git('show', f'{commit}:{where}/{name}'))
-        except subprocess.CalledProcessError:
+        if f'{where}/{name}' not in blobs:
             sys.exit(f'{where}/{name} was not in the text on {day}.')
+        sys.stdout.write(git('cat-file', 'blob', blobs[f'{where}/{name}']))
         return
-    files = [f for f in git('ls-tree', '-r', '--name-only', commit, f'{where}/').split('\n')
-             if f.endswith('.md') and not f.endswith('/README.md')]
+    files = [f for f in blobs if f.endswith('.md') and not f.endswith('/README.md')]
     files = sorted(files, key=order)
     # One `git cat-file --batch` for all the files, not one `git show` per file.
-    data = subprocess.run(['git', 'cat-file', '--batch'], input=''.join(f'{commit}:{f}\n' for f in files).encode('utf-8'),
+    data = subprocess.run(['git', 'cat-file', '--batch'], input=''.join(f'{blobs[f]}\n' for f in files).encode('utf-8'),
                           capture_output=True, check=True).stdout
     pos = 0
     for _ in files:
