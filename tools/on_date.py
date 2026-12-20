@@ -141,10 +141,12 @@ def commit_on(day: str, act: str) -> str:
     branch = 'future' if day > dt.date.today().isoformat() and git('branch', '--list', 'future').strip() else 'main'
     out = git('log', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)', branch, '--', folder(act), act)
     _FIXES[:] = closed_corrections(branch, [folder(act), act])
+    # documentation commits (the layout move of 2026-12-17 and its map carry an In-force line) are no versions
+    docs = set(git('log', '--format=%H', '--grep=^Kind: *documentation', branch, '--', folder(act), act).split())
     skip = {f[0] for f in _FIXES}
     for line in out.splitlines():
         h, _, d = line.partition('\t')
-        if h not in skip and d.strip() and d.strip() <= day:
+        if h not in skip and h not in docs and d.strip() and d.strip() <= day:
             return h
     return ''
 
@@ -153,7 +155,8 @@ def main():
     sys.stdout.reconfigure(encoding='utf-8')
     if len(sys.argv) < 3:
         sys.exit(__doc__)
-    day, act = sys.argv[1], sys.argv[2]
+    day, act = sys.argv[1], sys.argv[2].strip('/')
+    act = act.split('/', 1)[1] if act.startswith(('acts/', 'regulations/')) else act  # its folder now names it too
     dt.date.fromisoformat(day)
     commit = commit_on(day, act)
     if not commit and not any(a <= day <= b for _, a, b, _ in _FIXES):
